@@ -1,0 +1,9 @@
+# Python junk
+__pycache__/
+.ipynb_checkpoints/
+
+# Raw data: we decide later whether to publish it
+data/raw/
+
+# System files
+Thumbs.db
