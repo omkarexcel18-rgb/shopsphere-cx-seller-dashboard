@@ -144,3 +144,4 @@ These are statements about the data that have **not** been verified. Tick each o
 - [ ] Not every registered customer has placed an order.
 - [ ] Only a minority of items have a review, and the review text carries little usable detail.
 - [ ] CSAT is missing for a share of tickets, and the missing tickets differ from the rest.
+- [x] Not every registered customer has placed an order: 39,951 of 60,120 have no order.
