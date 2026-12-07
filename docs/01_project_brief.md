@@ -135,9 +135,10 @@ These are statements about the data that have **not** been verified. Tick each o
 
 **Orders, shipments and returns**
 
-- [ ] Some orders have no shipment record, and the reasons (cancelled, payment failed, data gap) are identifiable.
-- [ ] Every delivered shipment has a promised date, so the "late" definition can be applied to it.
-- [ ] Returns are recorded per item, not per order.
+- [x] Seller on each order item matches the product's seller: 99.6% (1,028 of 255,217 differ). See A-12.
+- [ ] ~~Every delivered shipment has a promised date~~ Wrong: 1,063 of 139,345 (0.76%) do not (271 no order row, 792 no usable date). See A-15.
+- [x] CSAT is missing for 27.3% of tickets. Whether those tickets differ from the rest is tested in EDA.
+- [ ] ~~No table has dates outside the window~~ Wrong: shipments, promised dates and tickets run 2 to 10 days past it; returns and reviews run to December 2026, and 59 are dated after today (A-26). Unreadable underscore dates are in A-27.
 
 **Customers, reviews and tickets**
 
