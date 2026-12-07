@@ -53,3 +53,19 @@
 | A-25 | impossible date order | P2 | 7 |
 | A-26 | dates past the order window | P2 | 7 |
 | A-27 | dates written with an underscore (new, from the last check) | P1 | 4 |
+
+
+## Decisions (Stage 4 Step 2)
+
+| # | Decision | Rule | Reason |
+|---|---|---|---|
+| D1 | Completed orders | Delivered, Shipped, Processing. Cancelled and Payment Failed are failures. Unknown status excluded and counted. | Matches the brief's definition. |
+| D2 | Processing with a shipment | Keep as completed, flag status_conflict. | 8,091 orders, tested in EDA. |
+| D3 | As-of date | 31 Oct 2026. Later rows flagged. Dates after 7 Dec 2026 set to missing and flagged. | Orders end 31 Oct. Dates after today are impossible. |
+| D4 | Duplicate copies | Keep the full-timestamp copy, otherwise fewest missing fields, otherwise the first. | The differing copies are format differences. |
+| D5 | Seller mismatch | Trust the order item's seller_id, flag seller_mismatch. | Brief links sellers through order_items.seller_id. |
+| D6 | On-time rule | Needs delivered date and promised date. Exclude and count the rest. | KPI 3 cannot be judged without both. |
+| D7 | Orders with no header | Quarantine table. Other orphans: left join, "Unknown", flag. | Avoids silent row loss. |
+| D8 | Missing revenue and refund inputs | Never filled in. Flag and show counts. | No invented numbers. |
+
+Standing rules: missing categories become "Unknown"; rows are never deleted for a missing category; full_name, email and phone are dropped from processed customers.
