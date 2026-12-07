@@ -1,0 +1,956 @@
+table,column,original,cells,key,label
+customers,state,Vermont,1264,vermont,Vermont
+customers,state,Kansas,1223,kansas,Kansas
+customers,state,Nevada,1216,nevada,Nevada
+customers,state,West Virginia,1212,west virginia,West Virginia
+customers,state,Rhode Island,1211,rhode island,Rhode Island
+customers,state,Idaho,1208,idaho,Idaho
+customers,state,Oregon,1205,oregon,Oregon
+customers,state,Georgia,1204,georgia,Georgia
+customers,state,Maine,1201,maine,Maine
+customers,state,Michigan,1198,michigan,Michigan
+customers,state,New Hampshire,1196,new hampshire,New Hampshire
+customers,state,Oklahoma,1194,oklahoma,Oklahoma
+customers,state,Nebraska,1191,nebraska,Nebraska
+customers,state,North Dakota,1187,north dakota,North Dakota
+customers,state,Wyoming,1187,wyoming,Wyoming
+customers,state,Illinois,1186,illinois,Illinois
+customers,state,Louisiana,1185,louisiana,Louisiana
+customers,state,Florida,1185,florida,Florida
+customers,state,District of Columbia,1185,district of columbia,District of Columbia
+customers,state,Utah,1182,utah,Utah
+customers,state,California,1180,california,California
+customers,state,Colorado,1178,colorado,Colorado
+customers,state,Alabama,1177,alabama,Alabama
+customers,state,North Carolina,1177,north carolina,North Carolina
+customers,state,Mississippi,1175,mississippi,Mississippi
+customers,state,Missouri,1172,missouri,Missouri
+customers,state,Texas,1170,texas,Texas
+customers,state,Washington,1169,washington,Washington
+customers,state,New Mexico,1169,new mexico,New Mexico
+customers,state,Kentucky,1166,kentucky,Kentucky
+customers,state,Virginia,1164,virginia,Virginia
+customers,state,Indiana,1163,indiana,Indiana
+customers,state,South Dakota,1162,south dakota,South Dakota
+customers,state,Ohio,1162,ohio,Ohio
+customers,state,Connecticut,1159,connecticut,Connecticut
+customers,state,Delaware,1159,delaware,Delaware
+customers,state,Minnesota,1157,minnesota,Minnesota
+customers,state,Tennessee,1155,tennessee,Tennessee
+customers,state,Hawaii,1149,hawaii,Hawaii
+customers,state,Maryland,1148,maryland,Maryland
+customers,state,Iowa,1139,iowa,Iowa
+customers,state,Arizona,1135,arizona,Arizona
+customers,state,New York,1134,new york,New York
+customers,state,Montana,1131,montana,Montana
+customers,state,Alaska,1128,alaska,Alaska
+customers,state,New Jersey,1126,new jersey,New Jersey
+customers,state,Arkansas,1121,arkansas,Arkansas
+customers,state,Wisconsin,1109,wisconsin,Wisconsin
+customers,state,Pennsylvania,1109,pennsylvania,Pennsylvania
+customers,state,Massachusetts,1098,massachusetts,Massachusetts
+customers,state,South Carolina,1094,south carolina,South Carolina
+customers,state,RHODE ISLAND,5,rhode island,Rhode Island
+customers,state,WASHINGTON,4,washington,Washington
+customers,state,ARIZONA,4,arizona,Arizona
+customers,state,TENNESSEE,3,tennessee,Tennessee
+customers,state,GEORGIA,3,georgia,Georgia
+customers,state,MICHIGAN,3,michigan,Michigan
+customers,state,South_Dakota,3,south dakota,South Dakota
+customers,state,NEW HAMPSHIRE,3,new hampshire,New Hampshire
+customers,state,WEST VIRGINIA,3,west virginia,West Virginia
+customers,state,South_Carolina,3,south carolina,South Carolina
+customers,state,TEXAS,3,texas,Texas
+customers,state,VERMONT,3,vermont,Vermont
+customers,state,New_York,3,new york,New York
+customers,state,IDAHO,3,idaho,Idaho
+customers,state,COLORADO,3,colorado,Colorado
+customers,state,FLORIDA,3,florida,Florida
+customers,state,LOUISIANA,3,louisiana,Louisiana
+customers,state,MISSISSIPPI,3,mississippi,Mississippi
+customers,state,SOUTH DAKOTA,2,south dakota,South Dakota
+customers,state,North_Carolina,2,north carolina,North Carolina
+customers,state,NEW MEXICO,2,new mexico,New Mexico
+customers,state,IOWA,2,iowa,Iowa
+customers,state,ALABAMA,2,alabama,Alabama
+customers,state,MASSACHUSETTS,2,massachusetts,Massachusetts
+customers,state,WYOMING,2,wyoming,Wyoming
+customers,state,North_Dakota,2,north dakota,North Dakota
+customers,state,MISSOURI,2,missouri,Missouri
+customers,state,NORTH CAROLINA,2,north carolina,North Carolina
+customers,state,SOUTH CAROLINA,2,south carolina,South Carolina
+customers,state,CALIFORNIA,2,california,California
+customers,state,ARKANSAS,2,arkansas,Arkansas
+customers,state,DISTRICT OF COLUMBIA,2,district of columbia,District of Columbia
+customers,state,HAWAII,1,hawaii,Hawaii
+customers,state,New_Mexico,1,new mexico,New Mexico
+customers,state,MINNESOTA,1,minnesota,Minnesota
+customers,state,CONNECTICUT,1,connecticut,Connecticut
+customers,state,UTAH,1,utah,Utah
+customers,state,District_of_Columbia,1,district of columbia,District of Columbia
+customers,state,KANSAS,1,kansas,Kansas
+customers,state,ALASKA,1,alaska,Alaska
+customers,state,MAINE,1,maine,Maine
+customers,state,West_Virginia,1,west virginia,West Virginia
+customers,state,OHIO,1,ohio,Ohio
+customers,state,OREGON,1,oregon,Oregon
+customers,state,PENNSYLVANIA,1,pennsylvania,Pennsylvania
+customers,state,INDIANA,1,indiana,Indiana
+customers,state,NEVADA,1,nevada,Nevada
+customers,state,NORTH DAKOTA,1,north dakota,North Dakota
+customers,state,VIRGINIA,1,virginia,Virginia
+customers,state,MONTANA,1,montana,Montana
+customers,membership_tier,Standard,43064,standard,Standard
+customers,membership_tier,Plus,13611,plus,Plus
+customers,membership_tier,Premium,2987,premium,Premium
+customers,membership_tier,STANDARD,71,standard,Standard
+customers,membership_tier,PLUS,23,plus,Plus
+customers,membership_tier,PREMIUM,8,premium,Premium
+customers,acquisition_channel,Organic Search,14352,organic search,Organic Search
+customers,acquisition_channel,Paid Search,11289,paid search,Paid Search
+customers,acquisition_channel,Social,9565,social,Social
+customers,acquisition_channel,Referral,7159,referral,Referral
+customers,acquisition_channel,Direct,6628,direct,Direct
+customers,acquisition_channel,Email,5991,email,Email
+customers,acquisition_channel,Affiliate,4612,affiliate,Affiliate
+customers,acquisition_channel,ORGANIC SEARCH,37,organic search,Organic Search
+customers,acquisition_channel,PAID SEARCH,28,paid search,Paid Search
+customers,acquisition_channel,SOCIAL,25,social,Social
+customers,acquisition_channel,Paid_Search,25,paid search,Paid Search
+customers,acquisition_channel,Organic_Search,23,organic search,Organic Search
+customers,acquisition_channel,DIRECT,16,direct,Direct
+customers,acquisition_channel,EMAIL,13,email,Email
+customers,acquisition_channel,REFERRAL,12,referral,Referral
+customers,acquisition_channel,AFFILIATE,11,affiliate,Affiliate
+customers,preferred_device,Mobile App,28544,mobile app,Mobile App
+customers,preferred_device,Desktop,17324,desktop,Desktop
+customers,preferred_device,Mobile Web,11286,mobile web,Mobile Web
+customers,preferred_device,Tablet,2403,tablet,Tablet
+customers,preferred_device,Mobile_App,66,mobile app,Mobile App
+customers,preferred_device,MOBILE APP,50,mobile app,Mobile App
+customers,preferred_device,DESKTOP,34,desktop,Desktop
+customers,preferred_device,MOBILE WEB,23,mobile web,Mobile Web
+customers,preferred_device,Mobile_Web,20,mobile web,Mobile Web
+customers,preferred_device,TABLET,5,tablet,Tablet
+orders,order_status,Delivered,139842,delivered,Delivered
+orders,order_status,Shipped,13189,shipped,Shipped
+orders,order_status,Cancelled,11551,cancelled,Cancelled
+orders,order_status,Processing,8113,processing,Processing
+orders,order_status,Payment Failed,6199,payment failed,Payment Failed
+orders,order_status,DELIVERED,280,delivered,Delivered
+orders,order_status,SHIPPED,30,shipped,Shipped
+orders,order_status,CANCELLED,22,cancelled,Cancelled
+orders,order_status,PAYMENT FAILED,15,payment failed,Payment Failed
+orders,order_status,PROCESSING,12,processing,Processing
+orders,order_status,Payment_Failed,11,payment failed,Payment Failed
+orders,source_channel,Mobile App,44801,mobile app,Mobile App
+orders,source_channel,Tablet,44791,tablet,Tablet
+orders,source_channel,Mobile Web,44611,mobile web,Mobile Web
+orders,source_channel,Desktop,44582,desktop,Desktop
+orders,source_channel,DESKTOP,93,desktop,Desktop
+orders,source_channel,MOBILE WEB,90,mobile web,Mobile Web
+orders,source_channel,Mobile_App,89,mobile app,Mobile App
+orders,source_channel,Mobile_Web,86,mobile web,Mobile Web
+orders,source_channel,MOBILE APP,86,mobile app,Mobile App
+orders,source_channel,TABLET,77,tablet,Tablet
+orders,shipping_speed,Standard,125195,standard,Standard
+orders,shipping_speed,Expedited,44925,expedited,Expedited
+orders,shipping_speed,Same Day,8881,same day,Same Day
+orders,shipping_speed,STANDARD,246,standard,Standard
+orders,shipping_speed,EXPEDITED,74,expedited,Expedited
+orders,shipping_speed,Same_Day,16,same day,Same Day
+orders,shipping_speed,SAME DAY,11,same day,Same Day
+orders,coupon_code,No coupon,129194,no coupon,No coupon
+orders,coupon_code,WELCOME10,10264,welcome10,WELCOME10
+orders,coupon_code,SHIPFREE,10220,shipfree,SHIPFREE
+orders,coupon_code,SAVE15,10214,save15,SAVE15
+orders,coupon_code,MEMBER5,10098,member5,MEMBER5
+orders,coupon_code,EVENT20,9998,event20,EVENT20
+orders,sale_event,No event,158646,no event,No event
+orders,sale_event,Holiday Deals,4853,holiday deals,Holiday Deals
+orders,sale_event,Midyear Savings,4318,midyear savings,Midyear Savings
+orders,sale_event,Spring Refresh,4290,spring refresh,Spring Refresh
+orders,sale_event,Flash Event,4108,flash event,Flash Event
+orders,sale_event,Autumn Mega Sale,3001,autumn mega sale,Autumn Mega Sale
+orders,sale_event,Spring_Refresh,12,spring refresh,Spring Refresh
+orders,sale_event,Holiday_Deals,10,holiday deals,Holiday Deals
+orders,sale_event,HOLIDAY DEALS,9,holiday deals,Holiday Deals
+orders,sale_event,Flash_Event,9,flash event,Flash Event
+orders,sale_event,SPRING REFRESH,7,spring refresh,Spring Refresh
+orders,sale_event,FLASH EVENT,7,flash event,Flash Event
+orders,sale_event,MIDYEAR SAVINGS,6,midyear savings,Midyear Savings
+orders,sale_event,Midyear_Savings,4,midyear savings,Midyear Savings
+orders,sale_event,Autumn_Mega_Sale,4,autumn mega sale,Autumn Mega Sale
+orders,sale_event,AUTUMN MEGA SALE,2,autumn mega sale,Autumn Mega Sale
+orders,ship_to_state,South Dakota,17749,south dakota,South Dakota
+orders,ship_to_state,Connecticut,12794,connecticut,Connecticut
+orders,ship_to_state,Alaska,8840,alaska,Alaska
+orders,ship_to_state,Virginia,7174,virginia,Virginia
+orders,ship_to_state,Rhode Island,6902,rhode island,Rhode Island
+orders,ship_to_state,Alabama,6092,alabama,Alabama
+orders,ship_to_state,Wisconsin,5475,wisconsin,Wisconsin
+orders,ship_to_state,Mississippi,5088,mississippi,Mississippi
+orders,ship_to_state,Colorado,4813,colorado,Colorado
+orders,ship_to_state,Missouri,4649,missouri,Missouri
+orders,ship_to_state,New Jersey,4357,new jersey,New Jersey
+orders,ship_to_state,Louisiana,3958,louisiana,Louisiana
+orders,ship_to_state,Hawaii,3943,hawaii,Hawaii
+orders,ship_to_state,Tennessee,3789,tennessee,Tennessee
+orders,ship_to_state,Pennsylvania,3697,pennsylvania,Pennsylvania
+orders,ship_to_state,Indiana,3531,indiana,Indiana
+orders,ship_to_state,Oklahoma,3195,oklahoma,Oklahoma
+orders,ship_to_state,Utah,3141,utah,Utah
+orders,ship_to_state,Washington,3135,washington,Washington
+orders,ship_to_state,Florida,2905,florida,Florida
+orders,ship_to_state,Texas,2869,texas,Texas
+orders,ship_to_state,Oregon,2859,oregon,Oregon
+orders,ship_to_state,Maryland,2759,maryland,Maryland
+orders,ship_to_state,District of Columbia,2652,district of columbia,District of Columbia
+orders,ship_to_state,Vermont,2535,vermont,Vermont
+orders,ship_to_state,New Hampshire,2458,new hampshire,New Hampshire
+orders,ship_to_state,Nevada,2390,nevada,Nevada
+orders,ship_to_state,New York,2344,new york,New York
+orders,ship_to_state,Nebraska,2320,nebraska,Nebraska
+orders,ship_to_state,Arkansas,2297,arkansas,Arkansas
+orders,ship_to_state,Kansas,2291,kansas,Kansas
+orders,ship_to_state,California,2254,california,California
+orders,ship_to_state,Iowa,2157,iowa,Iowa
+orders,ship_to_state,Massachusetts,2153,massachusetts,Massachusetts
+orders,ship_to_state,Maine,2095,maine,Maine
+orders,ship_to_state,Montana,2066,montana,Montana
+orders,ship_to_state,Ohio,2060,ohio,Ohio
+orders,ship_to_state,Wyoming,2021,wyoming,Wyoming
+orders,ship_to_state,West Virginia,1961,west virginia,West Virginia
+orders,ship_to_state,Kentucky,1939,kentucky,Kentucky
+orders,ship_to_state,Arizona,1845,arizona,Arizona
+orders,ship_to_state,Delaware,1800,delaware,Delaware
+orders,ship_to_state,North Dakota,1742,north dakota,North Dakota
+orders,ship_to_state,Michigan,1676,michigan,Michigan
+orders,ship_to_state,Georgia,1640,georgia,Georgia
+orders,ship_to_state,South Carolina,1561,south carolina,South Carolina
+orders,ship_to_state,New Mexico,1522,new mexico,New Mexico
+orders,ship_to_state,Minnesota,1499,minnesota,Minnesota
+orders,ship_to_state,North Carolina,1427,north carolina,North Carolina
+orders,ship_to_state,Idaho,1229,idaho,Idaho
+orders,ship_to_state,Illinois,1222,illinois,Illinois
+orders,ship_to_state,SOUTH DAKOTA,43,south dakota,South Dakota
+orders,ship_to_state,South_Dakota,37,south dakota,South Dakota
+orders,ship_to_state,CONNECTICUT,31,connecticut,Connecticut
+orders,ship_to_state,ALASKA,21,alaska,Alaska
+orders,ship_to_state,Rhode_Island,18,rhode island,Rhode Island
+orders,ship_to_state,VIRGINIA,16,virginia,Virginia
+orders,ship_to_state,MISSISSIPPI,13,mississippi,Mississippi
+orders,ship_to_state,COLORADO,13,colorado,Colorado
+orders,ship_to_state,ALABAMA,10,alabama,Alabama
+orders,ship_to_state,NEVADA,10,nevada,Nevada
+orders,ship_to_state,WISCONSIN,10,wisconsin,Wisconsin
+orders,ship_to_state,District_of_Columbia,9,district of columbia,District of Columbia
+orders,ship_to_state,RHODE ISLAND,9,rhode island,Rhode Island
+orders,ship_to_state,PENNSYLVANIA,9,pennsylvania,Pennsylvania
+orders,ship_to_state,OKLAHOMA,9,oklahoma,Oklahoma
+orders,ship_to_state,TENNESSEE,8,tennessee,Tennessee
+orders,ship_to_state,NEW JERSEY,8,new jersey,New Jersey
+orders,ship_to_state,MISSOURI,8,missouri,Missouri
+orders,ship_to_state,KANSAS,8,kansas,Kansas
+orders,ship_to_state,INDIANA,8,indiana,Indiana
+orders,ship_to_state,OREGON,8,oregon,Oregon
+orders,ship_to_state,MARYLAND,7,maryland,Maryland
+orders,ship_to_state,New_Hampshire,7,new hampshire,New Hampshire
+orders,ship_to_state,HAWAII,7,hawaii,Hawaii
+orders,ship_to_state,NEW YORK,7,new york,New York
+orders,ship_to_state,WYOMING,7,wyoming,Wyoming
+orders,ship_to_state,New_York,6,new york,New York
+orders,ship_to_state,MAINE,6,maine,Maine
+orders,ship_to_state,CALIFORNIA,6,california,California
+orders,ship_to_state,UTAH,6,utah,Utah
+orders,ship_to_state,NORTH DAKOTA,6,north dakota,North Dakota
+orders,ship_to_state,WASHINGTON,6,washington,Washington
+orders,ship_to_state,IOWA,5,iowa,Iowa
+orders,ship_to_state,DELAWARE,5,delaware,Delaware
+orders,ship_to_state,DISTRICT OF COLUMBIA,5,district of columbia,District of Columbia
+orders,ship_to_state,NEBRASKA,5,nebraska,Nebraska
+orders,ship_to_state,New_Jersey,5,new jersey,New Jersey
+orders,ship_to_state,WEST VIRGINIA,5,west virginia,West Virginia
+orders,ship_to_state,ARIZONA,5,arizona,Arizona
+orders,ship_to_state,NEW HAMPSHIRE,4,new hampshire,New Hampshire
+orders,ship_to_state,North_Dakota,4,north dakota,North Dakota
+orders,ship_to_state,NEW MEXICO,4,new mexico,New Mexico
+orders,ship_to_state,OHIO,4,ohio,Ohio
+orders,ship_to_state,KENTUCKY,4,kentucky,Kentucky
+orders,ship_to_state,GEORGIA,4,georgia,Georgia
+orders,ship_to_state,West_Virginia,4,west virginia,West Virginia
+orders,ship_to_state,MICHIGAN,4,michigan,Michigan
+orders,ship_to_state,FLORIDA,4,florida,Florida
+orders,ship_to_state,ILLINOIS,3,illinois,Illinois
+orders,ship_to_state,VERMONT,3,vermont,Vermont
+orders,ship_to_state,ARKANSAS,3,arkansas,Arkansas
+orders,ship_to_state,South_Carolina,3,south carolina,South Carolina
+orders,ship_to_state,North_Carolina,3,north carolina,North Carolina
+orders,ship_to_state,New_Mexico,3,new mexico,New Mexico
+orders,ship_to_state,LOUISIANA,2,louisiana,Louisiana
+orders,ship_to_state,MINNESOTA,2,minnesota,Minnesota
+orders,ship_to_state,SOUTH CAROLINA,2,south carolina,South Carolina
+orders,ship_to_state,MONTANA,2,montana,Montana
+orders,ship_to_state,IDAHO,1,idaho,Idaho
+orders,ship_to_state,NORTH CAROLINA,1,north carolina,North Carolina
+products,product_name,Essential Accessory,435,essential accessory,Essential Accessory
+products,product_name,Compact Edition,433,compact edition,Compact Edition
+products,product_name,Premium Kit,425,premium kit,Premium Kit
+products,product_name,Essential Series,421,essential series,Essential Series
+products,product_name,Modern Device,420,modern device,Modern Device
+products,product_name,Everyday Item,416,everyday item,Everyday Item
+products,product_name,Essential Edition,409,essential edition,Essential Edition
+products,product_name,Everyday Device,408,everyday device,Everyday Device
+products,product_name,Compact Item,405,compact item,Compact Item
+products,product_name,Portable Series,405,portable series,Portable Series
+products,product_name,Premium Series,405,premium series,Premium Series
+products,product_name,Smart Edition,404,smart edition,Smart Edition
+products,product_name,Portable Accessory,402,portable accessory,Portable Accessory
+products,product_name,Smart Kit,401,smart kit,Smart Kit
+products,product_name,Premium Edition,398,premium edition,Premium Edition
+products,product_name,Smart Item,398,smart item,Smart Item
+products,product_name,Classic Edition,398,classic edition,Classic Edition
+products,product_name,Everyday Collection,397,everyday collection,Everyday Collection
+products,product_name,Premium Set,397,premium set,Premium Set
+products,product_name,Portable Edition,397,portable edition,Portable Edition
+products,product_name,Everyday Kit,396,everyday kit,Everyday Kit
+products,product_name,Premium Accessory,396,premium accessory,Premium Accessory
+products,product_name,Essential Device,395,essential device,Essential Device
+products,product_name,Essential Item,395,essential item,Essential Item
+products,product_name,Smart Device,394,smart device,Smart Device
+products,product_name,Premium Collection,393,premium collection,Premium Collection
+products,product_name,Modern Set,393,modern set,Modern Set
+products,product_name,Modern Kit,392,modern kit,Modern Kit
+products,product_name,Portable Device,390,portable device,Portable Device
+products,product_name,Essential Kit,390,essential kit,Essential Kit
+products,product_name,Smart Series,388,smart series,Smart Series
+products,product_name,Classic Kit,388,classic kit,Classic Kit
+products,product_name,Modern Edition,383,modern edition,Modern Edition
+products,product_name,Essential Collection,383,essential collection,Essential Collection
+products,product_name,Smart Collection,383,smart collection,Smart Collection
+products,product_name,Compact Kit,382,compact kit,Compact Kit
+products,product_name,Compact Series,381,compact series,Compact Series
+products,product_name,Modern Item,380,modern item,Modern Item
+products,product_name,Classic Set,379,classic set,Classic Set
+products,product_name,Compact Set,378,compact set,Compact Set
+products,product_name,Everyday Set,377,everyday set,Everyday Set
+products,product_name,Portable Collection,376,portable collection,Portable Collection
+products,product_name,Classic Collection,375,classic collection,Classic Collection
+products,product_name,Portable Kit,375,portable kit,Portable Kit
+products,product_name,Classic Accessory,374,classic accessory,Classic Accessory
+products,product_name,Classic Item,372,classic item,Classic Item
+products,product_name,Compact Collection,372,compact collection,Compact Collection
+products,product_name,Premium Device,371,premium device,Premium Device
+products,product_name,Compact Device,371,compact device,Compact Device
+products,product_name,Portable Item,370,portable item,Portable Item
+products,product_name,Everyday Accessory,369,everyday accessory,Everyday Accessory
+products,product_name,Smart Accessory,369,smart accessory,Smart Accessory
+products,product_name,Modern Accessory,368,modern accessory,Modern Accessory
+products,product_name,Modern Collection,368,modern collection,Modern Collection
+products,product_name,Premium Item,367,premium item,Premium Item
+products,product_name,Everyday Edition,366,everyday edition,Everyday Edition
+products,product_name,Classic Device,365,classic device,Classic Device
+products,product_name,Classic Series,365,classic series,Classic Series
+products,product_name,Modern Series,362,modern series,Modern Series
+products,product_name,Compact Accessory,357,compact accessory,Compact Accessory
+products,product_name,Essential Set,356,essential set,Essential Set
+products,product_name,Smart Set,351,smart set,Smart Set
+products,product_name,Everyday Series,350,everyday series,Everyday Series
+products,product_name,Portable Set,332,portable set,Portable Set
+products,product_name,Everyday_Kit,3,everyday kit,Everyday Kit
+products,product_name,MODERN EDITION,3,modern edition,Modern Edition
+products,product_name,Classic_Item,3,classic item,Classic Item
+products,product_name,Premium_Set,3,premium set,Premium Set
+products,product_name,MODERN ITEM,3,modern item,Modern Item
+products,product_name,Compact_Item,3,compact item,Compact Item
+products,product_name,PREMIUM SERIES,3,premium series,Premium Series
+products,product_name,Portable_Kit,2,portable kit,Portable Kit
+products,product_name,Portable_Device,2,portable device,Portable Device
+products,product_name,Smart_Series,2,smart series,Smart Series
+products,product_name,Premium_Collection,2,premium collection,Premium Collection
+products,product_name,CLASSIC SERIES,2,classic series,Classic Series
+products,product_name,Modern_Accessory,2,modern accessory,Modern Accessory
+products,product_name,ESSENTIAL ITEM,2,essential item,Essential Item
+products,product_name,SMART SET,2,smart set,Smart Set
+products,product_name,Smart_Collection,2,smart collection,Smart Collection
+products,product_name,PORTABLE COLLECTION,2,portable collection,Portable Collection
+products,product_name,Everyday_Series,2,everyday series,Everyday Series
+products,product_name,Essential_Set,2,essential set,Essential Set
+products,product_name,Essential_Kit,2,essential kit,Essential Kit
+products,product_name,Essential_Series,2,essential series,Essential Series
+products,product_name,Premium_Series,2,premium series,Premium Series
+products,product_name,EVERYDAY DEVICE,2,everyday device,Everyday Device
+products,product_name,Premium_Accessory,2,premium accessory,Premium Accessory
+products,product_name,Premium_Device,2,premium device,Premium Device
+products,product_name,ESSENTIAL EDITION,2,essential edition,Essential Edition
+products,product_name,EVERYDAY ACCESSORY,2,everyday accessory,Everyday Accessory
+products,product_name,PORTABLE DEVICE,2,portable device,Portable Device
+products,product_name,CLASSIC SET,2,classic set,Classic Set
+products,product_name,Compact_Set,2,compact set,Compact Set
+products,product_name,ESSENTIAL ACCESSORY,2,essential accessory,Essential Accessory
+products,product_name,Portable_Edition,2,portable edition,Portable Edition
+products,product_name,COMPACT EDITION,2,compact edition,Compact Edition
+products,product_name,Essential_Item,2,essential item,Essential Item
+products,product_name,EVERYDAY EDITION,2,everyday edition,Everyday Edition
+products,product_name,COMPACT SET,2,compact set,Compact Set
+products,product_name,Modern_Item,1,modern item,Modern Item
+products,product_name,Compact_Device,1,compact device,Compact Device
+products,product_name,CLASSIC DEVICE,1,classic device,Classic Device
+products,product_name,Compact_Series,1,compact series,Compact Series
+products,product_name,Portable_Collection,1,portable collection,Portable Collection
+products,product_name,ESSENTIAL SET,1,essential set,Essential Set
+products,product_name,PORTABLE ITEM,1,portable item,Portable Item
+products,product_name,SMART KIT,1,smart kit,Smart Kit
+products,product_name,Essential_Accessory,1,essential accessory,Essential Accessory
+products,product_name,Everyday_Set,1,everyday set,Everyday Set
+products,product_name,MODERN DEVICE,1,modern device,Modern Device
+products,product_name,EVERYDAY COLLECTION,1,everyday collection,Everyday Collection
+products,product_name,Smart_Kit,1,smart kit,Smart Kit
+products,product_name,CLASSIC KIT,1,classic kit,Classic Kit
+products,product_name,Compact_Edition,1,compact edition,Compact Edition
+products,product_name,MODERN KIT,1,modern kit,Modern Kit
+products,product_name,PORTABLE KIT,1,portable kit,Portable Kit
+products,product_name,PREMIUM KIT,1,premium kit,Premium Kit
+products,product_name,ESSENTIAL COLLECTION,1,essential collection,Essential Collection
+products,product_name,Smart_Accessory,1,smart accessory,Smart Accessory
+products,product_name,PREMIUM DEVICE,1,premium device,Premium Device
+products,product_name,Smart_Set,1,smart set,Smart Set
+products,product_name,Classic_Kit,1,classic kit,Classic Kit
+products,product_name,Portable_Set,1,portable set,Portable Set
+products,product_name,Classic_Collection,1,classic collection,Classic Collection
+products,product_name,COMPACT SERIES,1,compact series,Compact Series
+products,product_name,Modern_Kit,1,modern kit,Modern Kit
+products,product_name,Everyday_Item,1,everyday item,Everyday Item
+products,product_name,Premium_Kit,1,premium kit,Premium Kit
+products,product_name,Smart_Edition,1,smart edition,Smart Edition
+products,product_name,PREMIUM ACCESSORY,1,premium accessory,Premium Accessory
+products,product_name,PREMIUM EDITION,1,premium edition,Premium Edition
+products,product_name,ESSENTIAL KIT,1,essential kit,Essential Kit
+products,product_name,MODERN ACCESSORY,1,modern accessory,Modern Accessory
+products,product_name,PORTABLE SET,1,portable set,Portable Set
+products,product_name,Modern_Set,1,modern set,Modern Set
+products,product_name,Smart_Device,1,smart device,Smart Device
+products,product_name,ESSENTIAL SERIES,1,essential series,Essential Series
+products,product_name,MODERN SET,1,modern set,Modern Set
+products,product_name,CLASSIC ITEM,1,classic item,Classic Item
+products,product_name,CLASSIC EDITION,1,classic edition,Classic Edition
+products,product_name,Classic_Device,1,classic device,Classic Device
+products,product_name,Portable_Accessory,1,portable accessory,Portable Accessory
+products,product_name,SMART COLLECTION,1,smart collection,Smart Collection
+products,product_name,Classic_Edition,1,classic edition,Classic Edition
+products,product_name,MODERN COLLECTION,1,modern collection,Modern Collection
+products,category,Grocery,3610,grocery,Grocery
+products,category,Fashion,3338,fashion,Fashion
+products,category,Home & Kitchen,2957,home & kitchen,Home & Kitchen
+products,category,Electronics,2871,electronics,Electronics
+products,category,Sports & Fitness,2511,sports & fitness,Sports & Fitness
+products,category,Accessories,2509,accessories,Accessories
+products,category,Books & Media,2492,books & media,Books & Media
+products,category,Beauty,2444,beauty,Beauty
+products,category,Toys & Games,1988,toys & games,Toys & Games
+products,category,HOME & KITCHEN,14,home & kitchen,Home & Kitchen
+products,category,FASHION,13,fashion,Fashion
+products,category,Home_&_Kitchen,11,home & kitchen,Home & Kitchen
+products,category,Sports_&_Fitness,11,sports & fitness,Sports & Fitness
+products,category,SPORTS & FITNESS,9,sports & fitness,Sports & Fitness
+products,category,GROCERY,9,grocery,Grocery
+products,category,TOYS & GAMES,7,toys & games,Toys & Games
+products,category,BEAUTY,7,beauty,Beauty
+products,category,ACCESSORIES,6,accessories,Accessories
+products,category,ELECTRONICS,5,electronics,Electronics
+products,category,BOOKS & MEDIA,5,books & media,Books & Media
+products,category,Books_&_Media,5,books & media,Books & Media
+products,category,Toys_&_Games,5,toys & games,Toys & Games
+products,sub_category,Household,928,household,Household
+products,sub_category,Pantry,905,pantry,Pantry
+products,sub_category,Snacks,905,snacks,Snacks
+products,sub_category,Music,875,music,Music
+products,sub_category,Beverages,859,beverages,Beverages
+products,sub_category,Books,846,books,Books
+products,sub_category,Games,783,games,Games
+products,sub_category,Shoes,689,shoes,Shoes
+products,sub_category,Bags,687,bags,Bags
+products,sub_category,Outerwear,671,outerwear,Outerwear
+products,sub_category,Action Figures,670,action figures,Action Figures
+products,sub_category,Board Games,666,board games,Board Games
+products,sub_category,Clothing,663,clothing,Clothing
+products,sub_category,Learning Toys,661,learning toys,Learning Toys
+products,sub_category,Yoga,650,yoga,Yoga
+products,sub_category,Phone Accessories,646,phone accessories,Phone Accessories
+products,sub_category,Watches,645,watches,Watches
+products,sub_category,Travel,645,travel,Travel
+products,sub_category,Outdoor,640,outdoor,Outdoor
+products,sub_category,Team Sports,630,team sports,Team Sports
+products,sub_category,Hair Care,621,hair care,Hair Care
+products,sub_category,Furniture,617,furniture,Furniture
+products,sub_category,Decor,616,decor,Decor
+products,sub_category,Personal Care,615,personal care,Personal Care
+products,sub_category,Wallets,604,wallets,Wallets
+products,sub_category,Makeup,604,makeup,Makeup
+products,sub_category,Jewelry,603,jewelry,Jewelry
+products,sub_category,Skin Care,603,skin care,Skin Care
+products,sub_category,Accessories,600,accessories,Accessories
+products,sub_category,Fitness Equipment,597,fitness equipment,Fitness Equipment
+products,sub_category,Kitchenware,592,kitchenware,Kitchenware
+products,sub_category,Computers,578,computers,Computers
+products,sub_category,Storage,577,storage,Storage
+products,sub_category,Smart Home,576,smart home,Smart Home
+products,sub_category,Bedding,571,bedding,Bedding
+products,sub_category,Cameras,563,cameras,Cameras
+products,sub_category,Audio,554,audio,Audio
+products,sub_category,YOGA,7,yoga,Yoga
+products,sub_category,Personal_Care,6,personal care,Personal Care
+products,sub_category,HOUSEHOLD,5,household,Household
+products,sub_category,BEVERAGES,5,beverages,Beverages
+products,sub_category,GAMES,5,games,Games
+products,sub_category,SNACKS,4,snacks,Snacks
+products,sub_category,Smart_Home,4,smart home,Smart Home
+products,sub_category,AUDIO,4,audio,Audio
+products,sub_category,CAMERAS,4,cameras,Cameras
+products,sub_category,MAKEUP,3,makeup,Makeup
+products,sub_category,ACTION FIGURES,3,action figures,Action Figures
+products,sub_category,BAGS,3,bags,Bags
+products,sub_category,Team_Sports,3,team sports,Team Sports
+products,sub_category,TEAM SPORTS,3,team sports,Team Sports
+products,sub_category,Board_Games,3,board games,Board Games
+products,sub_category,CLOTHING,3,clothing,Clothing
+products,sub_category,FITNESS EQUIPMENT,2,fitness equipment,Fitness Equipment
+products,sub_category,WALLETS,2,wallets,Wallets
+products,sub_category,SHOES,2,shoes,Shoes
+products,sub_category,OUTDOOR,2,outdoor,Outdoor
+products,sub_category,Fitness_Equipment,2,fitness equipment,Fitness Equipment
+products,sub_category,BOARD GAMES,2,board games,Board Games
+products,sub_category,Phone_Accessories,2,phone accessories,Phone Accessories
+products,sub_category,HAIR CARE,1,hair care,Hair Care
+products,sub_category,Action_Figures,1,action figures,Action Figures
+products,sub_category,Skin_Care,1,skin care,Skin Care
+products,sub_category,SKIN CARE,1,skin care,Skin Care
+products,sub_category,ACCESSORIES,1,accessories,Accessories
+products,sub_category,BOOKS,1,books,Books
+products,sub_category,PANTRY,1,pantry,Pantry
+products,sub_category,LEARNING TOYS,1,learning toys,Learning Toys
+products,sub_category,TRAVEL,1,travel,Travel
+products,sub_category,PHONE ACCESSORIES,1,phone accessories,Phone Accessories
+products,sub_category,OUTERWEAR,1,outerwear,Outerwear
+products,sub_category,PERSONAL CARE,1,personal care,Personal Care
+products,sub_category,BEDDING,1,bedding,Bedding
+products,sub_category,KITCHENWARE,1,kitchenware,Kitchenware
+products,sub_category,JEWELRY,1,jewelry,Jewelry
+products,sub_category,DECOR,1,decor,Decor
+products,sub_category,MUSIC,1,music,Music
+products,brand,Brighton,2531,brighton,Brighton
+products,brand,Cedar,2520,cedar,Cedar
+products,brand,Westfield,2508,westfield,Westfield
+products,brand,Everwell,2493,everwell,Everwell
+products,brand,Pinecrest,2490,pinecrest,Pinecrest
+products,brand,Silverleaf,2469,silverleaf,Silverleaf
+products,brand,Luma,2466,luma,Luma
+products,brand,Oakridge,2461,oakridge,Oakridge
+products,brand,Northline,2450,northline,Northline
+products,brand,Clearwater,2360,clearwater,Clearwater
+products,brand,BRIGHTON,9,brighton,Brighton
+products,brand,PINECREST,9,pinecrest,Pinecrest
+products,brand,CLEARWATER,8,clearwater,Clearwater
+products,brand,CEDAR,8,cedar,Cedar
+products,brand,SILVERLEAF,8,silverleaf,Silverleaf
+products,brand,NORTHLINE,7,northline,Northline
+products,brand,LUMA,7,luma,Luma
+products,brand,OAKRIDGE,7,oakridge,Oakridge
+products,brand,EVERWELL,5,everwell,Everwell
+products,brand,WESTFIELD,1,westfield,Westfield
+payments,payment_method,Credit Card,74677,credit card,Credit Card
+payments,payment_method,Debit Card,42405,debit card,Debit Card
+payments,payment_method,Digital Wallet,35383,digital wallet,Digital Wallet
+payments,payment_method,Pay Later,17726,pay later,Pay Later
+payments,payment_method,Gift Card,7094,gift card,Gift Card
+payments,payment_method,Credit_Card,242,credit card,Credit Card
+payments,payment_method,CREDIT CARD,240,credit card,Credit Card
+payments,payment_method,DEBIT CARD,154,debit card,Debit Card
+payments,payment_method,Debit_Card,152,debit card,Debit Card
+payments,payment_method,DIGITAL WALLET,122,digital wallet,Digital Wallet
+payments,payment_method,Digital_Wallet,118,digital wallet,Digital Wallet
+payments,payment_method,PAY LATER,59,pay later,Pay Later
+payments,payment_method,Pay_Later,52,pay later,Pay Later
+payments,payment_method,Gift_Card,31,gift card,Gift Card
+payments,payment_method,GIFT CARD,22,gift card,Gift Card
+payments,payment_status,Captured,151041,captured,Captured
+payments,payment_status,Authorized,10291,authorized,Authorized
+payments,payment_status,Partially Refunded,6943,partially refunded,Partially Refunded
+payments,payment_status,Failed,6190,failed,Failed
+payments,payment_status,Refunded,3478,refunded,Refunded
+payments,payment_status,CAPTURED,531,captured,Captured
+payments,payment_status,AUTHORIZED,29,authorized,Authorized
+payments,payment_status,PARTIALLY REFUNDED,25,partially refunded,Partially Refunded
+payments,payment_status,Partially_Refunded,20,partially refunded,Partially Refunded
+payments,payment_status,FAILED,13,failed,Failed
+payments,payment_status,REFUNDED,10,refunded,Refunded
+shipments,carrier,BluePeak Shipping,27001,bluepeak shipping,BluePeak Shipping
+shipments,carrier,ParcelPath,26992,parcelpath,ParcelPath
+shipments,carrier,PostalWay,26753,postalway,PostalWay
+shipments,carrier,United Parcel Network,26613,united parcel network,United Parcel Network
+shipments,carrier,NorthStar Logistics,26602,northstar logistics,NorthStar Logistics
+shipments,carrier,RapidRoute,26488,rapidroute,RapidRoute
+shipments,carrier,PARCELPATH,83,parcelpath,ParcelPath
+shipments,carrier,RAPIDROUTE,81,rapidroute,RapidRoute
+shipments,carrier,NorthStar_Logistics,76,northstar logistics,NorthStar Logistics
+shipments,carrier,UNITED PARCEL NETWORK,75,united parcel network,United Parcel Network
+shipments,carrier,United_Parcel_Network,74,united parcel network,United Parcel Network
+shipments,carrier,BluePeak_Shipping,74,bluepeak shipping,BluePeak Shipping
+shipments,carrier,BLUEPEAK SHIPPING,74,bluepeak shipping,BluePeak Shipping
+shipments,carrier,NORTHSTAR LOGISTICS,72,northstar logistics,NorthStar Logistics
+shipments,carrier,POSTALWAY,68,postalway,PostalWay
+shipments,delivery_status,Delivered,139392,delivered,Delivered
+shipments,delivery_status,Delayed,7136,delayed,Delayed
+shipments,delivery_status,In Transit,7130,in transit,In Transit
+shipments,delivery_status,Out for Delivery,6953,out for delivery,Out for Delivery
+shipments,delivery_status,DELIVERED,391,delivered,Delivered
+shipments,delivery_status,OUT FOR DELIVERY,22,out for delivery,Out for Delivery
+shipments,delivery_status,IN TRANSIT,20,in transit,In Transit
+shipments,delivery_status,In_Transit,19,in transit,In Transit
+shipments,delivery_status,Out_for_Delivery,18,out for delivery,Out for Delivery
+shipments,delivery_status,DELAYED,12,delayed,Delayed
+shipments,origin_state,Nebraska,10895,nebraska,Nebraska
+shipments,origin_state,Montana,10628,montana,Montana
+shipments,origin_state,Colorado,9857,colorado,Colorado
+shipments,origin_state,New Mexico,8547,new mexico,New Mexico
+shipments,origin_state,Vermont,7986,vermont,Vermont
+shipments,origin_state,Arkansas,7774,arkansas,Arkansas
+shipments,origin_state,West Virginia,6786,west virginia,West Virginia
+shipments,origin_state,Alabama,5851,alabama,Alabama
+shipments,origin_state,Wyoming,5165,wyoming,Wyoming
+shipments,origin_state,Georgia,4236,georgia,Georgia
+shipments,origin_state,Maryland,3620,maryland,Maryland
+shipments,origin_state,Alaska,3442,alaska,Alaska
+shipments,origin_state,Ohio,3199,ohio,Ohio
+shipments,origin_state,Oregon,2990,oregon,Oregon
+shipments,origin_state,Minnesota,2906,minnesota,Minnesota
+shipments,origin_state,Idaho,2868,idaho,Idaho
+shipments,origin_state,Texas,2852,texas,Texas
+shipments,origin_state,Indiana,2848,indiana,Indiana
+shipments,origin_state,Massachusetts,2745,massachusetts,Massachusetts
+shipments,origin_state,New York,2677,new york,New York
+shipments,origin_state,Wisconsin,2385,wisconsin,Wisconsin
+shipments,origin_state,North Dakota,2375,north dakota,North Dakota
+shipments,origin_state,Virginia,2374,virginia,Virginia
+shipments,origin_state,South Dakota,2347,south dakota,South Dakota
+shipments,origin_state,Michigan,2246,michigan,Michigan
+shipments,origin_state,Kentucky,2125,kentucky,Kentucky
+shipments,origin_state,Nevada,2124,nevada,Nevada
+shipments,origin_state,Louisiana,2124,louisiana,Louisiana
+shipments,origin_state,New Hampshire,2106,new hampshire,New Hampshire
+shipments,origin_state,South Carolina,1976,south carolina,South Carolina
+shipments,origin_state,Hawaii,1948,hawaii,Hawaii
+shipments,origin_state,Missouri,1908,missouri,Missouri
+shipments,origin_state,Delaware,1884,delaware,Delaware
+shipments,origin_state,Maine,1834,maine,Maine
+shipments,origin_state,Washington,1826,washington,Washington
+shipments,origin_state,Oklahoma,1820,oklahoma,Oklahoma
+shipments,origin_state,Utah,1659,utah,Utah
+shipments,origin_state,Illinois,1638,illinois,Illinois
+shipments,origin_state,Florida,1529,florida,Florida
+shipments,origin_state,Pennsylvania,1420,pennsylvania,Pennsylvania
+shipments,origin_state,District of Columbia,1378,district of columbia,District of Columbia
+shipments,origin_state,Kansas,1359,kansas,Kansas
+shipments,origin_state,California,1350,california,California
+shipments,origin_state,Connecticut,1330,connecticut,Connecticut
+shipments,origin_state,New Jersey,1203,new jersey,New Jersey
+shipments,origin_state,Iowa,1185,iowa,Iowa
+shipments,origin_state,North Carolina,1148,north carolina,North Carolina
+shipments,origin_state,Arizona,1082,arizona,Arizona
+shipments,origin_state,Rhode Island,1067,rhode island,Rhode Island
+shipments,origin_state,Mississippi,995,mississippi,Mississippi
+shipments,origin_state,Tennessee,851,tennessee,Tennessee
+shipments,origin_state,MONTANA,32,montana,Montana
+shipments,origin_state,NEBRASKA,29,nebraska,Nebraska
+shipments,origin_state,VERMONT,29,vermont,Vermont
+shipments,origin_state,New_Mexico,26,new mexico,New Mexico
+shipments,origin_state,COLORADO,23,colorado,Colorado
+shipments,origin_state,ARKANSAS,22,arkansas,Arkansas
+shipments,origin_state,West_Virginia,22,west virginia,West Virginia
+shipments,origin_state,WEST VIRGINIA,18,west virginia,West Virginia
+shipments,origin_state,WYOMING,18,wyoming,Wyoming
+shipments,origin_state,ALABAMA,17,alabama,Alabama
+shipments,origin_state,NEW MEXICO,17,new mexico,New Mexico
+shipments,origin_state,GEORGIA,15,georgia,Georgia
+shipments,origin_state,MARYLAND,14,maryland,Maryland
+shipments,origin_state,North_Dakota,13,north dakota,North Dakota
+shipments,origin_state,WISCONSIN,11,wisconsin,Wisconsin
+shipments,origin_state,IDAHO,11,idaho,Idaho
+shipments,origin_state,INDIANA,11,indiana,Indiana
+shipments,origin_state,TEXAS,10,texas,Texas
+shipments,origin_state,MISSOURI,10,missouri,Missouri
+shipments,origin_state,ALASKA,10,alaska,Alaska
+shipments,origin_state,KENTUCKY,9,kentucky,Kentucky
+shipments,origin_state,CALIFORNIA,8,california,California
+shipments,origin_state,NEW JERSEY,8,new jersey,New Jersey
+shipments,origin_state,ARIZONA,8,arizona,Arizona
+shipments,origin_state,OREGON,8,oregon,Oregon
+shipments,origin_state,South_Carolina,8,south carolina,South Carolina
+shipments,origin_state,NORTH DAKOTA,8,north dakota,North Dakota
+shipments,origin_state,MINNESOTA,7,minnesota,Minnesota
+shipments,origin_state,MAINE,7,maine,Maine
+shipments,origin_state,MASSACHUSETTS,6,massachusetts,Massachusetts
+shipments,origin_state,MICHIGAN,6,michigan,Michigan
+shipments,origin_state,LOUISIANA,6,louisiana,Louisiana
+shipments,origin_state,OHIO,6,ohio,Ohio
+shipments,origin_state,PENNSYLVANIA,6,pennsylvania,Pennsylvania
+shipments,origin_state,UTAH,5,utah,Utah
+shipments,origin_state,MISSISSIPPI,5,mississippi,Mississippi
+shipments,origin_state,New_York,5,new york,New York
+shipments,origin_state,NEW HAMPSHIRE,5,new hampshire,New Hampshire
+shipments,origin_state,SOUTH CAROLINA,5,south carolina,South Carolina
+shipments,origin_state,DISTRICT OF COLUMBIA,5,district of columbia,District of Columbia
+shipments,origin_state,SOUTH DAKOTA,5,south dakota,South Dakota
+shipments,origin_state,NEVADA,5,nevada,Nevada
+shipments,origin_state,WASHINGTON,5,washington,Washington
+shipments,origin_state,New_Hampshire,5,new hampshire,New Hampshire
+shipments,origin_state,NEW YORK,4,new york,New York
+shipments,origin_state,HAWAII,4,hawaii,Hawaii
+shipments,origin_state,VIRGINIA,4,virginia,Virginia
+shipments,origin_state,FLORIDA,4,florida,Florida
+shipments,origin_state,New_Jersey,4,new jersey,New Jersey
+shipments,origin_state,KANSAS,4,kansas,Kansas
+shipments,origin_state,ILLINOIS,4,illinois,Illinois
+shipments,origin_state,CONNECTICUT,4,connecticut,Connecticut
+shipments,origin_state,North_Carolina,4,north carolina,North Carolina
+shipments,origin_state,South_Dakota,3,south dakota,South Dakota
+shipments,origin_state,OKLAHOMA,3,oklahoma,Oklahoma
+shipments,origin_state,Rhode_Island,2,rhode island,Rhode Island
+shipments,origin_state,RHODE ISLAND,2,rhode island,Rhode Island
+shipments,origin_state,District_of_Columbia,2,district of columbia,District of Columbia
+shipments,origin_state,DELAWARE,1,delaware,Delaware
+shipments,origin_state,TENNESSEE,1,tennessee,Tennessee
+shipments,origin_state,NORTH CAROLINA,1,north carolina,North Carolina
+returns,reason,No Longer Needed,2213,no longer needed,No Longer Needed
+returns,reason,Not as Described,2034,not as described,Not as Described
+returns,reason,Damaged,1992,damaged,Damaged
+returns,reason,Size or Fit,1618,size or fit,Size or Fit
+returns,reason,Defective,1203,defective,Defective
+returns,reason,Arrived Late,1146,arrived late,Arrived Late
+returns,reason,Wrong Item,960,wrong item,Wrong Item
+returns,reason,Missing Parts,602,missing parts,Missing Parts
+returns,reason,SIZE OR FIT,13,size or fit,Size or Fit
+returns,reason,No_Longer_Needed,13,no longer needed,No Longer Needed
+returns,reason,NOT AS DESCRIBED,9,not as described,Not as Described
+returns,reason,WRONG ITEM,9,wrong item,Wrong Item
+returns,reason,NO LONGER NEEDED,8,no longer needed,No Longer Needed
+returns,reason,Not_as_Described,8,not as described,Not as Described
+returns,reason,Arrived_Late,7,arrived late,Arrived Late
+returns,reason,DAMAGED,7,damaged,Damaged
+returns,reason,ARRIVED LATE,4,arrived late,Arrived Late
+returns,reason,Size_or_Fit,4,size or fit,Size or Fit
+returns,reason,DEFECTIVE,4,defective,Defective
+returns,reason,Wrong_Item,4,wrong item,Wrong Item
+returns,reason,MISSING PARTS,1,missing parts,Missing Parts
+returns,reason,Missing_Parts,1,missing parts,Missing Parts
+returns,return_status,Refunded,7991,refunded,Refunded
+returns,return_status,Requested,1357,requested,Requested
+returns,return_status,In Review,1043,in review,In Review
+returns,return_status,Rejected,847,rejected,Rejected
+returns,return_status,Exchange,561,exchange,Exchange
+returns,return_status,REFUNDED,46,refunded,Refunded
+returns,return_status,In_Review,5,in review,In Review
+returns,return_status,IN REVIEW,5,in review,In Review
+returns,return_status,REQUESTED,5,requested,Requested
+returns,return_status,REJECTED,4,rejected,Rejected
+returns,return_status,EXCHANGE,2,exchange,Exchange
+reviews,verified_purchase,True,43394,true,True
+reviews,verified_purchase,False,1089,false,False
+reviews,verified_purchase,TRUE,151,true,True
+reviews,verified_purchase,FALSE,4,false,False
+reviews,review_title,Could be better,5637,could be better,Could be better
+reviews,review_title,Works as expected,5599,works as expected,Works as expected
+reviews,review_title,Not what I expected,5564,not what i expected,Not what I expected
+reviews,review_title,Great value,5551,great value,Great value
+reviews,review_title,Disappointed,5546,disappointed,Disappointed
+reviews,review_title,Good purchase,5515,good purchase,Good purchase
+reviews,review_title,Five stars,5507,five stars,Five stars
+reviews,review_title,Arrived in good shape,5464,arrived in good shape,Arrived in good shape
+reviews,review_title,GREAT VALUE,29,great value,Great value
+reviews,review_title,Great_value,23,great value,Great value
+reviews,review_title,Not_what_I_expected,22,not what i expected,Not what I expected
+reviews,review_title,WORKS AS EXPECTED,22,works as expected,Works as expected
+reviews,review_title,Five_stars,18,five stars,Five stars
+reviews,review_title,Arrived_in_good_shape,17,arrived in good shape,Arrived in good shape
+reviews,review_title,COULD BE BETTER,17,could be better,Could be better
+reviews,review_title,Good_purchase,17,good purchase,Good purchase
+reviews,review_title,ARRIVED IN GOOD SHAPE,16,arrived in good shape,Arrived in good shape
+reviews,review_title,DISAPPOINTED,16,disappointed,Disappointed
+reviews,review_title,Could_be_better,15,could be better,Could be better
+reviews,review_title,GOOD PURCHASE,14,good purchase,Good purchase
+reviews,review_title,Works_as_expected,13,works as expected,Works as expected
+reviews,review_title,NOT WHAT I EXPECTED,13,not what i expected,Not what I expected
+reviews,review_title,FIVE STARS,11,five stars,Five stars
+reviews,review_text,The product stopped working after a short time.,5624,the product stopped working after a short time.,The product stopped working after a short time.
+reviews,review_text,Customer service helped me resolve the issue.,5598,customer service helped me resolve the issue.,Customer service helped me resolve the issue.
+reviews,review_text,Quality is acceptable for the price.,5589,quality is acceptable for the price.,Quality is acceptable for the price.
+reviews,review_text,Delivery took longer than I expected.,5572,delivery took longer than i expected.,Delivery took longer than I expected.
+reviews,review_text,Packaging was okay and setup was straightforward.,5569,packaging was okay and setup was straightforward.,Packaging was okay and setup was straightforward.
+reviews,review_text,Would consider buying this again.,5508,would consider buying this again.,Would consider buying this again.
+reviews,review_text,Color and size were different from the listing.,5461,color and size were different from the listing.,Color and size were different from the listing.
+reviews,review_text,The item matched the description and has been useful.,5411,the item matched the description and has been useful.,The item matched the description and has been useful.
+reviews,review_text,THE ITEM MATCHED THE DESCRIPTION AND HAS BEEN USEFUL.,27,the item matched the description and has been useful.,The item matched the description and has been useful.
+reviews,review_text,Quality_is_acceptable_for_the_price.,25,quality is acceptable for the price.,Quality is acceptable for the price.
+reviews,review_text,DELIVERY TOOK LONGER THAN I EXPECTED.,25,delivery took longer than i expected.,Delivery took longer than I expected.
+reviews,review_text,PACKAGING WAS OKAY AND SETUP WAS STRAIGHTFORWARD.,24,packaging was okay and setup was straightforward.,Packaging was okay and setup was straightforward.
+reviews,review_text,Customer_service_helped_me_resolve_the_issue.,23,customer service helped me resolve the issue.,Customer service helped me resolve the issue.
+reviews,review_text,The_product_stopped_working_after_a_short_time.,23,the product stopped working after a short time.,The product stopped working after a short time.
+reviews,review_text,Would_consider_buying_this_again.,21,would consider buying this again.,Would consider buying this again.
+reviews,review_text,The_item_matched_the_description_and_has_been_useful.,21,the item matched the description and has been useful.,The item matched the description and has been useful.
+reviews,review_text,CUSTOMER SERVICE HELPED ME RESOLVE THE ISSUE.,19,customer service helped me resolve the issue.,Customer service helped me resolve the issue.
+reviews,review_text,COLOR AND SIZE WERE DIFFERENT FROM THE LISTING.,18,color and size were different from the listing.,Color and size were different from the listing.
+reviews,review_text,Color_and_size_were_different_from_the_listing.,17,color and size were different from the listing.,Color and size were different from the listing.
+reviews,review_text,Delivery_took_longer_than_I_expected.,15,delivery took longer than i expected.,Delivery took longer than I expected.
+reviews,review_text,Packaging_was_okay_and_setup_was_straightforward.,14,packaging was okay and setup was straightforward.,Packaging was okay and setup was straightforward.
+reviews,review_text,THE PRODUCT STOPPED WORKING AFTER A SHORT TIME.,13,the product stopped working after a short time.,The product stopped working after a short time.
+reviews,review_text,QUALITY IS ACCEPTABLE FOR THE PRICE.,13,quality is acceptable for the price.,Quality is acceptable for the price.
+reviews,review_text,WOULD CONSIDER BUYING THIS AGAIN.,13,would consider buying this again.,Would consider buying this again.
+support_tickets,issue_type,Late Delivery,4498,late delivery,Late Delivery
+support_tickets,issue_type,Return Request,2411,return request,Return Request
+support_tickets,issue_type,Damaged Item,2361,damaged item,Damaged Item
+support_tickets,issue_type,Order Status,2317,order status,Order Status
+support_tickets,issue_type,Wrong Item,1611,wrong item,Wrong Item
+support_tickets,issue_type,Payment Question,1560,payment question,Payment Question
+support_tickets,issue_type,Missing Item,1554,missing item,Missing Item
+support_tickets,issue_type,Refund Status,1440,refund status,Refund Status
+support_tickets,issue_type,Product Information,1185,product information,Product Information
+support_tickets,issue_type,Account Access,694,account access,Account Access
+support_tickets,issue_type,Late_Delivery,15,late delivery,Late Delivery
+support_tickets,issue_type,LATE DELIVERY,14,late delivery,Late Delivery
+support_tickets,issue_type,Order_Status,13,order status,Order Status
+support_tickets,issue_type,Refund_Status,12,refund status,Refund Status
+support_tickets,issue_type,Damaged_Item,11,damaged item,Damaged Item
+support_tickets,issue_type,ORDER STATUS,9,order status,Order Status
+support_tickets,issue_type,PAYMENT QUESTION,9,payment question,Payment Question
+support_tickets,issue_type,Wrong_Item,9,wrong item,Wrong Item
+support_tickets,issue_type,Payment_Question,8,payment question,Payment Question
+support_tickets,issue_type,Return_Request,8,return request,Return Request
+support_tickets,issue_type,MISSING ITEM,7,missing item,Missing Item
+support_tickets,issue_type,REFUND STATUS,5,refund status,Refund Status
+support_tickets,issue_type,Account_Access,5,account access,Account Access
+support_tickets,issue_type,ACCOUNT ACCESS,4,account access,Account Access
+support_tickets,issue_type,WRONG ITEM,4,wrong item,Wrong Item
+support_tickets,issue_type,DAMAGED ITEM,4,damaged item,Damaged Item
+support_tickets,issue_type,PRODUCT INFORMATION,3,product information,Product Information
+support_tickets,issue_type,RETURN REQUEST,3,return request,Return Request
+support_tickets,issue_type,Product_Information,3,product information,Product Information
+support_tickets,issue_type,Missing_Item,2,missing item,Missing Item
+support_tickets,channel,Email,4007,email,Email
+support_tickets,channel,Social,3977,social,Social
+support_tickets,channel,Chat,3943,chat,Chat
+support_tickets,channel,Phone,3901,phone,Phone
+support_tickets,channel,Web Form,3885,web form,Web Form
+support_tickets,channel,PHONE,21,phone,Phone
+support_tickets,channel,SOCIAL,16,social,Social
+support_tickets,channel,Web_Form,14,web form,Web Form
+support_tickets,channel,CHAT,12,chat,Chat
+support_tickets,channel,EMAIL,12,email,Email
+support_tickets,channel,WEB FORM,11,web form,Web Form
+support_tickets,priority,Normal,11308,normal,Normal
+support_tickets,priority,High,4332,high,High
+support_tickets,priority,Low,3113,low,Low
+support_tickets,priority,Urgent,986,urgent,Urgent
+support_tickets,priority,NORMAL,40,normal,Normal
+support_tickets,priority,HIGH,16,high,High
+support_tickets,priority,LOW,10,low,Low
+support_tickets,priority,URGENT,2,urgent,Urgent
+support_tickets,status,Resolved,15133,resolved,Resolved
+support_tickets,status,Open,1752,open,Open
+support_tickets,status,Closed,1587,closed,Closed
+support_tickets,status,Escalated,1262,escalated,Escalated
+support_tickets,status,RESOLVED,50,resolved,Resolved
+support_tickets,status,ESCALATED,8,escalated,Escalated
+support_tickets,status,OPEN,6,open,Open
+support_tickets,status,CLOSED,5,closed,Closed
+sellers,seller_type,Small Business,603,small business,Small Business
+sellers,seller_type,Individual,452,individual,Individual
+sellers,seller_type,Enterprise,131,enterprise,Enterprise
+sellers,seller_type,small business,6,small business,Small Business
+sellers,seller_type,individual,6,individual,Individual
+sellers,seller_type,enterprise,2,enterprise,Enterprise
+sellers,fulfilment_model,Marketplace Fulfilled,722,marketplace fulfilled,Marketplace Fulfilled
+sellers,fulfilment_model,Seller Fulfilled,458,seller fulfilled,Seller Fulfilled
+sellers,fulfilment_model,seller fulfilled,11,seller fulfilled,Seller Fulfilled
+sellers,fulfilment_model,marketplace fulfilled,9,marketplace fulfilled,Marketplace Fulfilled
+sellers,account_status,Active,1108,active,Active
+sellers,account_status,Under Review,36,under review,Under Review
+sellers,account_status,Suspended,27,suspended,Suspended
+sellers,account_status,Closed,18,closed,Closed
+sellers,account_status,active,10,active,Active
+sellers,account_status,suspended,1,suspended,Suspended
+sellers,home_state,West Virginia,38,west virginia,West Virginia
+sellers,home_state,Georgia,34,georgia,Georgia
+sellers,home_state,Massachusetts,31,massachusetts,Massachusetts
+sellers,home_state,Arkansas,30,arkansas,Arkansas
+sellers,home_state,Maine,30,maine,Maine
+sellers,home_state,Indiana,29,indiana,Indiana
+sellers,home_state,Ohio,29,ohio,Ohio
+sellers,home_state,Alabama,28,alabama,Alabama
+sellers,home_state,Wyoming,28,wyoming,Wyoming
+sellers,home_state,Hawaii,28,hawaii,Hawaii
+sellers,home_state,New Hampshire,28,new hampshire,New Hampshire
+sellers,home_state,South Dakota,27,south dakota,South Dakota
+sellers,home_state,Idaho,26,idaho,Idaho
+sellers,home_state,Colorado,25,colorado,Colorado
+sellers,home_state,Maryland,25,maryland,Maryland
+sellers,home_state,North Dakota,25,north dakota,North Dakota
+sellers,home_state,Alaska,24,alaska,Alaska
+sellers,home_state,Delaware,24,delaware,Delaware
+sellers,home_state,Michigan,24,michigan,Michigan
+sellers,home_state,California,24,california,California
+sellers,home_state,Texas,23,texas,Texas
+sellers,home_state,Minnesota,23,minnesota,Minnesota
+sellers,home_state,Missouri,23,missouri,Missouri
+sellers,home_state,Rhode Island,23,rhode island,Rhode Island
+sellers,home_state,North Carolina,23,north carolina,North Carolina
+sellers,home_state,Vermont,22,vermont,Vermont
+sellers,home_state,New Mexico,22,new mexico,New Mexico
+sellers,home_state,Oklahoma,22,oklahoma,Oklahoma
+sellers,home_state,Kentucky,22,kentucky,Kentucky
+sellers,home_state,Iowa,22,iowa,Iowa
+sellers,home_state,New Jersey,22,new jersey,New Jersey
+sellers,home_state,Tennessee,22,tennessee,Tennessee
+sellers,home_state,Montana,21,montana,Montana
+sellers,home_state,Oregon,21,oregon,Oregon
+sellers,home_state,South Carolina,21,south carolina,South Carolina
+sellers,home_state,District of Columbia,21,district of columbia,District of Columbia
+sellers,home_state,Connecticut,21,connecticut,Connecticut
+sellers,home_state,Illinois,20,illinois,Illinois
+sellers,home_state,Kansas,20,kansas,Kansas
+sellers,home_state,Florida,20,florida,Florida
+sellers,home_state,Mississippi,20,mississippi,Mississippi
+sellers,home_state,Nevada,19,nevada,Nevada
+sellers,home_state,Virginia,19,virginia,Virginia
+sellers,home_state,Utah,19,utah,Utah
+sellers,home_state,Wisconsin,19,wisconsin,Wisconsin
+sellers,home_state,Nebraska,17,nebraska,Nebraska
+sellers,home_state,Washington,17,washington,Washington
+sellers,home_state,Pennsylvania,17,pennsylvania,Pennsylvania
+sellers,home_state,Arizona,17,arizona,Arizona
+sellers,home_state,New York,16,new york,New York
+sellers,home_state,Louisiana,11,louisiana,Louisiana
+sellers,home_state,IOWA,3,iowa,Iowa
+sellers,home_state,WEST VIRGINIA,1,west virginia,West Virginia
+sellers,home_state,NEVADA,1,nevada,Nevada
+sellers,home_state,LOUISIANA,1,louisiana,Louisiana
+sellers,home_state,SOUTH DAKOTA,1,south dakota,South Dakota
+sellers,home_state,ARIZONA,1,arizona,Arizona
+sellers,home_state,KENTUCKY,1,kentucky,Kentucky
+sellers,home_state,OKLAHOMA,1,oklahoma,Oklahoma
+sellers,home_state,TENNESSEE,1,tennessee,Tennessee
+sellers,primary_category,Grocery,152,grocery,Grocery
+sellers,primary_category,Beauty,138,beauty,Beauty
+sellers,primary_category,Books & Media,135,books & media,Books & Media
+sellers,primary_category,Accessories,134,accessories,Accessories
+sellers,primary_category,Home & Kitchen,133,home & kitchen,Home & Kitchen
+sellers,primary_category,Toys & Games,131,toys & games,Toys & Games
+sellers,primary_category,Electronics,130,electronics,Electronics
+sellers,primary_category,Sports & Fitness,117,sports & fitness,Sports & Fitness
+sellers,primary_category,Fashion,114,fashion,Fashion
+sellers,primary_category,BEAUTY,4,beauty,Beauty
+sellers,primary_category,ACCESSORIES,4,accessories,Accessories
+sellers,primary_category,BOOKS & MEDIA,1,books & media,Books & Media
+sellers,primary_category,SPORTS & FITNESS,1,sports & fitness,Sports & Fitness
+sellers,primary_category,ELECTRONICS,1,electronics,Electronics
+sellers,primary_category,GROCERY,1,grocery,Grocery
+sellers,primary_category,FASHION,1,fashion,Fashion
