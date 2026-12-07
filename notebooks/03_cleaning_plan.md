@@ -69,3 +69,7 @@
 | D8 | Missing revenue and refund inputs | Never filled in. Flag and show counts. | No invented numbers. |
 
 Standing rules: missing categories become "Unknown"; rows are never deleted for a missing category; full_name, email and phone are dropped from processed customers.
+
+
+Stage 5 plan: sections S1 to S8 as above, one log entry per action.
+
