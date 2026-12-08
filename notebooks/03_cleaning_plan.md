@@ -70,6 +70,8 @@
 
 Standing rules: missing categories become "Unknown"; rows are never deleted for a missing category; full_name, email and phone are dropped from processed customers.
 
+"S6: compare by calendar day when a time is 00:00:00 (A-25)."
+
 
 Stage 5 plan: sections S1 to S8 as above, one log entry per action.
 
