@@ -67,6 +67,11 @@
 | D6 | On-time rule | Needs delivered date and promised date. Exclude and count the rest. | KPI 3 cannot be judged without both. |
 | D7 | Orders with no header | Quarantine table. Other orphans: left join, "Unknown", flag. | Avoids silent row loss. |
 | D8 | Missing revenue and refund inputs | Never filled in. Flag and show counts. | No invented numbers. |
+| D9 |repeated foreign keys | (payments.order_id, shipments.order_id, reviews.order_item_id) are | kept and flagged, not removed.|
+
+
+
+Keys stay empty when unknown; the Unknown member is added to the dimension tables in Stage 9.
 
 Standing rules: missing categories become "Unknown"; rows are never deleted for a missing category; full_name, email and phone are dropped from processed customers.
 
