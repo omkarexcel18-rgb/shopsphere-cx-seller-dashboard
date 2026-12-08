@@ -80,3 +80,12 @@ Standing rules: missing categories become "Unknown"; rows are never deleted for 
 
 Stage 5 plan: sections S1 to S8 as above, one log entry per action.
 
+A-28 (found in Stage 5): IDs ending in "-R" repeat another row (same order, amount and time) in payments (4), shipments (2) and reviews (1). Revises D9: keep the plain ID, remove the -R row (proposed, pending the check).
+Note: returns and reviews pointing at quarantined order items (31 and 87 extra orphans) are excluded from KPI 4 and KPI 5 in S6.
+
+A-28 (confirmed): 0.2% of IDs in 8 tables end in "-R"; all orphan keys re-link once removed (12 of 12 links, 100%).
+
+
+A-22 (revised): the 359 "missing" order headers exist with a "-R" suffix; they were not lost. D7 quarantine stays as a safety net and is expected to be empty.
+D10: remove the -R suffix from the table's own ID before duplicates are removed.
+
