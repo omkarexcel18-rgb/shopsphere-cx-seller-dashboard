@@ -86,6 +86,11 @@ Note: returns and reviews pointing at quarantined order items (31 and 87 extra o
 A-28 (confirmed): 0.2% of IDs in 8 tables end in "-R"; all orphan keys re-link once removed (12 of 12 links, 100%).
 
 
-A-22 (revised): the 359 "missing" order headers exist with a "-R" suffix; they were not lost. D7 quarantine stays as a safety net and is expected to be empty.
-D10: remove the -R suffix from the table's own ID before duplicates are removed.
+A-22 (resolved): the 359 order headers were never missing. Their IDs carried a "-R" suffix (A-28, D10). After the repair, orders has 0 orphan rows in order_items, payments and shipments, the quarantine is empty, and all 40 orphan support tickets re-link. D7 quarantine stays in the code as a safety net.
 
+A-15 (corrected): the 57 "non-delivered status with a delivered date" were N/A placeholders, not dates. After cleaning, 0 such shipments remain. Delivered shipments with no delivered date: 1,233 (822 blank + N/A placeholders + unparsed). Excluded from KPI 3 and counted.
+
+A-23 (resolved): after the -R repair every Delivered or Shipped order has a shipment (shipment_gap = 0). All 8,108 Processing orders have a shipment (status_conflict is true for all of them).
+
+A-25 (resolved): 0 impossible date orders under the calendar-day rule. The earlier 451, 6 and 7 came from date-only values and from truncated dates misread by pandas.
+Stage 7 list: crosstab order_status x delivery_status; is_active products in orders.
