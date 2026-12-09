@@ -1,0 +1,17 @@
+step,table,feature,rule,rows,values,missing
+F1,orders,order_date,calendar date of the order,180000,180000,0
+F1,orders,order_month,first day of the order month (monthly KPIs use the order date),180000,180000,0
+F1,orders,promised_days,calendar days from order date to promised date,180000,178949,1051
+F1,orders,items_in_order,number of order items,180000,180000,0
+F1,orders,order_value,"sum of line_revenue, without tax and shipping; missing if no line is computable",180000,178249,1751
+F1,orders,items_not_computable,items in the order with no computable revenue (D8),180000,180000,0
+F1,orders,order_value_incomplete,true if at least one item has no computable revenue,180000,180000,0
+F1,shipments,handling_days,days from order to shipped (calendar days when a time is 00:00:00),162123,160674,1449
+F1,shipments,transit_days,days from shipped to delivered,162123,138204,23919
+F1,shipments,delivery_days,days from order to delivered,162123,139454,22669
+F1,shipments,days_vs_promise,"delivered date minus promised date in calendar days, eligible shipments only",162123,138656,23467
+F1,shipments,days_late,"days_vs_promise with early deliveries set to 0, eligible shipments only",162123,138656,23467
+F1,shipments,is_late,"delivered date after promised date, eligible shipments only",162123,138656,23467
+F1,shipments,multiple_attempts,more than one delivery attempt,162123,161201,922
+F1,shipments,delivery_month,first day of the delivered month (on-time KPI uses the delivered date),162123,139454,22669
+F1,shipments,shipped_month,first day of the shipped month (handling KPI uses the shipped date),162123,160674,1449
