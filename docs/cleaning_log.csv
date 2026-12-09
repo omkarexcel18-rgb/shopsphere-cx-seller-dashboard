@@ -1,0 +1,96 @@
+step,table,anomaly,rule,rows_before,rows_after,rows_removed,cells_changed,decision,note
+S1,customers,A-02,trim spaces; blank and placeholder words -> missing,60120,60120,0,4210,standing rules,
+S1,order_items,A-12,trim spaces; blank and placeholder words -> missing,259383,259383,0,11091,standing rules,
+S1,orders,"A-06, A-09",trim spaces; blank and placeholder words -> missing,180360,180360,0,299163,standing rules,
+S1,payments,A-14,trim spaces; blank and placeholder words -> missing,180360,180360,0,9608,standing rules,
+S1,products,A-10,trim spaces; blank and placeholder words -> missing,25050,25050,0,1674,standing rules,
+S1,returns,A-16,trim spaces; blank and placeholder words -> missing,12024,12024,0,776,standing rules,
+S1,reviews,A-17,trim spaces; blank and placeholder words -> missing,45090,45090,0,3007,standing rules,
+S1,shipments,A-15,trim spaces; blank and placeholder words -> missing,162447,162447,0,33335,standing rules,
+S1,support_tickets,A-18,trim spaces; blank and placeholder words -> missing,20000,20000,0,6785,standing rules,
+S1,sellers,A-19,trim spaces; blank and placeholder words -> missing,1200,1200,0,36,standing rules,
+S1,customers,A-02 personal data,"drop full_name, email, phone",60120,60120,0,0,standing rule,columns 12 -> 9
+S2,customers,A-04,map spelling variants to one label,60120,60120,0,594,A-04 mapping table,
+S2,orders,A-08,map spelling variants to one label,180360,180360,0,1784,A-04 mapping table,
+S2,products,A-10,map spelling variants to one label,25050,25050,0,397,A-04 mapping table,
+S2,payments,A-14,map spelling variants to one label,180360,180360,0,1820,A-04 mapping table,
+S2,shipments,A-15,map spelling variants to one label,162447,162447,0,1719,A-04 mapping table,
+S2,returns,A-16,map spelling variants to one label,12024,12024,0,159,A-04 mapping table,
+S2,reviews,A-17,map spelling variants to one label,45090,45090,0,729,A-04 mapping table,
+S2,support_tickets,A-18,map spelling variants to one label,20000,20000,0,371,A-04 mapping table,
+S2,sellers,A-20,map spelling variants to one label,1200,1200,0,69,A-04 mapping table,
+S2b,customers,A-28,remove the -R suffix from the table's own ID,60120,60120,0,120,D10,1 now repeat a plain ID and are removed in S4
+S2b,order_items,A-28,remove the -R suffix from the table's own ID,259383,259383,0,518,D10,3 now repeat a plain ID and are removed in S4
+S2b,orders,A-28,remove the -R suffix from the table's own ID,180360,180360,0,360,D10,1 now repeat a plain ID and are removed in S4
+S2b,payments,A-28,remove the -R suffix from the table's own ID,180360,180360,0,360,D10,4 now repeat a plain ID and are removed in S4
+S2b,products,A-28,remove the -R suffix from the table's own ID,25050,25050,0,50,D10,0 now repeat a plain ID and are removed in S4
+S2b,returns,A-28,remove the -R suffix from the table's own ID,12024,12024,0,24,D10,0 now repeat a plain ID and are removed in S4
+S2b,reviews,A-28,remove the -R suffix from the table's own ID,45090,45090,0,90,D10,1 now repeat a plain ID and are removed in S4
+S2b,shipments,A-28,remove the -R suffix from the table's own ID,162447,162447,0,324,D10,2 now repeat a plain ID and are removed in S4
+S3,customers,A-05,repair underscore dates; convert to datetime; after today -> missing,60120,60120,0,0,D3,"signup_date: date-only 1,082, repaired 0, unparsed 0, after today 0"
+S3,orders,A-27,repair underscore dates; convert to datetime; after today -> missing,180360,180360,0,11,D3,"order_datetime: date-only 3,246, repaired 0, unparsed 0, after today 0; promised_delivery_date: date-only 179,308, repaired 0, unparsed 11, after today 0"
+S3,products,A-27,repair underscore dates; convert to datetime; after today -> missing,25050,25050,0,71,D3,"listing_date: date-only 0, repaired 71, unparsed 0, after today 0"
+S3,payments,A-27,repair underscore dates; convert to datetime; after today -> missing,180360,180360,0,612,D3,"payment_datetime: date-only 0, repaired 612, unparsed 0, after today 0"
+S3,shipments,A-27,repair underscore dates; convert to datetime; after today -> missing,162447,162447,0,853,D3,"shipped_datetime: date-only 2,892, repaired 455, unparsed 11, after today 0; delivered_datetime: date-only 2,517, repaired 383, unparsed 4, after today 0"
+S3,returns,"A-16, A-27",repair underscore dates; convert to datetime; after today -> missing,12024,12024,0,107,D3,"return_request_date: date-only 215, repaired 59, unparsed 1, after today 47"
+S3,reviews,A-27,repair underscore dates; convert to datetime; after today -> missing,45090,45090,0,175,D3,"review_datetime: date-only 799, repaired 159, unparsed 4, after today 12"
+S3,support_tickets,A-26,repair underscore dates; convert to datetime; after today -> missing,20000,20000,0,0,D3,"created_datetime: date-only 0, repaired 0, unparsed 0, after today 0"
+S3,sellers,A-26,repair underscore dates; convert to datetime; after today -> missing,1200,1200,0,0,D3,"onboarding_date: date-only 0, repaired 0, unparsed 0, after today 0"
+S3b,order_items,A-11,convert number and true/false columns,259383,259383,0,0,D8,"1,290,707 numeric values converted"
+S3b,payments,A-14,convert number and true/false columns,180360,180360,0,0,D8,"358,399 numeric values converted"
+S3b,products,A-10,convert number and true/false columns,25050,25050,0,0,D8,"50,100 numeric values converted"
+S3b,shipments,A-15,convert number and true/false columns,162447,162447,0,0,D8,"161,525 numeric values converted"
+S3b,returns,A-16,convert number and true/false columns,12024,12024,0,0,D8,"11,927 numeric values converted"
+S3b,reviews,A-17,convert number and true/false columns,45090,45090,0,0,D8,"89,561 numeric values converted"
+S3b,support_tickets,A-18,convert number and true/false columns,20000,20000,0,0,D8,"34,342 numeric values converted"
+S3b,sellers,A-19,convert number and true/false columns,1200,1200,0,0,D8,"1,190 numeric values converted"
+S4,customers,A-03,keep one row per ID (D4),60120,60000,120,0,D4,identical 119; differing 1
+S4,orders,A-07,keep one row per ID (D4),180360,180000,360,0,D4,identical 348; differing 12
+S4,products,A-10,keep one row per ID (D4),25050,25000,50,0,D4,identical 50; differing 0
+S4,order_items,A-13,keep one row per ID (D4),259383,258865,518,0,D4,identical 518; differing 0
+S4,payments,A-14,keep one row per ID (D4),180360,180000,360,0,D4,identical 360; differing 0
+S4,shipments,A-15,keep one row per ID (D4),162447,162123,324,0,D4,identical 300; differing 24
+S4,returns,A-16,keep one row per ID (D4),12024,12000,24,0,D4,identical 23; differing 1
+S4,reviews,A-17,keep one row per ID (D4),45090,45000,90,0,D4,identical 86; differing 4
+S4,support_tickets,A-18,keep one row per ID (D4),20000,20000,0,0,D4,identical 0; differing 0
+S4,sellers,A-19,keep one row per ID (D4),1200,1200,0,0,D4,identical 0; differing 0
+S5,order_items,A-12,recover missing seller_id from the product; flag mismatch,258865,258865,0,1751,D5,"missing before 1,751; recovered 1,751; still missing 0; mismatch flagged 1,025"
+S5,order_items,A-22,rows whose order has no header move to quarantine,258865,258865,0,0,D7,0 distinct order_ids
+S5,payments,A-22,rows whose order has no header move to quarantine,180000,180000,0,0,D7,0 distinct order_ids
+S5,shipments,A-22,rows whose order has no header move to quarantine,162123,162123,0,0,D7,0 distinct order_ids
+S5,order_items,A-21,key status column for order_id,258865,258865,0,0,D7,missing 0; orphan 0
+S5,order_items,A-21,key status column for product_id,258865,258865,0,1886,D7,"missing 1,886; orphan 0"
+S5,order_items,A-21,key status column for seller_id,258865,258865,0,0,D7,missing 0; orphan 0
+S5,orders,A-21,key status column for customer_id,180000,180000,0,1037,D7,"missing 1,037; orphan 0"
+S5,payments,A-21,key status column for order_id,180000,180000,0,0,D7,missing 0; orphan 0
+S5,shipments,A-21,key status column for order_id,162123,162123,0,0,D7,missing 0; orphan 0
+S5,returns,A-21,key status column for order_item_id,12000,12000,0,0,D7,missing 0; orphan 0
+S5,reviews,A-21,key status column for order_item_id,45000,45000,0,0,D7,missing 0; orphan 0
+S5,reviews,A-21,key status column for customer_id,45000,45000,0,0,D7,missing 0; orphan 0
+S5,reviews,A-21,key status column for product_id,45000,45000,0,0,D7,missing 0; orphan 0
+S5,support_tickets,A-21,key status column for order_id,20000,20000,0,0,D7,missing 0; orphan 0
+S5,support_tickets,A-21,key status column for customer_id,20000,20000,0,0,D7,missing 0; orphan 0
+S5,products,A-21,key status column for seller_id,25000,25000,0,0,D7,missing 0; orphan 0
+S5,payments,A-14 / A-15 / A-17,flag repeated order_id,180000,180000,0,0,D9,
+S5,shipments,A-14 / A-15 / A-17,flag repeated order_id,162123,162123,0,0,D9,
+S5,reviews,A-14 / A-15 / A-17,flag repeated order_item_id,45000,45000,0,0,D9,
+S5,returns,A-14 / A-15 / A-17,flag repeated order_item_id,12000,12000,0,0,D9,
+S6,order_items,A-11,flag revenue_not_computable,258865,258865,0,3690,D8,
+S6,orders,A-06,"status_group: Completed, Failed or Unknown",180000,180000,0,1093,D1,
+S6,orders,A-23,flag status_conflict,180000,180000,0,8108,D2,
+S6,orders,A-23,flag shipment_gap,180000,180000,0,0,D2,
+S6,orders,A-26,flag promised_delivery_date_after_window,180000,180000,0,1119,D3,
+S6,shipments,A-26,flag shipped_datetime_after_window,162123,162123,0,287,D3,
+S6,shipments,A-26,flag delivered_datetime_after_window,162123,162123,0,1271,D3,
+S6,returns,A-26,flag return_request_date_after_window,12000,12000,0,416,D3,
+S6,reviews,A-26,flag review_datetime_after_window,45000,45000,0,1340,D3,
+S6,support_tickets,A-26,flag created_datetime_after_window,20000,20000,0,80,D3,
+S6,shipments,A-25,flag shipped_before_order,162123,162123,0,0,D11,
+S6,shipments,A-25,flag delivered_before_shipped,162123,162123,0,0,D11,
+S6,orders,A-25,flag promised_before_order,180000,180000,0,0,D11,
+S6,shipments,A-15,on_time_eligibility,162123,162123,0,23467,D6,"{'eligible': 138656, 'no delivered date': 22669, 'no promised date': 798}"
+S6,shipments,A-15,flag delivered_no_date,162123,162123,0,1233,D6,
+S6,returns,A-16,flag refund_missing,12000,12000,0,97,D8,
+S6,returns,A-16,flag refund_countable,12000,12000,0,7964,D8,
+S6,reviews,A-17,flag rating_missing,45000,45000,0,330,D8,
+S6,support_tickets,A-18,flag csat_missing,20000,20000,0,5523,D8,

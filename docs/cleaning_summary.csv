@@ -1,0 +1,11 @@
+,raw rows,final rows,rows removed (duplicates),raw columns,final columns
+customers,60120,60000,120,12,9
+order_items,259383,258865,518,9,16
+orders,180360,180000,360,11,17
+payments,180360,180000,360,7,9
+products,25050,25000,50,11,12
+returns,12024,12000,24,6,13
+reviews,45090,45000,90,10,18
+shipments,162447,162123,324,9,17
+support_tickets,20000,20000,0,10,14
+sellers,1200,1200,0,9,9
