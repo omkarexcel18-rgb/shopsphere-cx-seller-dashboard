@@ -12,3 +12,12 @@
 | is_late | shipments | Delivered date after promised date; only eligible shipments (D6) | KPI 3 |
 | multiple_attempts | shipments | More than one delivery attempt | Experience question |
 | delivery_month, shipped_month | shipments | First day of the delivered or shipped month | KPIs 3 and 7 by month |
+| total_orders, completed_orders, failed_orders | customers | Order counts by status group; orders with a blank customer are excluded | Customer KPIs |
+| total_order_value, avg_order_value | customers | Sum and average of order_value of completed orders, before refunds | Customer value |
+| is_buyer, is_repeat_buyer | customers | 1+ and 2+ completed orders (KPI 8) | KPI 8 |
+| repeat_eligible | customers | First order at least 90 days before 31 Oct 2026 (D12) | KPI 8 denominator |
+| first_order_delivery | customers | Late, On time or Not judged for the first completed order | Experience question |
+| order_segment, value_segment | customers | Frequency groups, and thirds of buyers by total value (relative) | Segments |
+| first_order_before_signup | customers | First order dated before signup; flagged, not changed | Data limitation |
+
+D12: the repeat rate counts only buyers whose first order is at least 90 days old at 31 Oct 2026; cohorts use the first order month, not the signup month.
