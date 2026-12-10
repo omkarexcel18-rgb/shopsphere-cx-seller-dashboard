@@ -1,4 +1,34 @@
 step,table,feature,rule,rows,values,missing
+F3,order_items,item_order_status,status group of the item's order (D1),258865,258865,0
+F3,order_items,item_order_month,first day of the order month,258865,258865,0
+F3,order_items,category,"product category, missing if the product or its category is missing",258865,254675,4190
+F3,order_items,is_returned,the item has a return record,258865,258865,0
+F3,order_items,return_reason,reason of the return,258865,11836,247029
+F3,order_items,return_status,status of the return,258865,11842,247023
+F3,order_items,refund_countable_amount,refund of a Refunded return with an amount (D8),258865,7964,250901
+F3,order_items,net_line_revenue,line_revenue minus the countable refund (KPI 1),258865,255175,3690
+F3,order_items,order_is_late,the item's order was delivered late; missing if not judged (D6),258865,199335,59530
+F3,order_items,order_handling_days,average handling days of the item's order shipments,258865,230947,27918
+F3,sellers,items_sold,items in completed orders,1200,1200,0
+F3,sellers,completed_orders,distinct completed orders (D1),1200,1200,0
+F3,sellers,gross_revenue,sum of line_revenue,1200,1200,0
+F3,sellers,refund_amount,sum of countable refunds (D8),1200,1200,0
+F3,sellers,net_revenue,sum of net_line_revenue (KPI 1),1200,1200,0
+F3,sellers,returned_items,items with a return record,1200,1200,0
+F3,sellers,return_rate,returned items / items sold (KPI 4),1200,1200,0
+F3,sellers,judged_orders,"seller-order pairs judged on time (D6, D14)",1200,1200,0
+F3,sellers,late_orders,seller-order pairs delivered late,1200,1200,0
+F3,sellers,on_time_rate,1 - late / judged (KPI 3),1200,1200,0
+F3,sellers,avg_handling_days,mean handling days over seller-order pairs,1200,1200,0
+F3,sellers,handling_gap_days,avg handling minus declared days (KPI 7),1200,1190,10
+F3,sellers,review_count,reviews with a rating on the seller's items,1200,1200,0
+F3,sellers,avg_rating,mean rating (KPI 5),1200,1199,1
+F3,sellers,low_rating_reviews,reviews with 1 or 2 stars,1200,1200,0
+F3,sellers,low_rating_share,low rating reviews / review_count,1200,1199,1
+F3,sellers,revenue_share,net_revenue / total net revenue,1200,1200,0
+F3,sellers,revenue_rank,1 = highest net revenue,1200,1200,0
+F3,sellers,revenue_cum_share,cumulative share of revenue from rank 1 down,1200,1200,0
+F3,sellers,low_volume,fewer than 30 completed orders (D13),1200,1200,0
 F1,orders,order_date,calendar date of the order,180000,180000,0
 F1,orders,order_month,first day of the order month (monthly KPIs use the order date),180000,180000,0
 F1,orders,promised_days,calendar days from order date to promised date,180000,178949,1051
