@@ -15,3 +15,21 @@ F1,shipments,is_late,"delivered date after promised date, eligible shipments onl
 F1,shipments,multiple_attempts,more than one delivery attempt,162123,161201,922
 F1,shipments,delivery_month,first day of the delivered month (on-time KPI uses the delivered date),162123,139454,22669
 F1,shipments,shipped_month,first day of the shipped month (handling KPI uses the shipped date),162123,160674,1449
+F2,customers,total_orders,"orders of the customer, all statuses",60000,60000,0
+F2,customers,completed_orders,"Delivered, Shipped and Processing orders (D1)",60000,60000,0
+F2,customers,failed_orders,Cancelled and Payment Failed orders,60000,60000,0
+F2,customers,first_order_date,date of the first completed order,60000,18885,41115
+F2,customers,last_order_date,date of the last completed order,60000,18885,41115
+F2,customers,total_order_value,"sum of order_value of completed orders, before refunds",60000,18781,41219
+F2,customers,avg_order_value,average order_value of completed orders,60000,18781,41219
+F2,customers,is_buyer,at least one completed order,60000,60000,0
+F2,customers,is_repeat_buyer,"two or more completed orders, buyers only (KPI 8)",60000,18885,41115
+F2,customers,first_order_age_days,days from first order to 31 Oct 2026,60000,18885,41115
+F2,customers,repeat_eligible,first order at least 90 days old (D12),60000,18885,41115
+F2,customers,signup_month,first day of the signup month,60000,60000,0
+F2,customers,first_order_month,first day of the first order month,60000,18885,41115
+F2,customers,days_signup_to_first_order,"days from signup to first order, can be negative",60000,18885,41115
+F2,customers,first_order_before_signup,"first order dated before signup (flag, not changed)",60000,18885,41115
+F2,customers,first_order_delivery,"Late, On time or Not judged, for the first completed order",60000,18885,41115
+F2,customers,order_segment,"No completed order, One, Two or Three or more orders",60000,60000,0
+F2,customers,value_segment,thirds of buyers by total_order_value,60000,18781,41219
