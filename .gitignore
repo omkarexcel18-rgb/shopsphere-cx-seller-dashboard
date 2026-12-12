@@ -4,10 +4,11 @@ __pycache__/
 
 # Raw data: we decide later whether to publish it
 data/raw/
-
+data/processed/
+docs/feature_log_*.csv
 # System files
 Thumbs.db
-data/processed/
+
 
 
 
