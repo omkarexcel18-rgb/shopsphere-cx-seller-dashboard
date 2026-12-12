@@ -83,7 +83,7 @@ Rules referenced: D1 completed = Delivered, Shipped, Processing. D6 on-time only
 | handling_days | decimal | 1,449 | Days from order to shipped (calendar days when a time is 00:00:00) |
 | transit_days | decimal | 23,919 | Days from shipped to delivered |
 | delivery_days | decimal | 22,669 | Days from order to delivered. Compare this with the promise |
-| days_late | decimal | 23,467 | Days after the promised date, 0 if early. Eligible shipments only |
+| days_late | integer | 23,467 | Days after the promised date, 0 if early. Eligible shipments only |
 | is_late | true/false | 23,467 | Delivered after the promised date. Eligible shipments only (D6) |
 | on_time_eligibility | text | 0 | eligible, no delivered date or no promised date. Only "eligible" counts in on-time KPIs |
 | multiple_attempts | true/false | 922 | More than one delivery attempt |
