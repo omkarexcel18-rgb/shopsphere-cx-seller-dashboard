@@ -1,0 +1,126 @@
+table,column,type,missing,example
+customers,customer_id,str,0,C0000001
+customers,state,str,360,South Dakota
+customers,membership_tier,str,356,Plus
+customers,acquisition_channel,str,332,Paid Search
+customers,preferred_device,str,364,Mobile App
+customers,signup_date,datetime64[us],0,2025-03-01 17:00:47
+customers,total_orders,int64,0,16369
+customers,completed_orders,int64,0,14636
+customers,failed_orders,int64,0,1626
+customers,first_order_date,datetime64[us],41115,2025-01-01 00:00:00
+customers,last_order_date,datetime64[us],41115,2026-10-31 00:00:00
+customers,total_order_value,float64,41219,1271163.01
+customers,is_buyer,bool,0,True
+customers,is_repeat_buyer,boolean,41115,True
+customers,repeat_eligible,boolean,41115,True
+customers,first_order_month,datetime64[us],41115,2025-01-01 00:00:00
+customers,first_order_delivery,str,41115,Late
+customers,order_segment,str,0,Three or more orders
+customers,value_segment,object,41219,High value
+orders,order_id,str,0,O00000001
+orders,customer_id,str,1037,C0001976
+orders,order_datetime,datetime64[us],0,2025-06-02 14:48:52
+orders,order_date,datetime64[us],0,2025-06-02 00:00:00
+orders,order_month,datetime64[us],0,2025-06-01 00:00:00
+orders,order_status,str,1093,Shipped
+orders,status_group,str,0,Completed
+orders,shipping_speed,str,1009,Standard
+orders,source_channel,str,1052,Mobile Web
+orders,coupon_code,str,370,No coupon
+orders,sale_event,str,1071,No event
+orders,ship_to_state,str,1014,Missouri
+orders,promised_delivery_date,datetime64[s],1051,2025-06-05 00:00:00
+orders,promised_days,Int64,1051,3
+orders,items_in_order,int64,0,1
+orders,order_value,float64,1751,85.43
+orders,order_value_incomplete,bool,0,False
+order_items,order_item_id,str,0,I000000001
+order_items,order_id,str,0,O00000001
+order_items,product_id,str,1886,P0015054
+order_items,seller_id,str,0,S00013
+order_items,category,str,4190,Fashion
+order_items,quantity,Int64,1214,1
+order_items,unit_price,float64,1199,85.43
+order_items,discount_amount,float64,1277,0.0
+order_items,line_revenue,float64,3690,85.43
+order_items,item_order_status,str,0,Completed
+order_items,item_order_month,datetime64[us],0,2025-06-01 00:00:00
+order_items,is_returned,bool,0,False
+order_items,return_reason,str,247029,Wrong Item
+order_items,return_status,str,247023,Refunded
+order_items,refund_countable_amount,float64,250901,69.72
+order_items,net_line_revenue,float64,3690,85.43
+order_items,order_is_late,boolean,59530,True
+order_items,seller_mismatch,bool,0,False
+shipments,shipment_id,str,0,SHP00000001
+shipments,order_id,str,0,O00000001
+shipments,carrier,str,1317,ParcelPath
+shipments,delivery_status,str,1351,Delivered
+shipments,shipped_datetime,datetime64[us],1449,2025-06-02 19:07:34
+shipments,delivered_datetime,datetime64[us],22669,2026-04-16 13:35:23
+shipments,delivery_attempts,Int64,922,3
+shipments,handling_days,float64,1449,0.18
+shipments,transit_days,float64,23919,4.15
+shipments,delivery_days,float64,22669,4.28
+shipments,days_late,float64,23467,3.0
+shipments,is_late,boolean,23467,True
+shipments,on_time_eligibility,str,0,no delivered date
+shipments,multiple_attempts,boolean,922,True
+shipments,delivery_month,datetime64[us],22669,2026-04-01 00:00:00
+shipments,shipped_month,datetime64[us],1449,2025-06-01 00:00:00
+returns,return_id,str,0,RT00000001
+returns,order_item_id,str,0,I000149479
+returns,reason,str,164,Missing Parts
+returns,return_status,str,158,Requested
+returns,return_request_date,datetime64[us],237,2025-04-15 00:00:00
+returns,refund_amount,float64,97,26.71
+returns,refund_countable,bool,0,False
+reviews,review_id,str,0,R00000001
+reviews,order_item_id,str,0,I000018444
+reviews,customer_id,str,0,C0000225
+reviews,product_id,str,0,P0017343
+reviews,rating,Int64,330,3
+reviews,verified_purchase,boolean,450,True
+reviews,review_datetime,datetime64[us],456,2025-11-28 14:30:37
+reviews,helpful_votes,Int64,289,2
+support_tickets,ticket_id,str,0,TK00000001
+support_tickets,order_id,str,0,O00013946
+support_tickets,customer_id,str,0,C0000412
+support_tickets,issue_type,str,221,Product Information
+support_tickets,channel,str,201,Email
+support_tickets,priority,str,193,Normal
+support_tickets,status,str,197,Resolved
+support_tickets,created_datetime,datetime64[us],0,2025-03-22 02:06:31
+support_tickets,resolution_hours,float64,135,7.46
+support_tickets,csat_score,Int64,5523,5
+products,product_id,str,0,P0000001
+products,seller_id,str,0,S00012
+products,category,str,222,Electronics
+products,sub_category,str,198,Audio
+products,brand,str,231,Oakridge
+products,list_price,float64,0,115.25
+products,is_active,boolean,0,True
+sellers,seller_id,str,0,S00001
+sellers,seller_type,str,0,Small Business
+sellers,fulfilment_model,str,0,Marketplace Fulfilled
+sellers,account_status,str,0,Active
+sellers,home_state,str,7,Vermont
+sellers,primary_category,str,3,Sports & Fitness
+sellers,declared_handling_days,Int64,10,3
+sellers,onboarding_date,datetime64[us],0,2025-07-25 03:41:48
+sellers,completed_orders,int64,0,8524
+sellers,items_sold,int64,0,8661
+sellers,gross_revenue,float64,0,729718.16
+sellers,refund_amount,float64,0,26974.26
+sellers,net_revenue,float64,0,703178.45
+sellers,return_rate,float64,0,0.047223184389793324
+sellers,on_time_rate,float64,0,0.2533992583436341
+sellers,avg_rating,Float64,1,4.148859543817527
+sellers,review_count,int64,0,1666
+sellers,low_rating_share,float64,1,0.11404561824729892
+sellers,avg_handling_days,float64,0,1.0619612017979654
+sellers,handling_gap_days,float64,10,-1.9380387982020346
+sellers,revenue_share,float64,0,0.050892182719866126
+sellers,revenue_rank,Int64,0,1
+sellers,low_volume,bool,0,False
