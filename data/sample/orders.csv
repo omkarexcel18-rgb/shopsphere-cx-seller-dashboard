@@ -1,0 +1,1001 @@
+order_id,customer_id,order_datetime,order_date,order_month,order_status,status_group,shipping_speed,source_channel,coupon_code,sale_event,ship_to_state,promised_delivery_date,promised_days,items_in_order,order_value,order_value_incomplete
+O00000036,C0000012,2025-04-17 09:45:54,2025-04-17 00:00:00,2025-04-01 00:00:00,Processing,Completed,Expedited,Desktop,No coupon,No event,Tennessee,2025-04-19 00:00:00,2,1,27.02,False
+O00000055,C0000099,2025-03-16 09:43:38,2025-03-16 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Nebraska,2025-03-21 00:00:00,5,1,42.11,False
+O00000307,C0000105,2025-10-13 19:02:54,2025-10-13 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Missouri,2025-10-15 00:00:00,2,1,39.59,False
+O00000352,C0001116,2025-04-20 16:22:48,2025-04-20 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,North Carolina,2025-04-23 00:00:00,3,1,137.92,False
+O00001109,C0000020,2026-10-22 08:50:25,2026-10-22 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Same Day,Desktop,SHIPFREE,No event,Rhode Island,2026-10-23 00:00:00,1,2,278.93,False
+O00001417,C0000007,2025-05-06 03:00:15,2025-05-06 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Rhode Island,2025-05-07 00:00:00,1,1,21.23,False
+O00001499,C0000232,2026-04-01 17:41:04,2026-04-01 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Montana,2026-04-06 00:00:00,5,1,96.08,False
+O00001636,C0000018,2025-10-16 17:56:31,2025-10-16 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Pennsylvania,2025-10-18 00:00:00,2,1,24.7,False
+O00002376,C0000390,2025-10-31 20:19:56,2025-10-31 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,New Hampshire,2025-11-03 00:00:00,3,1,19.33,False
+O00002786,C0000014,2025-07-02 08:23:54,2025-07-02 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Utah,2025-07-06 00:00:00,4,2,147.14,False
+O00002863,C0000084,2025-08-25 08:36:45,2025-08-25 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,New Jersey,2025-08-29 00:00:00,4,1,740.3,False
+O00002889,C0000002,2025-09-11 17:43:17,2025-09-11 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Connecticut,2025-09-14 00:00:00,3,1,16.62,False
+O00002993,C0000669,2025-11-15 15:49:20,2025-11-15 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,North Dakota,2025-11-18 00:00:00,3,1,11.87,False
+O00002997,C0000001,2026-09-25 16:28:17,2026-09-25 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,South Dakota,2026-09-26 00:00:00,1,1,114.6,False
+O00003064,C0000888,2025-06-03 08:11:57,2025-06-03 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Wyoming,2025-06-05 00:00:00,2,1,103.71,False
+O00003242,C0002021,2025-12-01 17:17:39,2025-12-01 00:00:00,2025-12-01 00:00:00,Shipped,Completed,Same Day,Desktop,No coupon,Holiday Deals,Delaware,2025-12-02 00:00:00,1,1,24.78,False
+O00003336,C0004398,2026-08-17 00:54:42,2026-08-17 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,New Mexico,2026-08-20 00:00:00,3,2,86.99,False
+O00003443,C0014477,2025-02-07 15:52:28,2025-02-07 00:00:00,2025-02-01 00:00:00,Cancelled,Failed,Standard,Mobile App,WELCOME10,No event,Connecticut,2025-02-14 00:00:00,7,1,20.08,False
+O00003947,C0000143,2026-10-05 09:52:25,2026-10-05 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Nebraska,2026-10-08 00:00:00,3,1,107.78,False
+O00003972,C0000194,2025-04-26 10:42:09,2025-04-26 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,New Jersey,2025-04-29 00:00:00,3,1,90.78,False
+O00004094,C0000134,2026-02-25 16:48:51,2026-02-25 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Utah,2026-02-26 00:00:00,1,1,8.66,False
+O00004197,C0058522,2026-03-13 05:55:00,2026-03-13 00:00:00,2026-03-01 00:00:00,Shipped,Completed,Expedited,Desktop,SAVE15,No event,Illinois,2026-03-15 00:00:00,2,1,100.68,False
+O00004363,C0000001,2025-02-08 18:17:23,2025-02-08 00:00:00,2025-02-01 00:00:00,Cancelled,Failed,Standard,Tablet,SHIPFREE,No event,South Dakota,2025-02-11 00:00:00,3,3,100.8,False
+O00005134,C0000029,2025-01-24 08:57:36,2025-01-24 00:00:00,2025-01-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,No event,Texas,2025-01-30 00:00:00,6,1,16.41,False
+O00005255,C0000066,2025-08-08 19:34:34,2025-08-08 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,District of Columbia,2025-08-11 00:00:00,3,2,100.95,False
+O00005459,C0000010,2026-01-23 22:23:34,2026-01-23 00:00:00,2026-01-01 00:00:00,Cancelled,Failed,Standard,Tablet,No coupon,No event,Colorado,2026-01-29 00:00:00,6,1,321.45,False
+O00005555,C0000050,2026-07-12 12:33:04,2026-07-12 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,,WELCOME10,Midyear Savings,Massachusetts,2026-07-16 00:00:00,4,1,22.16,False
+O00005568,C0010818,2025-05-25 20:48:07,2025-05-25 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,Minnesota,2025-05-29 00:00:00,4,2,160.35,False
+O00005821,C0001474,2025-02-18 18:00:50,2025-02-18 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Indiana,2025-02-24 00:00:00,6,1,29.84,False
+O00005992,C0000535,2026-08-15 19:38:27,2026-08-15 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Pennsylvania,2026-08-18 00:00:00,3,1,47.82,False
+O00006059,C0000125,2026-01-06 21:11:21,2026-01-06 00:00:00,2026-01-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,New Hampshire,2026-01-13 00:00:00,7,1,21.66,False
+O00006275,C0000053,2025-06-19 21:58:37,2025-06-19 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Maryland,2025-06-23 00:00:00,4,1,43.28,False
+O00006502,C0000001,2025-09-07 09:22:17,2025-09-07 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,South Dakota,2025-09-10 00:00:00,3,1,20.3,False
+O00006922,C0020777,2025-10-09 10:45:12,2025-10-09 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Massachusetts,2025-10-12 00:00:00,3,2,213.45,False
+O00007059,C0000483,2026-06-11 23:19:42,2026-06-11 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,North Carolina,2026-06-14 00:00:00,3,1,61.23,False
+O00007118,C0000203,2026-04-15 18:31:05,2026-04-15 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Montana,2026-04-18 00:00:00,3,2,294.43,False
+O00007320,C0000656,2026-10-18 21:05:36,2026-10-18 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Indiana,2026-10-24 00:00:00,6,2,32.96,False
+O00007699,C0000001,2026-06-09 21:33:03,2026-06-09 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Expedited,Mobile App,WELCOME10,No event,South Dakota,2026-06-11 00:00:00,2,1,28.89,False
+O00008257,C0000009,2025-12-31 17:43:07,2025-12-31 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,No event,Mississippi,2026-01-03 00:00:00,3,1,6.23,False
+O00008263,C0000003,2026-06-24 17:01:01,2026-06-24 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alaska,2026-06-27 00:00:00,3,1,95.63,False
+O00008589,C0017155,2025-03-12 14:56:57,2025-03-12 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Illinois,2025-03-18 00:00:00,6,1,25.68,False
+O00009343,C0000053,2025-11-11 13:42:18,2025-11-11 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Maryland,2025-11-13 00:00:00,2,2,102.85,False
+O00009589,C0000001,2026-04-22 12:00:19,2026-04-22 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,South Dakota,2026-04-26 00:00:00,4,1,17.53,False
+O00009733,C0000166,2025-09-08 12:23:37,2025-09-08 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Iowa,2025-09-11 00:00:00,3,1,88.11,False
+O00009795,C0000041,2025-02-23 08:05:30,2025-02-23 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,New York,2025-03-01 00:00:00,6,1,58.98,False
+O00010083,C0000019,2025-02-22 11:14:51,2025-02-22 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Colorado,2025-02-23 00:00:00,1,1,32.4,False
+O00010138,C0000002,2025-07-21 10:29:18,2025-07-21 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Connecticut,2025-07-23 00:00:00,2,1,56.97,False
+O00010202,C0000015,2026-06-27 14:40:18,2026-06-27 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,SAVE15,No event,Louisiana,2026-06-30 00:00:00,3,1,274.34,False
+O00010473,C0000006,2026-02-14 04:22:36,2026-02-14 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,SAVE15,No event,Wisconsin,2026-02-18 00:00:00,4,3,173.98,False
+O00010642,C0000327,2026-05-09 00:00:00,2026-05-09 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Pennsylvania,2026-05-13 00:00:00,4,1,14.37,False
+O00010764,C0000044,2025-04-02 12:35:17,2025-04-02 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,West Virginia,2025-04-09 00:00:00,7,2,130.65,False
+O00011052,C0000889,2026-07-17 15:57:33,2026-07-17 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Midyear Savings,Connecticut,2026-07-24 00:00:00,7,2,37.72,False
+O00011148,C0000074,2026-03-07 14:48:10,2026-03-07 00:00:00,2026-03-01 00:00:00,Shipped,Completed,Standard,Mobile Web,EVENT20,No event,Maryland,2026-03-11 00:00:00,4,1,20.12,False
+O00011168,C0003799,2026-07-21 17:38:25,2026-07-21 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Expedited,Mobile App,SHIPFREE,No event,Connecticut,2026-07-24 00:00:00,3,2,143.09,False
+O00011600,C0000213,2026-09-02 02:33:21,2026-09-02 00:00:00,2026-09-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,No event,Nevada,2026-09-06 00:00:00,4,2,62.39,False
+O00011724,C0000162,2025-01-04 17:49:15,2025-01-04 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,No event,Nebraska,2025-01-07 00:00:00,3,1,81.77,False
+O00011843,C0000145,2025-02-21 11:09:48,2025-02-21 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Arizona,2025-02-26 00:00:00,5,1,22.4,False
+O00012163,C0001781,2025-05-31 17:45:36,2025-05-31 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,District of Columbia,2025-06-03 00:00:00,3,1,163.94,False
+O00012170,C0000051,2026-04-01 17:10:13,2026-04-01 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,SHIPFREE,No event,California,2026-04-06 00:00:00,5,1,149.35,False
+O00012181,C0000729,2026-08-11 16:34:46,2026-08-11 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,District of Columbia,2026-08-14 00:00:00,3,1,148.43,False
+O00012348,C0012185,2025-02-06 18:52:49,2025-02-06 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,South Carolina,2025-02-09 00:00:00,3,2,106.52,False
+O00012585,C0000458,2025-02-17 06:10:33,2025-02-17 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Alaska,2025-02-19 00:00:00,2,1,50.34,False
+O00012671,C0000011,2025-05-17 00:00:00,2025-05-17 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Hawaii,2025-05-21 00:00:00,4,1,76.3,False
+O00013060,C0000005,2026-04-07 15:57:05,2026-04-07 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Alabama,2026-04-10 00:00:00,3,1,49.52,False
+O00013388,C0055068,2025-09-03 09:45:21,2025-09-03 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Kentucky,2025-09-05 00:00:00,2,3,429.85,False
+O00013425,C0000362,2026-10-11 12:57:53,2026-10-11 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Rhode Island,2026-10-16 00:00:00,5,1,101.92,False
+O00013657,C0000025,2025-08-09 15:34:24,2025-08-09 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Mississippi,2025-08-14 00:00:00,5,1,34.25,False
+O00013679,C0000105,2025-09-24 16:13:36,2025-09-24 00:00:00,2025-09-01 00:00:00,Payment Failed,Failed,Standard,Mobile App,No coupon,No event,Missouri,2025-09-28 00:00:00,4,1,18.41,False
+O00014187,C0000770,2025-07-27 00:00:00,2025-07-27 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Florida,2025-08-02 00:00:00,6,1,24.39,False
+O00014312,C0000333,2025-10-08 00:44:32,2025-10-08 00:00:00,2025-10-01 00:00:00,Shipped,Completed,Expedited,Mobile Web,SHIPFREE,No event,Vermont,2025-10-10 00:00:00,2,1,106.83,False
+O00014557,C0007432,2025-04-08 12:02:19,2025-04-08 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,New Mexico,2025-04-14 00:00:00,6,4,143.06,False
+O00014734,C0000021,2026-03-05 09:27:04,2026-03-05 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Oklahoma,2026-03-11 00:00:00,6,2,793.56,False
+O00015141,C0000061,2025-08-12 19:34:57,2025-08-12 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,District of Columbia,2025-08-18 00:00:00,6,1,89.66,False
+O00015257,C0000006,2025-09-16 12:21:12,2025-09-16 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Same Day,Mobile App,MEMBER5,No event,Wisconsin,2025-09-17 00:00:00,1,3,45.51,False
+O00015268,C0000035,2026-10-03 16:57:20,2026-10-03 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Desktop,MEMBER5,No event,Oregon,2026-10-10 00:00:00,7,1,16.2,False
+O00015636,C0000057,2025-12-18 22:53:00,2025-12-18 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,Holiday Deals,Nevada,2025-12-19 00:00:00,1,1,49.86,False
+O00015681,C0000001,2026-09-26 10:10:50,2026-09-26 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,South Dakota,2026-09-29 00:00:00,3,1,187.93,False
+O00015778,C0000003,2026-01-07 09:46:11,2026-01-07 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alaska,2026-01-14 00:00:00,7,1,59.47,False
+O00016255,C0000006,2026-03-16 10:07:47,2026-03-16 00:00:00,2026-03-01 00:00:00,Cancelled,Failed,Expedited,Mobile App,SAVE15,No event,Wisconsin,2026-03-19 00:00:00,3,4,144.13,False
+O00016308,C0000805,2025-05-30 21:34:11,2025-05-30 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Arizona,2025-06-04 00:00:00,5,1,48.66,False
+O00016591,C0000051,2025-02-24 11:40:48,2025-02-24 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,California,2025-02-27 00:00:00,3,1,34.77,False
+O00016594,C0000006,2025-04-23 16:01:15,2025-04-23 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,No event,Wisconsin,2025-04-30 00:00:00,7,1,70.94,False
+O00016760,C0000014,2025-04-18 14:38:08,2025-04-18 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Utah,2025-04-23 00:00:00,5,3,180.48,False
+O00016815,C0000009,2026-06-18 19:19:56,2026-06-18 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Mississippi,2026-06-19 00:00:00,1,3,190.58,False
+O00017142,C0000013,2026-02-06 17:30:58,2026-02-06 00:00:00,2026-02-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,No event,New Jersey,2026-02-10 00:00:00,4,1,39.7,False
+O00017775,C0004506,2026-01-15 11:54:40,2026-01-15 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Expedited,Desktop,WELCOME10,No event,Vermont,2026-01-16 00:00:00,1,1,14.09,False
+O00017824,C0000977,2025-05-13 21:53:56,2025-05-13 00:00:00,2025-05-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,Idaho,2025-05-18 00:00:00,5,3,102.58,False
+O00017912,C0005793,2025-03-09 07:25:43,2025-03-09 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Maine,2025-03-15 00:00:00,6,2,100.9,False
+O00018061,C0001285,2025-04-16 00:00:00,2025-04-16 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,New York,2025-04-23 00:00:00,7,1,7.68,False
+O00018348,C0000237,2026-09-28 15:57:54,2026-09-28 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Oregon,2026-10-04 00:00:00,6,2,34.28,False
+O00018476,C0000004,2026-01-30 09:40:17,2026-01-30 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Virginia,2026-02-01 00:00:00,2,2,34.02,False
+O00018618,C0000004,2025-08-13 15:48:43,2025-08-13 00:00:00,2025-08-01 00:00:00,Payment Failed,Failed,Standard,Desktop,No coupon,No event,Virginia,2025-08-16 00:00:00,3,1,46.06,False
+O00019287,C0015279,2025-09-22 22:35:26,2025-09-22 00:00:00,2025-09-01 00:00:00,Payment Failed,Failed,Standard,Tablet,No coupon,No event,North Dakota,2025-09-25 00:00:00,3,1,26.25,False
+O00019483,C0001361,2025-04-29 13:28:34,2025-04-29 00:00:00,2025-04-01 00:00:00,Shipped,Completed,Standard,Desktop,No coupon,No event,Missouri,2025-05-05 00:00:00,6,1,7.94,False
+O00019521,C0000009,2025-10-30 07:59:40,2025-10-30 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Mississippi,2025-11-01 00:00:00,2,2,30.29,False
+O00019562,C0014416,2025-05-16 08:50:53,2025-05-16 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Wyoming,2025-05-23 00:00:00,7,1,,True
+O00019671,C0000005,2025-09-22 14:18:17,2025-09-22 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alabama,2025-09-27 00:00:00,5,1,32.22,False
+O00019768,C0000091,2025-02-05 18:18:57,2025-02-05 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,No event,Nebraska,2025-02-12 00:00:00,7,1,95.61,False
+O00020007,C0000015,2025-09-11 08:46:07,2025-09-11 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Louisiana,2025-09-16 00:00:00,5,1,137.94,False
+O00020659,C0008088,2026-01-31 16:23:00,2026-01-31 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Oklahoma,2026-02-07 00:00:00,7,1,97.82,False
+O00020847,C0000055,2025-12-15 16:08:22,2025-12-15 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,Holiday Deals,Maine,2025-12-18 00:00:00,3,1,265.47,False
+O00020855,C0000006,2025-02-27 10:28:07,2025-02-27 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Wisconsin,2025-02-28 00:00:00,1,2,37.31,True
+O00020953,C0000002,2026-05-11 18:33:31,2026-05-11 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Connecticut,2026-05-17 00:00:00,6,2,74.89,False
+O00020988,C0000035,2025-06-03 06:35:22,2025-06-03 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Oregon,2025-06-09 00:00:00,6,1,60.94,False
+O00021060,C0002028,2026-04-11 11:35:56,2026-04-11 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,South Carolina,2026-04-14 00:00:00,3,1,33.88,False
+O00021111,C0000001,2025-04-01 18:14:27,2025-04-01 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,South Dakota,2025-04-02 00:00:00,1,3,102.83,False
+O00021121,C0000098,2026-05-22 19:08:52,2026-05-22 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,New Jersey,2026-05-25 00:00:00,3,2,129.01,False
+O00021364,C0000001,2026-02-16 21:48:29,2026-02-16 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,South Dakota,2026-02-21 00:00:00,5,2,39.55,False
+O00021502,C0000002,2025-02-12 09:17:49,2025-02-12 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Connecticut,2025-02-17 00:00:00,5,1,27.66,False
+O00021544,C0000144,2026-04-02 12:38:33,2026-04-02 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Vermont,2026-04-08 00:00:00,6,1,119.13,False
+O00021647,C0000001,2025-02-16 12:55:16,2025-02-16 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,South Dakota,2025-02-22 00:00:00,6,2,54.43,False
+O00021904,C0000051,2025-01-02 22:52:17,2025-01-02 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,WELCOME10,No event,California,2025-01-09 00:00:00,7,1,45.79,False
+O00021906,C0000001,2025-01-29 11:14:17,2025-01-29 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,No event,South Dakota,2025-02-04 00:00:00,6,2,381.7,False
+O00022238,C0000019,2026-07-27 14:50:01,2026-07-27 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Colorado,2026-07-28 00:00:00,1,1,24.1,False
+O00022350,C0000003,2025-04-11 19:22:52,2025-04-11 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Alaska,2025-04-16 00:00:00,5,2,25.23,True
+O00022664,C0004641,2026-04-18 15:40:47,2026-04-18 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Michigan,2026-04-20 00:00:00,2,3,255.68,False
+O00022683,C0000055,2025-09-22 12:27:40,2025-09-22 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Desktop,WELCOME10,No event,Maine,2025-09-26 00:00:00,4,1,27.72,False
+O00022750,C0000071,2026-08-05 21:47:06,2026-08-05 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Tablet,SHIPFREE,No event,Nevada,2026-08-12 00:00:00,7,1,8.7,False
+O00023045,C0000001,2025-01-06 16:22:49,2025-01-06 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,South Dakota,2025-01-07 00:00:00,1,1,71.13,False
+O00023070,C0000924,2025-07-17 08:43:53,2025-07-17 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,Midyear Savings,Ohio,2025-07-20 00:00:00,3,1,18.55,False
+O00023078,C0008623,2026-03-25 09:00:06,2026-03-25 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,Spring Refresh,Mississippi,2026-04-01 00:00:00,7,3,242.62,False
+O00023193,C0000058,2026-04-02 10:23:16,2026-04-02 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Kentucky,2026-04-03 00:00:00,1,1,88.02,False
+O00023196,C0005189,2026-09-14 08:25:43,2026-09-14 00:00:00,2026-09-01 00:00:00,Payment Failed,Failed,Standard,Mobile App,WELCOME10,No event,Mississippi,2026-09-17 00:00:00,3,1,87.96,False
+O00023370,C0000433,2026-02-09 19:50:51,2026-02-09 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,District of Columbia,2026-02-12 00:00:00,3,1,230.63,False
+O00023465,C0000010,2026-05-17 06:43:24,2026-05-17 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Colorado,2026-05-24 00:00:00,7,1,176.42,False
+O00023717,C0000465,2025-08-27 17:31:43,2025-08-27 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Same Day,Mobile App,No coupon,No event,Oregon,2025-08-28 00:00:00,1,1,15.76,False
+O00024041,,2025-12-20 20:52:38,2025-12-20 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Ohio,2025-12-23 00:00:00,3,2,263.38,False
+O00024112,C0000001,2025-12-09 09:04:35,2025-12-09 00:00:00,2025-12-01 00:00:00,Cancelled,Failed,Expedited,Mobile App,No coupon,Holiday Deals,South Dakota,2025-12-12 00:00:00,3,4,317.44,False
+O00024659,C0000006,2025-05-24 20:28:40,2025-05-24 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Desktop,EVENT20,No event,Wisconsin,2025-05-30 00:00:00,6,1,48.23,False
+O00024694,C0000009,2025-01-18 13:31:56,2025-01-18 00:00:00,2025-01-01 00:00:00,Cancelled,Failed,Standard,Desktop,MEMBER5,No event,Mississippi,2025-01-22 00:00:00,4,3,562.98,False
+O00025050,C0002296,2025-06-18 10:56:32,2025-06-18 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Wisconsin,2025-06-19 00:00:00,1,1,15.81,False
+O00025075,C0007434,2026-07-15 21:13:16,2026-07-15 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,Midyear Savings,Montana,2026-07-19 00:00:00,4,1,18.29,False
+O00025185,C0000002,2025-06-23 17:36:38,2025-06-23 00:00:00,2025-06-01 00:00:00,Delivered,Completed,,Mobile Web,No coupon,No event,Connecticut,2025-06-27 00:00:00,4,2,168.69,False
+O00025301,C0000017,2025-06-09 18:58:04,2025-06-09 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Florida,2025-06-12 00:00:00,3,1,22.92,False
+O00025369,C0015444,2025-03-08 22:11:28,2025-03-08 00:00:00,2025-03-01 00:00:00,Delivered,Completed,,Mobile App,SAVE15,No event,Rhode Island,2025-03-09 00:00:00,1,1,37.14,False
+O00025491,C0000008,2025-01-28 01:33:58,2025-01-28 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Missouri,2025-02-03 00:00:00,6,2,66.67,False
+O00026231,C0000047,2026-09-22 17:19:12,2026-09-22 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SHIPFREE,No event,Oregon,2026-09-28 00:00:00,6,2,149.55,False
+O00026264,C0000263,2026-10-07 20:26:02,2026-10-07 00:00:00,2026-10-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,No event,Colorado,2026-10-11 00:00:00,4,2,43.69,False
+O00026292,C0000058,2025-10-26 12:31:16,2025-10-26 00:00:00,2025-10-01 00:00:00,Shipped,Completed,Expedited,Mobile Web,SAVE15,No event,Kentucky,2025-10-27 00:00:00,1,1,103.3,False
+O00026524,C0000015,2025-01-20 19:08:56,2025-01-20 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,Louisiana,2025-01-27 00:00:00,7,2,233.92,False
+O00026572,C0000010,2026-10-28 11:04:30,2026-10-28 00:00:00,2026-10-01 00:00:00,Processing,Completed,Standard,Desktop,No coupon,No event,Colorado,2026-11-02 00:00:00,5,1,30.69,False
+O00026824,C0000540,2026-01-01 13:44:21,2026-01-01 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SHIPFREE,No event,Wyoming,2026-01-08 00:00:00,7,1,35.21,False
+O00027191,C0000001,2025-04-25 09:35:12,2025-04-25 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Desktop,MEMBER5,No event,South Dakota,2025-04-29 00:00:00,4,1,14.47,False
+O00027338,C0000683,2026-07-14 18:12:48,2026-07-14 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Expedited,Mobile App,SAVE15,Midyear Savings,Virginia,2026-07-15 00:00:00,1,1,80.79,False
+O00027540,C0000007,2025-05-27 08:52:43,2025-05-27 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Rhode Island,2025-06-03 00:00:00,7,1,15.57,False
+O00028052,C0046454,2025-10-14 16:54:15,2025-10-14 00:00:00,2025-10-01 00:00:00,Processing,Completed,Standard,Mobile App,No coupon,No event,Alabama,2025-10-18 00:00:00,4,1,24.77,False
+O00028113,C0000234,2025-02-15 06:40:37,2025-02-15 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Wyoming,2025-02-17 00:00:00,2,3,164.93,False
+O00028211,C0002575,2026-09-06 19:03:43,2026-09-06 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Oregon,2026-09-13 00:00:00,7,1,66.38,False
+O00028239,C0001946,2026-02-19 17:01:56,2026-02-19 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,South Carolina,2026-02-26 00:00:00,7,1,11.27,False
+O00028317,C0000004,2026-10-27 17:04:57,2026-10-27 00:00:00,2026-10-01 00:00:00,Shipped,Completed,Expedited,Mobile App,No coupon,No event,Virginia,2026-10-28 00:00:00,1,1,17.13,False
+O00028454,C0003827,2025-03-25 21:36:35,2025-03-25 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,Spring Refresh,Mississippi,2025-03-31 00:00:00,6,1,18.59,False
+O00028520,C0000021,2026-06-16 12:36:58,2026-06-16 00:00:00,2026-06-01 00:00:00,Processing,Completed,Expedited,Mobile Web,No coupon,No event,Oklahoma,2026-06-17 00:00:00,1,1,26.2,False
+O00028795,C0000005,2025-06-16 09:33:43,2025-06-16 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alabama,2025-06-20 00:00:00,4,4,425.49,False
+O00029042,C0000355,2025-11-17 04:04:43,2025-11-17 00:00:00,2025-11-01 00:00:00,Cancelled,Failed,Standard,Desktop,No coupon,No event,Maine,2025-11-22 00:00:00,5,2,37.33,False
+O00029045,C0000010,2025-12-22 17:11:46,2025-12-22 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Colorado,2025-12-28 00:00:00,6,1,72.29,False
+O00029200,C0056071,2025-03-22 08:18:57,2025-03-22 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,Spring Refresh,Nebraska,2025-03-24 00:00:00,2,1,130.89,False
+O00029372,C0000001,2026-07-08 12:26:40,2026-07-08 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,SHIPFREE,No event,South Dakota,2026-07-12 00:00:00,4,1,30.94,False
+O00029620,C0000001,2026-10-29 17:51:30,2026-10-29 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2026-11-01 00:00:00,3,2,29.12,False
+O00029753,C0005093,2026-02-16 07:09:55,2026-02-16 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Utah,2026-02-17 00:00:00,1,1,90.86,False
+O00029762,C0000046,2025-04-07 18:04:27,2025-04-07 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Rhode Island,2025-04-14 00:00:00,7,1,293.55,False
+O00029850,C0000003,2026-09-01 18:51:45,2026-09-01 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Alaska,2026-09-08 00:00:00,7,1,86.99,False
+O00029882,C0004576,2025-07-13 10:12:33,2025-07-13 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,Midyear Savings,Ohio,2025-07-16 00:00:00,3,1,38.37,False
+O00029933,C0000213,2025-07-26 08:54:25,2025-07-26 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Nevada,2025-07-29 00:00:00,3,1,35.21,False
+O00030118,C0000089,2026-09-20 11:10:06,2026-09-20 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Michigan,2026-09-25 00:00:00,5,1,88.75,False
+O00030193,C0023992,2025-07-07 13:52:26,2025-07-07 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Louisiana,2025-07-14 00:00:00,7,2,62.71,False
+O00030231,C0000004,2026-03-20 18:29:11,2026-03-20 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Expedited,Tablet,WELCOME10,Spring Refresh,Virginia,2026-03-22 00:00:00,2,1,19.97,False
+O00030323,C0000047,2025-05-12 14:53:27,2025-05-12 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,SHIPFREE,No event,Oregon,2025-05-17 00:00:00,5,1,23.72,False
+O00030792,C0000003,2025-09-12 03:21:18,2025-09-12 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alaska,2025-09-17 00:00:00,5,2,205.61,False
+O00031168,C0000003,2025-03-31 10:40:06,2025-03-31 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alaska,2025-04-06 00:00:00,6,1,59.07,False
+O00031626,C0003979,2025-12-27 18:03:55,2025-12-27 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Tablet,SHIPFREE,No event,New Mexico,2025-12-30 00:00:00,3,2,121.93,False
+O00032183,C0000016,2025-11-03 10:45:56,2025-11-03 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Indiana,2025-11-05 00:00:00,2,1,,True
+O00032238,C0000003,2026-07-25 04:45:11,2026-07-25 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,SHIPFREE,No event,Alaska,2026-07-31 00:00:00,6,2,100.85,False
+O00032271,C0000299,2026-09-27 21:09:37,2026-09-27 00:00:00,2026-09-01 00:00:00,Payment Failed,Failed,Standard,Mobile App,MEMBER5,No event,Oklahoma,2026-10-01 00:00:00,4,1,44.92,False
+O00032279,C0000001,2026-03-08 21:20:45,2026-03-08 00:00:00,2026-03-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,South Dakota,2026-03-14 00:00:00,6,4,135.09,False
+O00032344,C0000385,2025-08-17 10:01:17,2025-08-17 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,South Dakota,2025-08-22 00:00:00,5,1,33.81,False
+O00032526,C0000169,2025-07-05 19:07:33,2025-07-05 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Nebraska,2025-07-10 00:00:00,5,3,211.71,False
+O00032809,C0000806,2026-03-08 14:25:40,2026-03-08 00:00:00,2026-03-01 00:00:00,Shipped,Completed,Expedited,Tablet,SAVE15,No event,Oregon,2026-03-09 00:00:00,1,1,138.41,False
+O00033049,C0000005,2025-06-10 14:51:40,2025-06-10 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alabama,2025-06-16 00:00:00,6,1,95.76,False
+O00033069,C0000290,2026-05-12 14:48:04,2026-05-12 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Utah,2026-05-15 00:00:00,3,1,80.38,False
+O00033112,C0000008,2025-01-07 11:10:16,2025-01-07 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Missouri,2025-01-10 00:00:00,3,1,23.65,False
+O00033173,C0000062,2026-05-14 18:08:12,2026-05-14 00:00:00,2026-05-01 00:00:00,Payment Failed,Failed,Standard,Mobile App,No coupon,No event,Wyoming,2026-05-19 00:00:00,5,1,16.04,False
+O00033183,C0000009,2025-01-29 21:37:09,2025-01-29 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Mississippi,2025-02-04 00:00:00,6,1,37.84,False
+O00033330,C0000002,2026-07-01 03:48:13,2026-07-01 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,No event,Connecticut,2026-07-04 00:00:00,3,3,76.93,False
+O00033433,C0031397,2025-03-12 21:00:00,2025-03-12 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,MEMBER5,Flash Event,Michigan,2025-03-18 00:00:00,6,2,102.59,False
+O00033927,C0001332,2026-08-28 08:25:22,2026-08-28 00:00:00,2026-08-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,No event,Wyoming,2026-08-31 00:00:00,3,2,42.2,False
+O00033931,C0000004,2025-10-07 18:44:28,2025-10-07 00:00:00,2025-10-01 00:00:00,Payment Failed,Failed,Standard,Tablet,WELCOME10,No event,Virginia,2025-10-12 00:00:00,5,1,32.74,False
+O00034100,C0001421,2025-07-18 14:22:17,2025-07-18 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Illinois,2025-07-21 00:00:00,3,1,19.16,False
+O00034145,C0000062,2025-10-13 18:08:23,2025-10-13 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Wyoming,2025-10-15 00:00:00,2,2,128.12,False
+O00034205,C0000327,2025-08-25 22:12:15,2025-08-25 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,No event,Pennsylvania,2025-08-29 00:00:00,4,1,45.89,False
+O00034207,C0000041,2026-10-04 08:19:20,2026-10-04 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,New York,2026-10-06 00:00:00,2,1,22.1,False
+O00034312,C0000001,2026-02-08 14:52:21,2026-02-08 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,South Dakota,2026-02-14 00:00:00,6,1,89.42,False
+O00034319,C0000015,2025-12-10 06:02:31,2025-12-10 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,Holiday Deals,Louisiana,2025-12-12 00:00:00,2,1,52.48,False
+O00034340,C0000002,2026-08-27 18:07:57,2026-08-27 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Connecticut,2026-08-28 00:00:00,1,3,144.41,False
+O00034355,C0000001,2025-01-10 20:45:25,2025-01-10 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Expedited,Desktop,SAVE15,No event,South Dakota,2025-01-12 00:00:00,2,2,72.74,False
+O00034460,C0001584,2026-01-27 19:57:03,2026-01-27 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Utah,2026-02-03 00:00:00,7,1,78.95,False
+O00034792,C0000011,2026-01-23 17:12:33,2026-01-23 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Hawaii,2026-01-26 00:00:00,3,1,29.06,False
+O00035372,C0000010,2025-04-27 10:27:18,2025-04-27 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Colorado,2025-05-01 00:00:00,4,1,77.59,False
+O00035385,C0015235,2025-10-23 19:51:49,2025-10-23 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Hawaii,2025-10-30 00:00:00,7,2,50.92,False
+O00035748,C0000004,2026-05-21 16:12:23,2026-05-21 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Virginia,2026-05-25 00:00:00,4,2,67.48,False
+O00036335,C0000013,2026-06-30 14:00:19,2026-06-30 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,New Jersey,2026-07-03 00:00:00,3,1,66.14,False
+O00036513,C0000566,2026-07-19 09:24:01,2026-07-19 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Connecticut,2026-07-26 00:00:00,7,1,13.47,False
+O00036643,C0000017,2026-10-08 10:56:23,2026-10-08 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Florida,2026-10-11 00:00:00,3,3,253.23,False
+O00036722,C0038073,2025-01-12 16:13:54,2025-01-12 00:00:00,2025-01-01 00:00:00,Cancelled,Failed,Expedited,Mobile App,SAVE15,No event,Kansas,2025-01-15 00:00:00,3,3,130.66,False
+O00036869,C0000027,2025-01-08 15:46:43,2025-01-08 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Maryland,2025-01-09 00:00:00,1,2,115.49,False
+O00036965,C0000007,2025-07-31 12:59:21,2025-07-31 00:00:00,2025-07-01 00:00:00,Processing,Completed,Standard,Mobile App,No coupon,No event,Rhode Island,2025-08-04 00:00:00,4,1,10.67,False
+O00037034,C0003809,2025-07-27 18:04:04,2025-07-27 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Georgia,2025-07-30 00:00:00,3,2,52.48,False
+O00037052,C0001132,2025-03-28 18:23:04,2025-03-28 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Ohio,2025-03-29 00:00:00,1,2,239.24,False
+O00037403,C0000022,2026-08-03 15:17:02,2026-08-03 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Louisiana,2026-08-09 00:00:00,6,2,92.09,False
+O00037424,C0018321,2026-04-19 09:24:09,2026-04-19 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Wyoming,2026-04-23 00:00:00,4,2,278.43,False
+O00037578,C0000016,2026-07-01 08:44:03,2026-07-01 00:00:00,2026-07-01 00:00:00,Processing,Completed,Expedited,Desktop,No coupon,No event,Indiana,2026-07-04 00:00:00,3,1,44.85,False
+O00037581,C0022004,2026-09-14 00:00:00,2026-09-14 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Tablet,MEMBER5,No event,New Mexico,2026-09-17 00:00:00,3,2,132.57,False
+O00037601,C0000063,2025-06-26 21:16:39,2025-06-26 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,Flash Event,Hawaii,2025-07-02 00:00:00,6,2,93.51,False
+O00037726,C0010876,2025-10-17 18:22:20,2025-10-17 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Kansas,2025-10-24 00:00:00,7,1,63.1,False
+O00037761,C0000001,2025-07-08 16:39:22,2025-07-08 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,South Dakota,2025-07-11 00:00:00,3,1,4.01,False
+O00037826,C0000262,2026-07-27 18:48:09,2026-07-27 00:00:00,2026-07-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,No event,Wisconsin,2026-07-30 00:00:00,3,2,42.09,False
+O00037885,C0012989,2025-04-25 17:29:11,2025-04-25 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Same Day,Tablet,MEMBER5,No event,Idaho,2025-04-26 00:00:00,1,1,68.21,False
+O00038378,C0000002,2026-04-11 22:12:48,2026-04-11 00:00:00,2026-04-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,Connecticut,2026-04-14 00:00:00,3,1,36.94,False
+O00038520,C0007162,2026-09-16 20:58:06,2026-09-16 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Kansas,2026-09-19 00:00:00,3,1,34.11,False
+O00038644,C0019815,2025-08-28 22:08:34,2025-08-28 00:00:00,2025-08-01 00:00:00,Processing,Completed,Expedited,Tablet,No coupon,No event,Rhode Island,2025-08-31 00:00:00,3,2,85.19,False
+O00038967,C0000042,2025-05-10 14:20:09,2025-05-10 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Alabama,2025-05-13 00:00:00,3,2,57.1,False
+O00039001,C0001035,2025-04-12 04:14:27,2025-04-12 00:00:00,2025-04-01 00:00:00,Shipped,Completed,Expedited,Mobile Web,No coupon,No event,Colorado,2025-04-15 00:00:00,3,2,36.02,False
+O00039115,C0058844,2025-08-20 19:23:18,2025-08-20 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Indiana,2025-08-27 00:00:00,7,1,56.6,False
+O00039176,C0000003,2025-08-17 01:46:39,2025-08-17 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Alaska,2025-08-20 00:00:00,3,1,18.55,False
+O00039242,C0000020,2025-07-24 16:06:16,2025-07-24 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Rhode Island,2025-07-26 00:00:00,2,2,127.56,False
+O00039862,C0000045,2025-06-17 06:12:34,2025-06-17 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SAVE15,No event,North Dakota,2025-06-24 00:00:00,7,1,38.13,False
+O00039944,C0000016,2026-08-22 19:39:22,2026-08-22 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Tablet,SAVE15,No event,Indiana,2026-08-26 00:00:00,4,1,8.49,False
+O00039971,C0000006,2026-06-26 16:26:08,2026-06-26 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Wisconsin,2026-07-01 00:00:00,5,1,16.75,False
+O00040294,C0000112,2025-07-16 05:18:19,2025-07-16 00:00:00,2025-07-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,Midyear Savings,New Hampshire,2025-07-20 00:00:00,4,2,76.53,False
+O00040410,C0000001,2026-01-23 05:45:52,2026-01-23 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2026-01-27 00:00:00,4,1,139.02,False
+O00040429,C0000001,2025-02-17 13:59:35,2025-02-17 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,South Dakota,2025-02-18 00:00:00,1,1,5.35,False
+O00040439,C0005261,2026-04-27 17:46:24,2026-04-27 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Illinois,2026-04-30 00:00:00,3,2,476.74,False
+O00040554,C0000026,2025-10-21 17:47:26,2025-10-21 00:00:00,2025-10-01 00:00:00,Cancelled,Failed,Standard,Desktop,No coupon,No event,Rhode Island,2025-10-28 00:00:00,7,2,60.89,False
+O00040559,C0000004,2026-01-29 06:32:51,2026-01-29 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Tablet,MEMBER5,No event,Virginia,2026-02-02 00:00:00,4,1,41.4,False
+O00040791,C0042933,2025-08-19 19:48:28,2025-08-19 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile Web,WELCOME10,No event,Montana,2025-08-25 00:00:00,6,1,6.73,False
+O00041014,C0000361,2025-04-10 11:34:32,2025-04-10 00:00:00,2025-04-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,No event,South Carolina,2025-04-14 00:00:00,4,2,49.98,False
+O00041047,C0000009,2026-05-15 08:28:47,2026-05-15 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Mississippi,2026-05-21 00:00:00,6,3,99.23,False
+O00041122,C0000112,2026-06-28 15:06:23,2026-06-28 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,New Hampshire,2026-07-03 00:00:00,5,1,26.04,False
+O00041362,C0009600,2026-08-08 15:37:08,2026-08-08 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Desktop,MEMBER5,No event,New Jersey,2026-08-14 00:00:00,6,2,102.27,False
+O00041506,C0000005,2025-05-21 18:37:52,2025-05-21 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Desktop,SAVE15,No event,Alabama,2025-05-24 00:00:00,3,1,76.88,False
+O00041521,C0004060,2026-05-03 08:28:33,2026-05-03 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,New Mexico,2026-05-09 00:00:00,6,1,75.14,False
+O00041539,C0000028,2026-06-05 18:08:26,2026-06-05 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Washington,2026-06-12 00:00:00,7,1,104.38,False
+O00041562,C0000649,2026-09-16 16:14:50,2026-09-16 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Arkansas,2026-09-23 00:00:00,7,1,23.92,False
+O00041828,C0000013,2025-11-20 14:14:30,2025-11-20 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Autumn Mega Sale,New Jersey,2025-11-25 00:00:00,5,1,,True
+O00041901,C0000086,2025-11-28 18:23:09,2025-11-28 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Mobile App,SHIPFREE,Autumn Mega Sale,New Hampshire,2025-11-30 00:00:00,2,2,28.48,False
+O00042189,C0000292,2025-06-23 15:41:07,2025-06-23 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Alaska,2025-06-30 00:00:00,7,1,360.88,False
+O00042436,C0000002,2025-11-03 00:00:00,2025-11-03 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Tablet,MEMBER5,No event,Connecticut,2025-11-08 00:00:00,5,2,37.96,True
+O00042437,C0000001,2025-05-11 12:10:51,2025-05-11 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,South Dakota,2025-05-18 00:00:00,7,2,101.33,False
+O00042458,C0000039,2025-09-12 06:59:12,2025-09-12 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,New Jersey,2025-09-15 00:00:00,3,1,189.39,False
+O00042460,C0000612,2025-02-21 14:42:24,2025-02-21 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Mississippi,2025-02-23 00:00:00,2,1,8.16,False
+O00042614,C0000487,2025-06-29 09:00:03,2025-06-29 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Massachusetts,2025-07-03 00:00:00,4,4,119.36,False
+O00042680,C0000258,2026-04-20 19:17:35,2026-04-20 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,No event,District of Columbia,2026-04-23 00:00:00,3,2,236.22,False
+O00042858,C0000001,2026-01-28 11:45:04,2026-01-28 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,South Dakota,2026-02-02 00:00:00,5,2,33.76,False
+O00043596,C0000001,2026-07-18 11:24:18,2026-07-18 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,South Dakota,2026-07-20 00:00:00,2,1,80.63,False
+O00043617,C0000004,2026-10-29 10:09:58,2026-10-29 00:00:00,2026-10-01 00:00:00,Shipped,Completed,Expedited,Mobile Web,SAVE15,No event,Virginia,2026-10-30 00:00:00,1,2,91.46,False
+O00043940,C0000004,2025-09-18 15:33:17,2025-09-18 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,SHIPFREE,No event,Virginia,2025-09-22 00:00:00,4,1,41.72,False
+O00043969,C0000001,2026-07-04 13:43:29,2026-07-04 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,South Dakota,2026-07-06 00:00:00,2,1,39.96,False
+O00044014,C0001848,2026-09-24 23:58:44,2026-09-24 00:00:00,2026-09-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,No event,Ohio,2026-09-30 00:00:00,6,1,89.94,False
+O00044077,C0000004,2025-04-16 07:11:20,2025-04-16 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Virginia,2025-04-18 00:00:00,2,1,,True
+O00044441,C0015896,2026-08-22 12:18:20,2026-08-22 00:00:00,2026-08-01 00:00:00,Cancelled,Failed,Expedited,Mobile Web,No coupon,No event,New Mexico,2026-08-24 00:00:00,2,1,4.66,False
+O00044686,C0007649,2026-03-10 21:11:07,2026-03-10 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,District of Columbia,2026-03-15 00:00:00,5,1,52.58,False
+O00044689,C0023039,2025-09-11 11:21:48,2025-09-11 00:00:00,2025-09-01 00:00:00,Cancelled,Failed,Standard,Mobile Web,No coupon,No event,Hawaii,2025-09-17 00:00:00,6,1,26.78,False
+O00044713,C0000020,2026-09-10 13:01:42,2026-09-10 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Rhode Island,2026-09-13 00:00:00,3,1,11.8,False
+O00044799,C0000101,2025-02-23 06:55:18,2025-02-23 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alaska,2025-02-28 00:00:00,5,3,120.77,False
+O00045463,C0000017,2026-04-18 14:22:14,2026-04-18 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Florida,2026-04-19 00:00:00,1,2,168.48,False
+O00045597,C0000425,2025-06-25 00:01:02,2025-06-25 00:00:00,2025-06-01 00:00:00,Processing,Completed,Standard,Tablet,MEMBER5,No event,Maine,2025-07-01 00:00:00,6,1,73.53,False
+O00045750,C0000009,2026-01-02 02:15:00,2026-01-02 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Expedited,Mobile App,WELCOME10,No event,Mississippi,2026-01-03 00:00:00,1,1,88.79,False
+O00046045,C0000022,2026-03-20 03:57:05,2026-03-20 00:00:00,2026-03-01 00:00:00,Shipped,Completed,Standard,Desktop,WELCOME10,Spring Refresh,Louisiana,2026-03-26 00:00:00,6,1,102.35,False
+O00046249,C0005933,2026-06-12 04:23:44,2026-06-12 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Maine,2026-06-16 00:00:00,4,3,100.42,False
+O00046328,C0000419,2026-07-12 18:52:52,2026-07-12 00:00:00,2026-07-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,Midyear Savings,Oregon,2026-07-18 00:00:00,6,1,69.93,False
+O00046868,C0000006,2026-08-30 06:34:50,2026-08-30 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Wisconsin,2026-09-03 00:00:00,4,1,156.62,False
+O00046881,C0000002,2026-09-04 11:54:40,2026-09-04 00:00:00,2026-09-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,Connecticut,2026-09-10 00:00:00,6,1,78.28,False
+O00047092,C0000003,2025-07-29 09:21:58,2025-07-29 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Alaska,2025-08-03 00:00:00,5,1,78.33,False
+O00047224,C0000001,2025-03-08 17:50:46,2025-03-08 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,South Dakota,2025-03-15 00:00:00,7,1,96.2,False
+O00047320,C0000039,2026-01-25 13:04:33,2026-01-25 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,New Jersey,2026-01-27 00:00:00,2,2,66.47,False
+O00047499,C0025153,2026-03-24 19:12:57,2026-03-24 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Spring Refresh,Delaware,2026-03-31 00:00:00,7,2,176.45,False
+O00047563,C0000006,2026-09-29 17:37:29,2026-09-29 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Wisconsin,2026-10-04 00:00:00,5,1,84.16,False
+O00047753,C0004718,2026-03-13 20:18:39,2026-03-13 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Idaho,2026-03-14 00:00:00,1,1,13.89,False
+O00047891,C0000098,2026-06-01 04:36:42,2026-06-01 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Tablet,MEMBER5,No event,New Jersey,2026-06-07 00:00:00,6,2,87.83,False
+O00048016,C0000021,2025-01-31 15:29:13,2025-01-31 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Desktop,SAVE15,No event,Oklahoma,2025-02-06 00:00:00,6,1,18.96,False
+O00048083,C0000004,2025-04-09 19:06:00,2025-04-09 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,No coupon,No event,Virginia,2025-04-10 00:00:00,1,2,130.74,False
+O00048491,C0000023,2026-03-31 03:50:38,2026-03-31 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SHIPFREE,No event,Washington,2026-04-06 00:00:00,6,2,57.52,False
+O00048801,C0000007,2026-07-19 14:02:34,2026-07-19 00:00:00,2026-07-01 00:00:00,Cancelled,Failed,Standard,Desktop,EVENT20,No event,Rhode Island,2026-07-26 00:00:00,7,1,499.22,False
+O00049132,C0000022,2026-09-21 08:42:20,2026-09-21 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Louisiana,2026-09-28 00:00:00,7,1,4.96,False
+O00049594,C0000019,2026-01-12 18:20:10,2026-01-12 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,No event,Colorado,2026-01-18 00:00:00,6,1,17.22,False
+O00049630,C0000018,2026-07-08 20:53:16,2026-07-08 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,SAVE15,No event,Pennsylvania,2026-07-12 00:00:00,4,1,56.65,False
+O00049698,C0031310,2026-04-24 18:10:34,2026-04-24 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Expedited,Desktop,SAVE15,No event,New York,2026-04-27 00:00:00,3,2,78.94,False
+O00049979,C0000008,2026-07-21 18:27:18,2026-07-21 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Missouri,2026-07-27 00:00:00,6,1,81.74,False
+O00050128,C0000139,2025-05-14 08:03:05,2025-05-14 00:00:00,2025-05-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,No event,Massachusetts,2025-05-18 00:00:00,4,3,61.02,False
+O00050212,C0000005,2025-11-17 17:01:32,2025-11-17 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Alabama,2025-11-18 00:00:00,1,3,131.11,False
+O00050330,C0000009,2026-05-04 06:05:26,2026-05-04 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Mississippi,2026-05-07 00:00:00,3,2,177.82,False
+O00050351,C0000653,2025-12-26 18:52:21,2025-12-26 00:00:00,2025-12-01 00:00:00,Cancelled,Failed,Standard,Desktop,No coupon,No event,Connecticut,2026-01-02 00:00:00,7,2,145.08,False
+O00050380,C0009138,2026-08-07 12:22:15,2026-08-07 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,Flash Event,Massachusetts,2026-08-10 00:00:00,3,1,8.03,False
+O00050570,C0000004,2026-05-27 10:28:57,2026-05-27 00:00:00,2026-05-01 00:00:00,Payment Failed,Failed,Standard,Mobile Web,No coupon,No event,Virginia,2026-06-01 00:00:00,5,1,80.8,False
+O00050728,C0000143,2025-09-10 00:51:27,2025-09-10 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Nebraska,2025-09-14 00:00:00,4,3,172.84,False
+O00050735,C0004441,2026-04-17 12:01:28,2026-04-17 00:00:00,2026-04-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,Indiana,2026-04-21 00:00:00,4,1,23.01,False
+O00050784,C0000027,2026-04-14 18:26:29,2026-04-14 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Maryland,2026-04-19 00:00:00,5,2,149.5,False
+O00050785,C0000005,2025-06-20 01:10:46,2025-06-20 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Same Day,Desktop,No coupon,No event,Alabama,2025-06-21 00:00:00,1,1,26.66,False
+O00051047,C0000018,2026-04-02 17:28:42,2026-04-02 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Desktop,WELCOME10,No event,Pennsylvania,2026-04-07 00:00:00,5,1,332.98,False
+O00051107,C0000008,2025-10-10 23:27:43,2025-10-10 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,No event,Missouri,2025-10-13 00:00:00,3,1,22.63,False
+O00051633,C0000001,2025-01-30 09:24:04,2025-01-30 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Tablet,SAVE15,No event,South Dakota,2025-02-03 00:00:00,4,1,29.89,False
+O00051705,C0000008,2026-02-19 12:01:49,2026-02-19 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Tablet,SAVE15,No event,Missouri,2026-02-26 00:00:00,7,1,13.88,False
+O00051812,C0000002,2026-02-12 07:11:00,2026-02-12 00:00:00,2026-02-01 00:00:00,Cancelled,Failed,Standard,Tablet,EVENT20,No event,Connecticut,2026-02-17 00:00:00,5,1,46.74,False
+O00051854,C0000094,2026-02-01 09:36:04,2026-02-01 00:00:00,2026-02-01 00:00:00,Shipped,Completed,Standard,Desktop,No coupon,No event,Iowa,2026-02-08 00:00:00,7,3,228.22,False
+O00052069,C0000001,2026-03-10 18:54:16,2026-03-10 00:00:00,2026-03-01 00:00:00,Processing,Completed,Same Day,Mobile Web,EVENT20,No event,South Dakota,2026-03-11 00:00:00,1,1,30.07,False
+O00052074,C0000014,2026-06-24 13:14:31,2026-06-24 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Utah,2026-07-01 00:00:00,7,1,19.59,False
+O00052254,C0001269,2025-03-31 06:33:26,2025-03-31 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Arkansas,2025-04-06 00:00:00,6,1,73.67,False
+O00053001,C0000174,2026-08-12 08:39:29,2026-08-12 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Missouri,2026-08-16 00:00:00,4,1,7.38,False
+O00053114,C0000165,2025-12-01 12:23:20,2025-12-01 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Holiday Deals,Ohio,2025-12-05 00:00:00,4,1,276.11,False
+O00053263,C0000009,2025-02-05 00:25:14,2025-02-05 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Mississippi,2025-02-09 00:00:00,4,1,39.37,False
+O00053314,C0000025,2026-06-22 18:34:36,2026-06-22 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Mississippi,2026-06-25 00:00:00,3,2,138.0,False
+O00053585,C0000001,2025-11-20 14:15:29,2025-11-20 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Mobile Web,MEMBER5,Autumn Mega Sale,South Dakota,2025-11-27 00:00:00,7,1,62.99,False
+O00053761,C0000121,2025-04-18 19:54:12,2025-04-18 00:00:00,2025-04-01 00:00:00,Shipped,Completed,Expedited,Mobile App,SHIPFREE,No event,Pennsylvania,2025-04-20 00:00:00,2,2,,True
+O00053846,C0019408,2025-10-07 16:45:40,2025-10-07 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Minnesota,2025-10-09 00:00:00,2,1,8.68,False
+O00053880,C0000045,2025-04-11 02:37:41,2025-04-11 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,North Dakota,2025-04-16 00:00:00,5,1,247.98,False
+O00054327,C0000002,2025-04-18 08:00:35,2025-04-18 00:00:00,2025-04-01 00:00:00,Shipped,Completed,Expedited,Tablet,No coupon,No event,Connecticut,2025-04-19 00:00:00,1,2,57.8,True
+O00054425,C0000009,2025-05-02 12:30:56,2025-05-02 00:00:00,2025-05-01 00:00:00,Shipped,Completed,Expedited,Desktop,MEMBER5,No event,Mississippi,2025-05-05 00:00:00,3,1,,True
+O00054636,C0002778,2026-02-07 06:13:11,2026-02-07 00:00:00,2026-02-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,No event,New York,2026-02-10 00:00:00,3,1,171.11,False
+O00054675,C0000696,2025-09-20 17:46:39,2025-09-20 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Flash Event,Oregon,2025-09-23 00:00:00,3,1,41.84,False
+O00055014,C0000037,2025-08-31 07:11:10,2025-08-31 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Arkansas,2025-09-04 00:00:00,4,1,,True
+O00055084,C0000004,2026-01-15 12:40:31,2026-01-15 00:00:00,2026-01-01 00:00:00,Shipped,Completed,Standard,Tablet,SAVE15,No event,Virginia,2026-01-20 00:00:00,5,1,32.62,False
+O00055129,C0000005,2026-06-22 14:22:08,2026-06-22 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alabama,2026-06-26 00:00:00,4,1,14.88,False
+O00055597,C0036842,2025-11-30 13:30:18,2025-11-30 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,Autumn Mega Sale,Maine,2025-12-05 00:00:00,5,3,106.05,False
+O00055603,C0008266,2026-05-01 13:09:19,2026-05-01 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Nebraska,2026-05-04 00:00:00,3,1,53.37,False
+O00055902,C0000041,2025-03-01 10:08:47,2025-03-01 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile Web,WELCOME10,No event,New York,2025-03-05 00:00:00,4,1,38.58,False
+O00056157,C0000095,2026-04-07 14:03:46,2026-04-07 00:00:00,2026-04-01 00:00:00,Processing,Completed,Standard,Mobile App,WELCOME10,No event,Texas,2026-04-13 00:00:00,6,1,145.8,False
+O00056205,C0000214,2026-02-13 21:07:39,2026-02-13 00:00:00,2026-02-01 00:00:00,Cancelled,Failed,Standard,Desktop,SAVE15,No event,Indiana,2026-02-19 00:00:00,6,2,52.54,False
+O00056257,C0000025,2026-07-06 07:42:12,2026-07-06 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,SHIPFREE,No event,Mississippi,2026-07-12 00:00:00,6,3,198.01,False
+O00056427,C0006176,2025-10-05 19:10:39,2025-10-05 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Washington,2025-10-12 00:00:00,7,2,191.18,False
+O00056662,C0000556,2025-11-09 07:23:47,2025-11-09 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Alaska,2025-11-11 00:00:00,2,1,32.01,False
+O00056983,C0000005,2026-01-03 16:11:01,2026-01-03 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,MEMBER5,No event,Alabama,2026-01-09 00:00:00,6,1,45.45,False
+O00057088,C0000007,2025-06-24 17:35:17,2025-06-24 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Tablet,WELCOME10,No event,Rhode Island,2025-06-28 00:00:00,4,2,93.94,False
+O00057464,C0000006,2025-02-14 19:43:55,2025-02-14 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Wisconsin,2025-02-19 00:00:00,5,2,84.05,False
+O00057654,C0000002,2026-08-29 20:32:04,2026-08-29 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,No event,Connecticut,2026-09-03 00:00:00,5,2,89.11,False
+O00057735,C0000144,2026-02-20 15:54:36,2026-02-20 00:00:00,2026-02-01 00:00:00,Cancelled,Failed,Standard,Tablet,No coupon,No event,Vermont,2026-02-23 00:00:00,3,1,18.83,False
+O00057772,C0000140,2025-02-05 10:51:03,2025-02-05 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,No event,Oregon,2025-02-09 00:00:00,4,2,137.55,False
+O00057805,C0000111,2026-06-12 08:32:38,2026-06-12 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Desktop,MEMBER5,No event,Nevada,2026-06-18 00:00:00,6,2,532.17,False
+O00057849,C0000010,2025-09-10 17:20:43,2025-09-10 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,WELCOME10,Flash Event,Colorado,2025-09-12 00:00:00,2,2,119.05,False
+O00057973,C0012239,2025-01-10 07:58:13,2025-01-10 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SAVE15,No event,Maryland,2025-01-17 00:00:00,7,2,78.9,False
+O00058115,C0000012,2026-08-08 20:31:06,2026-08-08 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Tennessee,2026-08-14 00:00:00,6,2,64.43,False
+O00058164,C0000254,2026-05-16 00:52:22,2026-05-16 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Ohio,2026-05-22 00:00:00,6,1,66.61,False
+O00058286,C0003889,2025-12-15 09:10:49,2025-12-15 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,Holiday Deals,West Virginia,2025-12-18 00:00:00,3,2,232.15,False
+O00058356,C0000091,2025-12-21 12:19:23,2025-12-21 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Nebraska,2025-12-28 00:00:00,7,3,133.45,False
+O00058370,C0000119,2025-09-19 07:14:34,2025-09-19 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Maryland,2025-09-22 00:00:00,3,1,131.56,False
+O00058747,C0000006,2026-08-22 14:23:41,2026-08-22 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Wisconsin,2026-08-28 00:00:00,6,1,17.73,False
+O00058821,C0000004,2026-06-04 16:36:58,2026-06-04 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Virginia,2026-06-08 00:00:00,4,4,219.15,False
+O00058929,C0000058,2026-04-26 11:37:43,2026-04-26 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Kentucky,2026-04-27 00:00:00,1,2,53.05,False
+O00058943,C0000211,2025-11-26 10:25:54,2025-11-26 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,Autumn Mega Sale,West Virginia,2025-11-28 00:00:00,2,1,66.51,False
+O00058977,C0038707,2026-03-05 04:00:06,2026-03-05 00:00:00,2026-03-01 00:00:00,Processing,Completed,Expedited,Mobile Web,No coupon,No event,New Jersey,2026-03-06 00:00:00,1,1,74.76,False
+O00059484,C0000022,2026-07-04 08:05:00,2026-07-04 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,No coupon,No event,Louisiana,2026-07-05 00:00:00,1,1,91.3,False
+O00060768,C0000002,2026-05-20 09:49:24,2026-05-20 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Connecticut,2026-05-24 00:00:00,4,1,105.68,False
+O00060914,C0000024,2026-01-02 20:31:59,2026-01-02 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Connecticut,2026-01-09 00:00:00,7,1,31.64,False
+O00062106,C0016120,2025-06-05 16:47:26,2025-06-05 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Connecticut,2025-06-08 00:00:00,3,1,20.69,False
+O00062627,C0000514,2025-10-15 03:21:38,2025-10-15 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,MEMBER5,No event,Arkansas,2025-10-17 00:00:00,2,2,66.75,False
+O00063207,C0000012,2025-10-09 17:36:35,2025-10-09 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Tennessee,2025-10-12 00:00:00,3,1,15.29,False
+O00063239,C0000105,2026-09-07 18:02:32,2026-09-07 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SAVE15,No event,Missouri,,,1,44.93,False
+O00063362,C0001145,2025-02-24 00:00:00,2025-02-24 00:00:00,2025-02-01 00:00:00,Payment Failed,Failed,Standard,Desktop,No coupon,,Nebraska,2025-02-27 00:00:00,3,1,17.02,False
+O00063382,C0000001,2025-08-06 12:22:54,2025-08-06 00:00:00,2025-08-01 00:00:00,Shipped,Completed,Expedited,Desktop,No coupon,No event,South Dakota,2025-08-07 00:00:00,1,2,67.51,False
+O00063488,C0002625,2025-04-02 10:02:03,2025-04-02 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,New Hampshire,2025-04-05 00:00:00,3,1,41.13,False
+O00063514,C0000002,2025-03-29 16:06:16,2025-03-29 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,,2025-04-04 00:00:00,6,1,53.91,False
+O00063944,C0000001,2025-06-16 16:43:49,2025-06-16 00:00:00,2025-06-01 00:00:00,Payment Failed,Failed,,Tablet,No coupon,No event,South Dakota,2025-06-23 00:00:00,7,1,17.61,False
+O00064226,C0000088,2025-02-28 18:09:26,2025-02-28 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,New York,2025-03-04 00:00:00,4,1,53.91,False
+O00064232,C0000929,2025-07-24 18:14:46,2025-07-24 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,West Virginia,2025-07-28 00:00:00,4,1,9.24,False
+O00064258,C0000005,2025-03-15 20:17:23,2025-03-15 00:00:00,2025-03-01 00:00:00,Cancelled,Failed,Standard,Tablet,No coupon,No event,Alabama,2025-03-18 00:00:00,3,1,9.11,False
+O00064496,C0007935,2026-09-06 16:47:05,2026-09-06 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Iowa,2026-09-08 00:00:00,2,1,38.32,False
+O00064544,C0000004,2025-09-27 18:27:28,2025-09-27 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Virginia,2025-09-30 00:00:00,3,1,52.04,False
+O00064738,C0000006,2025-09-11 14:52:24,2025-09-11 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Wisconsin,2025-09-18 00:00:00,7,1,26.59,False
+O00064873,C0000002,2025-06-29 21:47:17,2025-06-29 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Connecticut,2025-07-05 00:00:00,6,1,61.55,False
+O00064922,C0048203,2026-10-02 04:07:53,2026-10-02 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Connecticut,2026-10-05 00:00:00,3,1,26.06,False
+O00065142,C0000879,2026-09-07 19:59:22,2026-09-07 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,North Dakota,2026-09-10 00:00:00,3,1,72.79,False
+O00065685,C0000050,2026-08-21 13:59:21,2026-08-21 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,No event,Massachusetts,2026-08-24 00:00:00,3,1,19.48,False
+O00065803,C0000344,2025-01-17 12:05:23,2025-01-17 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Pennsylvania,2025-01-24 00:00:00,7,1,86.44,False
+O00065873,C0000013,2025-06-18 14:08:39,2025-06-18 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,New Jersey,2025-06-23 00:00:00,5,2,134.23,False
+O00065986,C0000161,2025-05-05 19:51:02,2025-05-05 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Expedited,,MEMBER5,No event,Connecticut,2025-05-06 00:00:00,1,1,126.75,False
+O00066019,C0000009,2025-02-07 08:17:19,2025-02-07 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SAVE15,No event,Mississippi,2025-02-14 00:00:00,7,1,19.41,False
+O00066216,C0003932,2025-09-07 13:15:07,2025-09-07 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Alabama,2025-09-10 00:00:00,3,2,100.54,False
+O00066303,C0000204,2026-04-15 11:35:37,2026-04-15 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Colorado,2026-04-18 00:00:00,3,1,15.51,False
+O00066334,C0003309,2026-01-24 00:43:37,2026-01-24 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Maryland,2026-01-25 00:00:00,1,2,31.49,False
+O00066343,C0000001,2025-02-22 21:02:50,2025-02-22 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2025-03-01 00:00:00,7,1,200.9,False
+O00066355,C0000025,2026-07-24 16:15:01,2026-07-24 00:00:00,2026-07-01 00:00:00,Payment Failed,Failed,Standard,Mobile Web,No coupon,No event,Mississippi,2026-07-29 00:00:00,5,1,52.81,False
+O00066365,C0000003,2025-07-10 12:59:34,2025-07-10 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,Midyear Savings,Alaska,2025-07-14 00:00:00,4,1,28.08,False
+O00066982,C0000045,2026-01-14 09:15:15,2026-01-14 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,MEMBER5,No event,North Dakota,2026-01-17 00:00:00,3,1,18.76,False
+O00067172,C0000005,2026-02-07 17:19:35,2026-02-07 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Tablet,SHIPFREE,No event,Alabama,2026-02-12 00:00:00,5,3,110.33,False
+O00067726,C0000006,2026-01-13 21:55:49,2026-01-13 00:00:00,2026-01-01 00:00:00,Shipped,Completed,Expedited,Mobile App,No coupon,No event,Wisconsin,2026-01-15 00:00:00,2,1,192.84,False
+O00067946,C0000028,2025-08-22 08:55:11,2025-08-22 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Washington,2025-08-25 00:00:00,3,1,35.29,False
+O00068147,C0000524,2025-03-07 17:33:20,2025-03-07 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Nebraska,,,1,152.04,False
+O00068197,C0000034,2025-06-29 04:39:58,2025-06-29 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Texas,2025-07-05 00:00:00,6,1,129.32,False
+O00068708,,2025-01-02 17:20:21,2025-01-02 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Massachusetts,2025-01-07 00:00:00,5,2,142.48,False
+O00068844,C0000002,2026-06-02 20:34:34,2026-06-02 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Connecticut,2026-06-07 00:00:00,5,3,170.71,False
+O00068955,C0000001,2025-10-04 10:18:53,2025-10-04 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,South Dakota,2025-10-09 00:00:00,5,2,219.57,False
+O00069239,C0006297,2025-03-06 15:27:00,2025-03-06 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,EVENT20,No event,Kansas,2025-03-13 00:00:00,7,1,18.91,False
+O00069249,C0020348,2025-10-02 05:50:30,2025-10-02 00:00:00,2025-10-01 00:00:00,Cancelled,Failed,Standard,Mobile Web,No coupon,No event,New York,2025-10-09 00:00:00,7,2,60.39,False
+O00069486,C0000001,2025-01-29 06:26:55,2025-01-29 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2025-02-05 00:00:00,7,2,82.4,False
+O00069646,C0000105,2025-10-20 15:02:55,2025-10-20 00:00:00,2025-10-01 00:00:00,Payment Failed,Failed,Standard,Mobile Web,No coupon,No event,Missouri,2025-10-24 00:00:00,4,1,105.43,False
+O00069728,C0000001,2026-09-19 13:10:08,2026-09-19 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,No event,South Dakota,2026-09-23 00:00:00,4,2,30.72,True
+O00069894,C0000001,2025-08-10 18:44:46,2025-08-10 00:00:00,2025-08-01 00:00:00,Processing,Completed,Standard,Desktop,No coupon,No event,South Dakota,2025-08-13 00:00:00,3,1,227.3,False
+O00070003,C0037465,2026-09-01 06:58:32,2026-09-01 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Arizona,2026-09-08 00:00:00,7,1,19.88,False
+O00070106,C0000027,2025-02-28 07:43:23,2025-02-28 00:00:00,2025-02-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,No event,Maryland,2025-03-04 00:00:00,4,2,92.84,False
+O00070198,C0000005,2026-01-17 21:55:09,2026-01-17 00:00:00,2026-01-01 00:00:00,Cancelled,Failed,Expedited,Desktop,No coupon,No event,Alabama,2026-01-18 00:00:00,1,1,95.8,False
+O00070400,C0000001,2026-01-16 22:41:53,2026-01-16 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,South Dakota,2026-01-19 00:00:00,3,1,30.86,False
+O00071482,C0007387,2026-10-07 17:56:14,2026-10-07 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Carolina,2026-10-14 00:00:00,7,1,160.11,False
+O00071494,C0000005,2026-03-01 13:46:12,2026-03-01 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alabama,2026-03-04 00:00:00,3,1,24.8,False
+O00071616,C0000005,2026-05-26 12:20:52,2026-05-26 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alabama,2026-05-29 00:00:00,3,1,28.65,False
+O00072159,C0000019,2026-04-01 15:01:06,2026-04-01 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Colorado,2026-04-06 00:00:00,5,1,10.82,False
+O00072360,C0000099,2025-08-13 16:39:13,2025-08-13 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Nebraska,2025-08-16 00:00:00,3,3,123.64,False
+O00072526,C0000016,2026-03-01 16:16:51,2026-03-01 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Indiana,2026-03-05 00:00:00,4,3,214.72,False
+O00072548,C0000043,2026-01-09 18:27:03,2026-01-09 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Tablet,WELCOME10,No event,Vermont,2026-01-12 00:00:00,3,1,13.06,False
+O00072594,C0002621,2026-10-01 17:43:34,2026-10-01 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,Missouri,2026-10-05 00:00:00,4,1,25.51,False
+O00072721,C0000226,2025-03-14 21:28:05,2025-03-14 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Expedited,Mobile App,SAVE15,No event,Delaware,2025-03-17 00:00:00,3,2,95.9,False
+O00073413,C0000366,2026-06-29 15:02:46,2026-06-29 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,New Hampshire,2026-07-03 00:00:00,4,1,9.78,False
+O00073551,C0000001,2025-07-07 08:25:55,2025-07-07 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,South Dakota,2025-07-12 00:00:00,5,1,49.39,False
+O00073630,C0005355,2026-04-30 21:37:34,2026-04-30 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SHIPFREE,No event,Colorado,2026-05-06 00:00:00,6,1,39.08,False
+O00073885,C0000030,2025-11-30 16:23:14,2025-11-30 00:00:00,2025-11-01 00:00:00,Payment Failed,Failed,Standard,Mobile App,No coupon,Autumn Mega Sale,Indiana,2025-12-03 00:00:00,3,1,27.94,False
+O00074226,C0000040,2026-05-17 13:30:05,2026-05-17 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,SAVE15,No event,Arkansas,2026-05-20 00:00:00,3,4,150.18,False
+O00074593,C0000122,2026-03-07 13:14:25,2026-03-07 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Expedited,Desktop,SHIPFREE,No event,Iowa,2026-03-08 00:00:00,1,2,43.77,False
+O00075084,C0001360,2025-07-23 18:28:09,2025-07-23 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,No event,Nebraska,2025-07-28 00:00:00,5,1,11.11,False
+O00075112,C0001566,2026-02-05 08:18:49,2026-02-05 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Washington,2026-02-08 00:00:00,3,2,161.45,False
+O00075223,C0006221,2025-11-15 20:20:57,2025-11-15 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Same Day,Mobile App,EVENT20,No event,Vermont,2025-11-16 00:00:00,1,1,44.54,False
+O00075368,C0000020,2025-02-06 14:48:31,2025-02-06 00:00:00,2025-02-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,Rhode Island,2025-02-09 00:00:00,3,2,165.5,False
+O00075489,C0023212,2026-10-09 11:14:11,2026-10-09 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Minnesota,2026-10-14 00:00:00,5,1,122.06,False
+O00075567,C0000001,2026-01-09 15:10:01,2026-01-09 00:00:00,2026-01-01 00:00:00,Delivered,Completed,,Desktop,No coupon,No event,South Dakota,2026-01-12 00:00:00,3,1,18.54,False
+O00075573,C0002189,2026-01-04 17:35:48,2026-01-04 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Mississippi,2026-01-11 00:00:00,7,1,13.59,False
+O00075618,C0000054,2026-05-02 14:33:07,2026-05-02 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Florida,2026-05-09 00:00:00,7,4,387.28,False
+O00076360,C0000010,2025-01-24 15:15:11,2025-01-24 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Colorado,2025-01-27 00:00:00,3,1,38.39,False
+O00076535,C0000020,2025-12-28 16:35:33,2025-12-28 00:00:00,2025-12-01 00:00:00,Shipped,Completed,Expedited,Mobile Web,SAVE15,No event,Rhode Island,2025-12-31 00:00:00,3,1,95.2,False
+O00076750,C0000012,2026-03-24 17:52:14,2026-03-24 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,Spring Refresh,Tennessee,2026-03-31 00:00:00,7,2,146.69,False
+O00076823,C0054204,2025-08-12 08:16:49,2025-08-12 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Maine,2025-08-15 00:00:00,3,2,76.35,False
+O00076890,C0000001,2026-03-04 14:01:19,2026-03-04 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,South Dakota,2026-03-08 00:00:00,4,1,139.77,False
+O00076961,C0000011,2025-06-09 18:01:19,2025-06-09 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Hawaii,2025-06-16 00:00:00,7,2,57.32,False
+O00077057,C0000001,2025-12-28 13:54:52,2025-12-28 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Desktop,MEMBER5,No event,South Dakota,2025-12-31 00:00:00,3,2,63.49,False
+O00077377,C0000036,2026-08-14 12:25:29,2026-08-14 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,No event,Connecticut,2026-08-21 00:00:00,7,3,111.22,False
+O00077410,C0000015,2025-03-31 07:28:09,2025-03-31 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Expedited,Tablet,SHIPFREE,No event,Louisiana,2025-04-03 00:00:00,3,1,13.49,False
+O00077507,C0000042,2026-09-20 09:09:39,2026-09-20 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Tablet,SHIPFREE,No event,Alabama,2026-09-23 00:00:00,3,1,91.31,False
+O00078475,C0000001,2025-03-09 09:18:06,2025-03-09 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,South Dakota,2025-03-14 00:00:00,5,1,,True
+O00078750,C0003746,2025-05-26 08:44:07,2025-05-26 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Colorado,2025-06-02 00:00:00,7,1,39.48,False
+O00078904,C0000258,2025-12-29 12:35:30,2025-12-29 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Expedited,Tablet,WELCOME10,No event,District of Columbia,2025-12-31 00:00:00,2,1,120.52,False
+O00078922,C0000261,2026-07-08 20:28:06,2026-07-08 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Mississippi,2026-07-14 00:00:00,6,1,25.16,False
+O00079112,C0000783,2026-02-10 17:13:41,2026-02-10 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,SHIPFREE,No event,Georgia,2026-02-15 00:00:00,5,2,231.36,False
+O00079134,C0000127,2026-07-27 17:50:35,2026-07-27 00:00:00,2026-07-01 00:00:00,Processing,Completed,Standard,Desktop,No coupon,No event,Georgia,2026-07-31 00:00:00,4,2,26.08,False
+O00079245,C0000011,2026-10-08 12:13:20,2026-10-08 00:00:00,2026-10-01 00:00:00,Cancelled,Failed,Expedited,Tablet,SAVE15,No event,Hawaii,2026-10-09 00:00:00,1,2,68.99,False
+O00079328,C0005429,2025-08-08 17:10:18,2025-08-08 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Same Day,Desktop,No coupon,No event,Alabama,2025-08-09 00:00:00,1,1,32.02,False
+O00079516,C0010677,2025-02-02 14:44:09,2025-02-02 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Maryland,2025-02-05 00:00:00,3,1,16.82,False
+O00079580,C0000027,2025-04-05 18:37:11,2025-04-05 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Maryland,2025-04-12 00:00:00,7,1,17.28,False
+O00080209,C0000012,2026-02-18 17:12:04,2026-02-18 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Tennessee,2026-02-24 00:00:00,6,1,19.43,False
+O00080309,C0000324,2025-12-09 19:46:13,2025-12-09 00:00:00,2025-12-01 00:00:00,Cancelled,Failed,Standard,Tablet,No coupon,Holiday Deals,Rhode Island,2025-12-16 00:00:00,7,4,241.27,False
+O00080668,C0001928,2026-02-17 12:49:05,2026-02-17 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Illinois,2026-02-22 00:00:00,5,2,96.95,False
+O00081121,C0000003,2025-10-19 17:01:28,2025-10-19 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Alaska,2025-10-22 00:00:00,3,1,18.32,False
+O00081196,C0003744,2025-03-21 08:57:54,2025-03-21 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,Spring Refresh,Delaware,2025-03-24 00:00:00,3,4,808.15,False
+O00081346,C0004500,2026-02-10 06:32:35,2026-02-10 00:00:00,2026-02-01 00:00:00,Payment Failed,Failed,Standard,Mobile Web,No coupon,No event,Wyoming,2026-02-15 00:00:00,5,1,182.98,False
+O00081620,C0000001,2025-05-22 06:06:55,2025-05-22 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,SAVE15,No event,South Dakota,2025-05-25 00:00:00,3,1,99.53,False
+O00081655,C0000039,2026-05-22 06:02:53,2026-05-22 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,New Jersey,2026-05-26 00:00:00,4,1,75.1,False
+O00081747,C0000001,2026-07-28 03:02:59,2026-07-28 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,South Dakota,2026-08-01 00:00:00,4,2,36.36,False
+O00081816,C0000005,2025-12-31 08:02:32,2025-12-31 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alabama,2026-01-04 00:00:00,4,1,20.86,False
+O00082325,C0000001,2026-02-02 20:04:02,2026-02-02 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Desktop,EVENT20,No event,South Dakota,2026-02-09 00:00:00,7,1,72.71,False
+O00082410,C0000066,2025-12-04 10:36:55,2025-12-04 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,Holiday Deals,District of Columbia,2025-12-07 00:00:00,3,1,12.42,False
+O00082462,C0000060,2026-06-12 18:53:11,2026-06-12 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,Pennsylvania,2026-06-18 00:00:00,6,1,36.04,False
+O00082573,C0004030,2025-10-22 08:38:00,2025-10-22 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Louisiana,2025-10-28 00:00:00,6,2,42.98,False
+O00082690,C0000001,2025-01-22 07:20:20,2025-01-22 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,SHIPFREE,No event,South Dakota,2025-01-25 00:00:00,3,1,106.6,False
+O00082985,C0001496,2026-08-10 04:43:21,2026-08-10 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Utah,2026-08-15 00:00:00,5,3,151.95,False
+O00083142,C0000035,2026-06-17 18:44:41,2026-06-17 00:00:00,2026-06-01 00:00:00,Processing,Completed,Expedited,Mobile App,SAVE15,No event,Oregon,2026-06-20 00:00:00,3,1,2.49,False
+O00083185,C0001048,2026-10-29 17:05:14,2026-10-29 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Rhode Island,2026-10-31 00:00:00,2,2,67.39,False
+O00083221,C0006769,2026-01-07 10:22:19,2026-01-07 00:00:00,2026-01-01 00:00:00,Processing,Completed,Standard,Tablet,SHIPFREE,No event,Oregon,2026-01-11 00:00:00,4,3,132.21,False
+O00083287,C0000003,2025-07-18 21:48:44,2025-07-18 00:00:00,2025-07-01 00:00:00,Cancelled,Failed,Expedited,Tablet,SAVE15,No event,Alaska,2025-07-19 00:00:00,1,1,74.0,False
+O00083814,C0000009,2025-07-16 07:21:38,2025-07-16 00:00:00,2025-07-01 00:00:00,Cancelled,Failed,Standard,Desktop,No coupon,Midyear Savings,Mississippi,2025-07-23 00:00:00,7,1,25.95,False
+O00083816,C0000065,2025-02-06 12:48:57,2025-02-06 00:00:00,2025-02-01 00:00:00,Processing,Completed,Standard,Mobile Web,No coupon,,Arizona,2025-02-10 00:00:00,4,1,14.91,False
+O00083969,C0002417,2025-09-12 18:48:05,2025-09-12 00:00:00,2025-09-01 00:00:00,Processing,Completed,Expedited,Mobile App,No coupon,No event,South Carolina,2025-09-15 00:00:00,3,1,15.77,False
+O00083973,C0009000,2026-06-10 13:20:03,2026-06-10 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Desktop,EVENT20,No event,Missouri,2026-06-13 00:00:00,3,1,25.84,False
+O00083981,C0000001,2026-06-11 09:28:25,2026-06-11 00:00:00,2026-06-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,No event,South Dakota,2026-06-14 00:00:00,3,1,8.12,False
+O00084413,C0000106,2026-04-12 09:03:41,2026-04-12 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Kansas,2026-04-19 00:00:00,7,1,34.89,False
+O00084427,C0000085,2025-02-21 21:44:43,2025-02-21 00:00:00,2025-02-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,No event,New Jersey,2025-02-25 00:00:00,4,1,117.84,False
+O00084490,C0000023,2025-11-05 04:22:49,2025-11-05 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Washington,2025-11-08 00:00:00,3,1,42.76,False
+O00084554,C0000013,2026-02-23 18:30:08,2026-02-23 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Desktop,MEMBER5,No event,New Jersey,2026-03-01 00:00:00,6,2,133.46,False
+O00084830,C0000214,2025-07-16 19:21:44,2025-07-16 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,Midyear Savings,Indiana,2025-07-18 00:00:00,2,1,31.16,False
+O00084898,C0000060,2026-07-14 18:50:23,2026-07-14 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,Midyear Savings,Pennsylvania,2026-07-21 00:00:00,7,1,58.8,False
+O00084965,C0000112,2025-11-21 13:41:21,2025-11-21 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Tablet,SAVE15,Autumn Mega Sale,New Hampshire,2025-11-22 00:00:00,1,3,477.63,False
+O00085281,C0008959,2025-12-04 15:52:52,2025-12-04 00:00:00,2025-12-01 00:00:00,Cancelled,Failed,Expedited,Tablet,No coupon,Holiday Deals,Wisconsin,2025-12-05 00:00:00,1,1,46.13,False
+O00086186,C0001188,2025-02-13 10:45:24,2025-02-13 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Montana,2025-02-14 00:00:00,1,4,141.58,True
+O00086252,C0000047,2026-09-26 11:37:33,2026-09-26 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Expedited,Tablet,SAVE15,No event,Oregon,2026-09-28 00:00:00,2,1,42.19,False
+O00086254,C0000010,2025-09-30 00:00:00,2025-09-30 00:00:00,2025-09-01 00:00:00,Shipped,Completed,Expedited,Tablet,No coupon,No event,Colorado,2025-10-03 00:00:00,3,1,139.81,False
+O00086369,,2025-01-07 13:06:51,2025-01-07 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Desktop,WELCOME10,No event,South Dakota,2025-01-14 00:00:00,7,1,2.93,False
+O00086381,C0000003,2025-08-13 21:20:04,2025-08-13 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Alaska,2025-08-16 00:00:00,3,1,29.3,False
+O00086597,C0000036,2026-06-20 06:44:04,2026-06-20 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Connecticut,2026-06-25 00:00:00,5,1,222.88,False
+O00086820,C0000006,2026-04-11 18:41:22,2026-04-11 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Wisconsin,2026-04-13 00:00:00,2,1,123.67,False
+O00086887,C0000185,2025-08-18 01:59:59,2025-08-18 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Missouri,2025-08-22 00:00:00,4,2,48.06,False
+O00086981,C0000008,2025-10-07 20:36:39,2025-10-07 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Missouri,2025-10-10 00:00:00,3,2,109.08,False
+O00087100,C0000180,2026-10-27 08:52:07,2026-10-27 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Maine,2026-11-01 00:00:00,5,1,38.64,False
+O00087204,C0000007,2026-04-18 13:34:32,2026-04-18 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Rhode Island,2026-04-25 00:00:00,7,1,73.47,False
+O00087398,C0000025,2025-11-28 00:33:32,2025-11-28 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Autumn Mega Sale,Mississippi,2025-12-01 00:00:00,3,3,126.87,False
+O00087674,C0000053,2026-08-05 13:03:58,2026-08-05 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Maryland,2026-08-10 00:00:00,5,4,357.13,False
+O00087766,C0000001,2025-04-16 21:57:58,2025-04-16 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,South Dakota,2025-04-17 00:00:00,1,1,46.92,False
+O00088251,C0000003,2026-05-02 08:05:42,2026-05-02 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SHIPFREE,No event,Alaska,2026-05-05 00:00:00,3,1,29.34,False
+O00088548,C0000001,2025-12-30 19:20:50,2025-12-30 00:00:00,2025-12-01 00:00:00,Cancelled,Failed,Standard,Desktop,No coupon,No event,South Dakota,2026-01-05 00:00:00,6,1,69.09,False
+O00089083,C0000005,2026-05-19 06:11:55,2026-05-19 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alabama,2026-05-26 00:00:00,7,1,13.45,False
+O00089755,C0000551,2026-03-27 12:19:24,2026-03-27 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Spring Refresh,South Carolina,2026-03-30 00:00:00,3,3,140.59,False
+O00090087,C0000197,2026-03-14 18:18:59,2026-03-14 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Georgia,2026-03-15 00:00:00,1,3,224.79,False
+O00090143,C0000004,2026-05-10 15:05:11,2026-05-10 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,WELCOME10,No event,Virginia,2026-05-17 00:00:00,7,1,71.24,False
+O00090177,C0011650,2026-05-31 04:10:37,2026-05-31 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Colorado,2026-06-03 00:00:00,3,1,13.1,False
+O00090245,C0002280,2026-06-21 20:00:29,2026-06-21 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Wisconsin,2026-06-24 00:00:00,3,1,54.91,False
+O00090352,C0000200,2026-03-27 19:28:37,2026-03-27 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,Spring Refresh,West Virginia,2026-03-30 00:00:00,3,1,29.75,False
+O00090595,C0000050,2025-05-21 12:35:44,2025-05-21 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Massachusetts,2025-05-22 00:00:00,1,1,129.94,False
+O00090928,C0000002,2026-07-30 06:10:41,2026-07-30 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Connecticut,2026-08-03 00:00:00,4,2,42.86,False
+O00091005,C0000014,2025-08-12 14:25:06,2025-08-12 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Utah,2025-08-18 00:00:00,6,2,37.86,False
+O00091065,C0000019,2025-03-31 14:50:04,2025-03-31 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,,Colorado,2025-04-05 00:00:00,5,1,75.98,False
+O00091298,C0000058,2026-07-30 10:54:55,2026-07-30 00:00:00,2026-07-01 00:00:00,Processing,Completed,,Tablet,EVENT20,Flash Event,Kentucky,2026-08-02 00:00:00,3,4,217.97,False
+O00091511,C0000945,2025-09-30 13:05:38,2025-09-30 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Illinois,2025-10-07 00:00:00,7,1,21.17,False
+O00091582,C0000028,2025-01-02 08:22:00,2025-01-02 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Washington,2025-01-07 00:00:00,5,2,198.26,False
+O00091688,C0000002,2025-09-17 20:14:21,2025-09-17 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Connecticut,2025-09-24 00:00:00,7,1,59.35,False
+O00091905,C0000004,2025-01-28 13:21:52,2025-01-28 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,SAVE15,No event,Virginia,2025-02-03 00:00:00,6,1,16.81,False
+O00092275,C0013484,2026-07-04 07:59:31,2026-07-04 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Washington,2026-07-11 00:00:00,7,1,29.1,False
+O00092583,C0000243,2026-09-20 19:49:36,2026-09-20 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Rhode Island,2026-09-24 00:00:00,4,1,18.9,False
+O00092743,C0000003,2026-01-04 08:17:13,2026-01-04 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SHIPFREE,No event,Alaska,2026-01-09 00:00:00,5,1,155.66,False
+O00092803,C0000002,2025-04-08 00:00:00,2025-04-08 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Connecticut,2025-04-15 00:00:00,7,2,150.54,False
+O00092846,C0000007,2026-10-09 07:27:40,2026-10-09 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SHIPFREE,No event,Rhode Island,2026-10-13 00:00:00,4,2,318.67,False
+O00092889,C0000018,2026-04-01 09:42:19,2026-04-01 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Pennsylvania,2026-04-05 00:00:00,4,1,244.42,False
+O00092990,C0000269,2026-07-10 20:17:46,2026-07-10 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,Midyear Savings,Delaware,2026-07-14 00:00:00,4,2,48.89,False
+O00093153,C0000003,2026-02-16 02:41:01,2026-02-16 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alaska,2026-02-22 00:00:00,6,1,101.84,False
+O00093178,C0000024,2025-04-14 17:26:21,2025-04-14 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Connecticut,2025-04-19 00:00:00,5,1,15.26,False
+O00093410,C0000057,2025-03-30 18:57:11,2025-03-30 00:00:00,2025-03-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,No event,Nevada,2025-04-02 00:00:00,3,1,40.31,False
+O00093418,C0000002,2026-06-05 15:53:27,2026-06-05 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Connecticut,2026-06-08 00:00:00,3,1,33.55,False
+O00093533,C0000005,2025-11-02 14:26:11,2025-11-02 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Desktop,MEMBER5,No event,Alabama,2025-11-09 00:00:00,7,2,291.31,False
+O00093783,C0000101,2026-07-05 18:37:06,2026-07-05 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Alaska,2026-07-07 00:00:00,2,1,202.23,False
+O00093845,C0000063,2025-01-28 17:42:36,2025-01-28 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,SAVE15,No event,Hawaii,2025-02-03 00:00:00,6,1,5.33,False
+O00094010,C0000021,2025-06-14 18:47:18,2025-06-14 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Oklahoma,2025-06-17 00:00:00,3,1,54.53,False
+O00094099,C0000100,2026-01-07 09:55:55,2026-01-07 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Same Day,Mobile App,EVENT20,No event,Minnesota,2026-01-08 00:00:00,1,1,46.54,False
+O00094242,C0000156,2025-06-22 07:51:58,2025-06-22 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,SHIPFREE,No event,Texas,2025-06-27 00:00:00,5,1,30.89,False
+O00094404,C0039454,2025-06-25 18:40:56,2025-06-25 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Alaska,2025-06-28 00:00:00,3,4,237.29,False
+O00094465,C0000001,2026-02-06 15:35:13,2026-02-06 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,South Dakota,2026-02-13 00:00:00,7,1,19.13,False
+O00094475,C0000065,2026-01-24 11:18:14,2026-01-24 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Arizona,2026-01-27 00:00:00,3,2,107.11,False
+O00094673,C0000205,2026-01-31 15:20:58,2026-01-31 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,SAVE15,No event,Pennsylvania,2026-02-04 00:00:00,4,2,291.31,False
+O00094752,C0001273,2026-01-15 18:42:17,2026-01-15 00:00:00,2026-01-01 00:00:00,Shipped,Completed,Standard,,No coupon,No event,North Carolina,2026-01-21 00:00:00,6,4,106.14,False
+O00094819,C0000007,2025-04-22 08:37:14,2025-04-22 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Rhode Island,2025-04-28 00:00:00,6,1,60.09,False
+O00095042,C0000001,2026-06-20 12:46:39,2026-06-20 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,WELCOME10,No event,South Dakota,2026-06-27 00:00:00,7,1,47.51,False
+O00095079,C0000001,2026-05-18 17:32:40,2026-05-18 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,South Dakota,2026-05-22 00:00:00,4,3,104.23,False
+O00095107,C0000041,2025-03-25 18:00:38,2025-03-25 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Spring Refresh,New York,2025-03-30 00:00:00,5,1,58.45,False
+O00095479,C0001609,2026-08-05 15:55:49,2026-08-05 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Rhode Island,2026-08-10 00:00:00,5,2,60.83,False
+O00095661,C0000014,2026-01-20 12:12:53,2026-01-20 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Tablet,EVENT20,No event,Utah,2026-01-23 00:00:00,3,4,200.46,False
+O00095857,C0000072,2025-06-14 13:30:25,2025-06-14 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Tablet,SAVE15,No event,West Virginia,2025-06-16 00:00:00,2,1,48.2,False
+O00096059,C0000011,2026-01-11 09:28:20,2026-01-11 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Hawaii,2026-01-17 00:00:00,6,2,95.77,False
+O00096801,C0003810,2025-01-16 19:20:42,2025-01-16 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Tablet,EVENT20,No event,Washington,2025-01-19 00:00:00,3,1,57.54,False
+O00096823,C0000042,2025-01-23 11:26:01,2025-01-23 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Expedited,Desktop,SHIPFREE,No event,Alabama,2025-01-24 00:00:00,1,1,39.59,False
+O00096854,C0000053,2025-03-17 21:04:18,2025-03-17 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Tablet,WELCOME10,No event,Maryland,2025-03-24 00:00:00,7,2,127.41,False
+O00096865,C0000012,2026-06-27 20:54:34,2026-06-27 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Tennessee,2026-07-02 00:00:00,5,1,254.86,False
+O00096892,C0000025,2026-03-03 09:02:19,2026-03-03 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Expedited,Tablet,MEMBER5,No event,Mississippi,2026-03-06 00:00:00,3,1,50.63,False
+O00097488,C0008615,2025-11-10 20:18:39,2025-11-10 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Hawaii,2025-11-12 00:00:00,2,1,47.42,False
+O00097536,C0000005,2026-02-08 17:04:23,2026-02-08 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Tablet,WELCOME10,No event,Alabama,2026-02-12 00:00:00,4,1,,True
+O00097593,C0000210,2025-05-30 20:09:43,2025-05-30 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Desktop,WELCOME10,No event,New Mexico,2025-06-04 00:00:00,5,2,92.75,False
+O00097765,C0000005,2026-08-14 03:49:25,2026-08-14 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alabama,2026-08-17 00:00:00,3,1,67.83,False
+O00097965,C0000098,2025-02-03 15:24:41,2025-02-03 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,New Jersey,2025-02-07 00:00:00,4,4,101.89,False
+O00098155,C0000005,2025-06-01 13:17:23,2025-06-01 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alabama,2025-06-08 00:00:00,7,1,50.43,False
+O00098158,C0004622,2025-12-27 11:13:32,2025-12-27 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Oklahoma,2026-01-01 00:00:00,5,1,38.78,False
+O00098417,C0000142,2026-05-25 19:35:14,2026-05-25 00:00:00,2026-05-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,No event,Pennsylvania,2026-05-31 00:00:00,6,1,52.06,False
+O00098804,C0000019,2025-11-17 09:20:34,2025-11-17 00:00:00,2025-11-01 00:00:00,Delivered,Completed,,Mobile Web,No coupon,No event,Colorado,2025-11-20 00:00:00,3,1,71.52,False
+O00099136,C0000494,2026-06-08 09:19:25,2026-06-08 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,,No event,California,2026-06-15 00:00:00,7,1,17.16,False
+O00099304,C0000001,2025-04-12 16:52:05,2025-04-12 00:00:00,2025-04-01 00:00:00,Shipped,Completed,Same Day,Tablet,No coupon,No event,South Dakota,2025-04-13 00:00:00,1,3,159.13,False
+O00099331,C0012346,2025-01-08 20:50:35,2025-01-08 00:00:00,2025-01-01 00:00:00,Cancelled,Failed,Expedited,Desktop,WELCOME10,No event,Tennessee,2025-01-09 00:00:00,1,1,112.95,False
+O00099341,C0000076,2025-09-06 08:22:38,2025-09-06 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,Montana,2025-09-11 00:00:00,5,1,18.65,False
+O00099475,C0000014,2025-02-09 21:26:28,2025-02-09 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Utah,2025-02-11 00:00:00,2,2,44.42,False
+O00099612,C0000045,2025-11-18 00:00:00,2025-11-18 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,North Dakota,2025-11-19 00:00:00,1,1,48.89,False
+O00099712,C0003766,2025-04-24 19:38:06,2025-04-24 00:00:00,2025-04-01 00:00:00,Payment Failed,Failed,Expedited,Mobile App,No coupon,No event,Alaska,2025-04-27 00:00:00,3,1,39.31,False
+O00099944,C0000923,2025-12-23 19:17:10,2025-12-23 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Same Day,Mobile App,MEMBER5,No event,Rhode Island,2025-12-24 00:00:00,1,1,168.64,False
+O00100036,C0001336,2026-07-23 10:21:35,2026-07-23 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,,2026-07-27 00:00:00,4,1,17.91,False
+O00100223,C0000003,2026-09-22 15:20:05,2026-09-22 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alaska,2026-09-29 00:00:00,7,2,21.51,False
+O00100662,C0000007,2025-02-09 00:44:29,2025-02-09 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Rhode Island,2025-02-14 00:00:00,5,1,64.71,False
+O00100979,C0000002,2025-09-28 14:07:49,2025-09-28 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Connecticut,2025-10-02 00:00:00,4,1,183.79,False
+O00101321,C0000002,2025-09-07 19:43:06,2025-09-07 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Connecticut,2025-09-12 00:00:00,5,1,223.99,False
+O00101572,C0000002,2025-02-17 10:06:15,2025-02-17 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Connecticut,2025-02-24 00:00:00,7,2,111.31,False
+O00101585,C0000004,2025-06-18 21:37:12,2025-06-18 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,WELCOME10,No event,Virginia,2025-06-21 00:00:00,3,1,46.66,False
+O00101873,C0000852,2026-02-12 17:05:41,2026-02-12 00:00:00,2026-02-01 00:00:00,Shipped,Completed,Standard,Desktop,No coupon,No event,Alabama,2026-02-16 00:00:00,4,1,60.47,False
+O00102091,C0000135,2026-07-09 19:39:54,2026-07-09 00:00:00,2026-07-01 00:00:00,Processing,Completed,Expedited,Tablet,No coupon,No event,Illinois,2026-07-11 00:00:00,2,2,90.57,False
+O00102366,C0000128,2026-06-22 19:02:28,2026-06-22 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,No event,Oklahoma,2026-06-26 00:00:00,4,1,6.13,False
+O00102384,C0000001,2025-01-19 17:20:11,2025-01-19 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,South Dakota,2025-01-21 00:00:00,2,2,312.66,False
+O00102442,C0000001,2025-07-03 01:33:28,2025-07-03 00:00:00,2025-07-01 00:00:00,Payment Failed,Failed,Standard,Mobile App,No coupon,No event,South Dakota,2025-07-06 00:00:00,3,2,205.11,False
+O00102576,C0000003,2026-10-20 19:07:08,2026-10-20 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Desktop,WELCOME10,No event,Alaska,2026-10-24 00:00:00,4,2,105.75,False
+O00102716,C0000179,2025-12-11 14:02:27,2025-12-11 00:00:00,2025-12-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,Holiday Deals,District of Columbia,2025-12-16 00:00:00,5,1,46.85,False
+O00102963,C0000501,2026-07-23 18:03:31,2026-07-23 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,No event,Pennsylvania,2026-07-27 00:00:00,4,1,46.36,False
+O00102967,C0000011,2026-07-01 15:38:08,2026-07-01 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,Hawaii,2026-07-05 00:00:00,4,1,28.23,False
+O00103010,C0000093,2025-10-30 11:39:52,2025-10-30 00:00:00,2025-10-01 00:00:00,Processing,Completed,Standard,Mobile Web,No coupon,No event,Wisconsin,2025-11-06 00:00:00,7,1,40.62,False
+O00103277,C0000062,2026-08-20 13:47:48,2026-08-20 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,,2026-08-27 00:00:00,7,1,47.19,False
+O00103858,C0000006,2026-09-27 01:07:58,2026-09-27 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Wisconsin,2026-09-30 00:00:00,3,2,75.16,False
+O00103913,C0000189,2026-07-03 16:46:12,2026-07-03 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,New Jersey,2026-07-06 00:00:00,3,2,421.49,False
+O00104041,C0000004,2025-11-13 06:33:26,2025-11-13 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Virginia,2025-11-15 00:00:00,2,1,68.28,False
+O00104060,C0000066,2025-08-24 08:29:58,2025-08-24 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,District of Columbia,2025-08-26 00:00:00,2,1,104.03,False
+O00104312,C0000001,2026-03-10 01:56:40,2026-03-10 00:00:00,2026-03-01 00:00:00,Cancelled,Failed,Expedited,Mobile Web,EVENT20,No event,South Dakota,2026-03-11 00:00:00,1,1,22.21,False
+O00104430,C0009600,2025-01-20 16:16:45,2025-01-20 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,New Jersey,2025-01-21 00:00:00,1,3,99.55,False
+O00104527,C0000005,2025-09-02 15:57:56,2025-09-02 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Alabama,2025-09-09 00:00:00,7,2,72.27,False
+O00104821,C0001378,2025-05-26 18:15:51,2025-05-26 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Arkansas,2025-05-29 00:00:00,3,1,18.53,False
+O00104947,C0001237,2025-09-10 19:17:53,2025-09-10 00:00:00,2025-09-01 00:00:00,Cancelled,Failed,Standard,Tablet,No coupon,No event,Mississippi,2025-09-16 00:00:00,6,1,43.61,False
+O00105129,C0000152,2026-10-29 15:49:50,2026-10-29 00:00:00,2026-10-01 00:00:00,Shipped,Completed,Expedited,Mobile Web,No coupon,No event,Maine,2026-11-01 00:00:00,3,2,62.03,False
+O00105186,C0000056,2026-05-28 21:25:26,2026-05-28 00:00:00,2026-05-01 00:00:00,Processing,Completed,Expedited,Mobile Web,No coupon,No event,North Carolina,2026-05-29 00:00:00,1,1,238.46,False
+O00105232,C0004915,2026-05-17 20:53:36,2026-05-17 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Hawaii,2026-05-22 00:00:00,5,1,24.41,False
+O00105408,C0000114,2025-09-25 11:53:19,2025-09-25 00:00:00,2025-09-01 00:00:00,Shipped,Completed,Expedited,Mobile App,No coupon,No event,Louisiana,2025-09-26 00:00:00,1,1,28.88,False
+O00105771,C0000074,2025-03-12 15:40:34,2025-03-12 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Maryland,2025-03-18 00:00:00,6,2,22.86,False
+O00106349,C0000987,2025-07-13 14:21:55,2025-07-13 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,Midyear Savings,Massachusetts,2025-07-19 00:00:00,6,3,140.7,False
+O00106380,C0009210,2026-01-20 11:56:20,2026-01-20 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,SAVE15,No event,Ohio,2026-01-23 00:00:00,3,1,28.66,False
+O00106588,C0000011,2026-02-03 08:21:23,2026-02-03 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,No event,Hawaii,2026-02-07 00:00:00,4,1,101.45,False
+O00106716,C0000393,2026-02-22 12:03:11,2026-02-22 00:00:00,2026-02-01 00:00:00,Cancelled,Failed,Expedited,Mobile Web,No coupon,No event,Alabama,2026-02-24 00:00:00,2,3,338.52,False
+O00106743,C0000019,2025-12-16 11:57:39,2025-12-16 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Holiday Deals,Colorado,2025-12-20 00:00:00,4,2,34.6,False
+O00106834,C0057853,2025-11-24 16:18:12,2025-11-24 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Autumn Mega Sale,Oklahoma,2025-11-28 00:00:00,4,2,42.49,False
+O00107087,C0000006,2025-09-08 13:28:44,2025-09-08 00:00:00,2025-09-01 00:00:00,Shipped,Completed,Same Day,Mobile Web,No coupon,No event,Wisconsin,2025-09-09 00:00:00,1,3,305.04,True
+O00107620,C0000002,2025-01-26 15:45:21,2025-01-26 00:00:00,2025-01-01 00:00:00,Processing,Completed,Expedited,Mobile Web,No coupon,No event,Connecticut,2025-01-27 00:00:00,1,1,,True
+O00107824,C0000013,2026-04-16 09:31:09,2026-04-16 00:00:00,2026-04-01 00:00:00,Cancelled,Failed,Standard,Mobile App,EVENT20,No event,New Jersey,2026-04-23 00:00:00,7,1,59.01,False
+O00107963,C0000678,2025-08-05 07:01:43,2025-08-05 00:00:00,2025-08-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,District of Columbia,2025-08-09 00:00:00,4,2,56.64,False
+O00108308,C0001416,2025-01-20 18:47:58,2025-01-20 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Same Day,Tablet,No coupon,No event,Utah,2025-01-21 00:00:00,1,1,115.63,False
+O00108577,C0000304,2026-06-22 12:39:44,2026-06-22 00:00:00,2026-06-01 00:00:00,Processing,Completed,Standard,Tablet,No coupon,No event,Virginia,2026-06-26 00:00:00,4,3,232.25,False
+O00108958,C0000220,2025-04-08 18:34:40,2025-04-08 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Hawaii,2025-04-14 00:00:00,6,1,9.6,False
+O00109003,C0000020,2026-07-10 07:22:12,2026-07-10 00:00:00,2026-07-01 00:00:00,Cancelled,Failed,Expedited,Mobile Web,No coupon,Midyear Savings,Rhode Island,2026-07-11 00:00:00,1,1,24.61,False
+O00109123,C0000078,2025-03-26 18:40:09,2025-03-26 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Spring Refresh,District of Columbia,2025-03-29 00:00:00,3,1,20.74,False
+O00109147,C0000106,2026-07-30 07:17:03,2026-07-30 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Desktop,MEMBER5,No event,Kansas,2026-08-04 00:00:00,5,3,240.29,False
+O00109154,C0005874,2026-10-24 10:15:03,2026-10-24 00:00:00,2026-10-01 00:00:00,Cancelled,Failed,Standard,Tablet,No coupon,No event,California,2026-10-29 00:00:00,5,1,245.56,False
+O00109523,C0000003,2026-07-27 09:48:20,2026-07-27 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Alaska,2026-08-02 00:00:00,6,1,186.69,False
+O00109761,C0000094,2025-03-22 13:52:12,2025-03-22 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,Spring Refresh,Iowa,2025-03-25 00:00:00,3,1,39.64,False
+O00110091,C0025194,2026-08-13 10:42:49,2026-08-13 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Flash Event,Iowa,2026-08-17 00:00:00,4,1,69.33,False
+O00110351,C0000048,2025-07-17 10:05:44,2025-07-17 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,Midyear Savings,Pennsylvania,2025-07-21 00:00:00,4,2,188.94,False
+O00110417,C0000001,2025-04-18 07:40:33,2025-04-18 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,South Dakota,2025-04-25 00:00:00,7,1,53.98,False
+O00110419,C0000002,2025-12-10 19:25:12,2025-12-10 00:00:00,2025-12-01 00:00:00,Cancelled,Failed,Standard,Desktop,No coupon,,Connecticut,2025-12-17 00:00:00,7,1,50.75,False
+O00110479,C0000306,2026-07-01 14:21:34,2026-07-01 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,No event,Maryland,2026-07-06 00:00:00,5,2,54.74,False
+O00110532,C0000572,2026-03-02 12:43:26,2026-03-02 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,West Virginia,2026-03-06 00:00:00,4,1,36.51,False
+O00110614,C0000002,2026-09-11 16:17:17,2026-09-11 00:00:00,2026-09-01 00:00:00,Payment Failed,Failed,Standard,Tablet,No coupon,No event,Connecticut,2026-09-16 00:00:00,5,1,82.0,False
+O00110751,C0004997,2026-09-06 15:45:27,2026-09-06 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Desktop,SAVE15,No event,Washington,2026-09-13 00:00:00,7,1,39.4,False
+O00110758,C0000021,2025-04-18 17:27:27,2025-04-18 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Oklahoma,2025-04-19 00:00:00,1,1,34.6,False
+O00110825,C0000715,2026-01-03 18:47:36,2026-01-03 00:00:00,2026-01-01 00:00:00,Payment Failed,Failed,Standard,Desktop,No coupon,No event,South Carolina,2026-01-07 00:00:00,4,1,16.15,False
+O00111649,C0000002,2025-03-10 00:22:24,2025-03-10 00:00:00,2025-03-01 00:00:00,Processing,Completed,Standard,Desktop,No coupon,No event,Connecticut,2025-03-16 00:00:00,6,1,38.14,False
+O00111768,C0000006,2025-10-05 11:42:43,2025-10-05 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Wisconsin,2025-10-08 00:00:00,3,2,60.02,True
+O00111840,C0039352,2025-07-31 04:25:55,2025-07-31 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Illinois,2025-08-03 00:00:00,3,2,667.18,False
+O00111913,C0000001,2025-12-06 07:41:11,2025-12-06 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Expedited,Mobile App,MEMBER5,Holiday Deals,South Dakota,2025-12-08 00:00:00,2,1,33.7,False
+O00112403,C0004559,2026-06-02 19:01:46,2026-06-02 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Desktop,SAVE15,No event,Virginia,2026-06-08 00:00:00,6,1,144.69,False
+O00113420,C0000006,2025-07-25 16:26:00,2025-07-25 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,Flash Event,Wisconsin,2025-08-01 00:00:00,7,1,146.97,False
+O00113466,C0000013,2025-01-09 20:20:08,2025-01-09 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Expedited,Desktop,EVENT20,No event,New Jersey,2025-01-10 00:00:00,1,1,15.08,False
+O00113577,C0000003,2025-06-18 19:38:33,2025-06-18 00:00:00,2025-06-01 00:00:00,Processing,Completed,Expedited,Mobile App,No coupon,No event,Alaska,2025-06-21 00:00:00,3,1,94.89,False
+O00113586,C0001826,2025-12-10 00:42:40,2025-12-10 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,Holiday Deals,Florida,2025-12-17 00:00:00,7,1,92.72,False
+O00113792,C0000005,2026-03-01 18:28:13,2026-03-01 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,MEMBER5,No event,Alabama,2026-03-03 00:00:00,2,2,36.17,False
+O00113888,,2026-06-11 17:32:12,2026-06-11 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Illinois,2026-06-15 00:00:00,4,2,40.92,False
+O00114086,C0000258,2025-02-23 09:12:48,2025-02-23 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,WELCOME10,No event,District of Columbia,2025-02-28 00:00:00,5,2,29.18,False
+O00114228,C0000016,2025-10-20 13:01:33,2025-10-20 00:00:00,2025-10-01 00:00:00,Shipped,Completed,Expedited,Tablet,No coupon,No event,Indiana,2025-10-22 00:00:00,2,1,50.49,False
+O00114234,C0001919,2025-03-01 22:30:38,2025-03-01 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,No event,Michigan,2025-03-07 00:00:00,6,4,124.1,False
+O00114253,C0000009,2026-10-12 10:17:55,2026-10-12 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Expedited,Tablet,WELCOME10,No event,Mississippi,2026-10-13 00:00:00,1,1,119.8,False
+O00114268,C0000574,2025-05-16 18:38:07,2025-05-16 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Kentucky,2025-05-22 00:00:00,6,1,12.87,False
+O00114525,C0000001,2025-12-04 17:52:16,2025-12-04 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Holiday Deals,South Dakota,2025-12-10 00:00:00,6,2,105.01,False
+O00114622,C0000040,2026-01-24 19:09:54,2026-01-24 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,No event,Arkansas,2026-01-31 00:00:00,7,1,18.33,False
+O00114828,C0000012,2026-05-07 10:26:43,2026-05-07 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Tennessee,2026-05-11 00:00:00,4,2,71.66,False
+O00114834,C0000002,2025-01-25 18:30:38,2025-01-25 00:00:00,2025-01-01 00:00:00,Payment Failed,Failed,Standard,Desktop,No coupon,No event,Connecticut,2025-01-30 00:00:00,5,1,121.04,False
+O00115149,C0000005,2025-07-24 21:25:07,2025-07-24 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Alabama,2025-07-27 00:00:00,3,1,40.65,False
+O00115303,C0005402,2025-02-05 02:32:25,2025-02-05 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Tablet,WELCOME10,No event,Massachusetts,2025-02-11 00:00:00,6,1,143.39,False
+O00115423,C0041421,2025-04-06 20:25:52,2025-04-06 00:00:00,2025-04-01 00:00:00,Shipped,Completed,Standard,Desktop,No coupon,No event,Arizona,2025-04-09 00:00:00,3,1,26.29,False
+O00115496,C0000001,2026-08-13 23:59:31,2026-08-13 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2026-08-17 00:00:00,4,2,228.95,False
+O00115593,C0000025,2025-01-18 18:32:32,2025-01-18 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Mississippi,2025-01-23 00:00:00,5,1,105.61,False
+O00115627,C0000007,2026-08-04 12:25:04,2026-08-04 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Rhode Island,2026-08-11 00:00:00,7,1,15.43,False
+O00115633,C0002096,2026-08-21 11:23:31,2026-08-21 00:00:00,2026-08-01 00:00:00,Cancelled,Failed,Standard,Mobile Web,No coupon,No event,Florida,2026-08-25 00:00:00,4,1,90.57,False
+O00115757,C0000021,2026-06-24 14:54:19,2026-06-24 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,No event,Oklahoma,2026-06-30 00:00:00,6,1,52.22,False
+O00115799,C0000003,2026-06-11 21:11:18,2026-06-11 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alaska,2026-06-18 00:00:00,7,1,25.96,False
+O00115937,C0010507,2026-03-17 10:15:15,2026-03-17 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,New Hampshire,2026-03-22 00:00:00,5,2,49.39,False
+O00116075,C0000009,2026-09-08 22:13:13,2026-09-08 00:00:00,2026-09-01 00:00:00,Processing,Completed,Standard,Tablet,WELCOME10,No event,Mississippi,2026-09-11 00:00:00,3,2,84.07,False
+O00116297,C0000008,2025-04-07 20:22:11,2025-04-07 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Missouri,2025-04-10 00:00:00,3,2,76.3,False
+O00116320,C0019863,2025-05-30 16:11:55,2025-05-30 00:00:00,2025-05-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,No event,North Carolina,2025-06-04 00:00:00,5,1,7.88,False
+O00116412,C0000079,2025-05-22 10:43:41,2025-05-22 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Michigan,2025-05-28 00:00:00,6,1,44.17,False
+O00116679,C0011271,2026-04-26 20:30:10,2026-04-26 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Maine,2026-04-29 00:00:00,3,1,10.61,False
+O00116813,C0000087,2025-06-19 07:42:23,2025-06-19 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,New Hampshire,2025-06-21 00:00:00,2,2,34.99,False
+O00116893,C0001979,2026-02-08 19:58:22,2026-02-08 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Arkansas,2026-02-15 00:00:00,7,2,82.62,False
+O00116981,C0000009,2025-03-31 09:53:20,2025-03-31 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Mississippi,2025-04-06 00:00:00,6,2,143.36,False
+O00117042,C0000005,2025-08-06 08:36:27,2025-08-06 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alabama,2025-08-13 00:00:00,7,3,526.48,False
+O00117174,C0000002,2025-05-29 18:35:42,2025-05-29 00:00:00,2025-05-01 00:00:00,Cancelled,Failed,Expedited,Mobile App,No coupon,No event,Connecticut,2025-05-30 00:00:00,1,1,21.96,False
+O00117175,C0000327,2025-05-31 11:24:04,2025-05-31 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Pennsylvania,2025-06-01 00:00:00,1,1,42.94,False
+O00117327,C0000010,2026-04-10 19:13:25,2026-04-10 00:00:00,2026-04-01 00:00:00,Shipped,Completed,Expedited,Mobile Web,No coupon,No event,Colorado,2026-04-12 00:00:00,2,1,20.5,False
+O00117403,C0000092,2026-08-09 17:22:27,2026-08-09 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Desktop,SAVE15,No event,Vermont,2026-08-14 00:00:00,5,1,170.3,False
+O00117432,C0000294,2026-02-20 16:58:49,2026-02-20 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,New York,2026-02-25 00:00:00,5,2,59.93,False
+O00117541,C0003977,2025-09-18 12:34:25,2025-09-18 00:00:00,2025-09-01 00:00:00,Processing,Completed,Standard,Mobile App,No coupon,No event,Nebraska,2025-09-22 00:00:00,4,1,47.68,False
+O00117678,C0000188,2025-10-25 19:35:38,2025-10-25 00:00:00,2025-10-01 00:00:00,Cancelled,Failed,Standard,Mobile Web,EVENT20,No event,Maryland,2025-11-01 00:00:00,7,2,117.22,False
+O00117743,C0002947,2025-12-06 09:29:35,2025-12-06 00:00:00,2025-12-01 00:00:00,Cancelled,Failed,Standard,Tablet,No coupon,Holiday Deals,Oregon,2025-12-10 00:00:00,4,1,60.83,False
+O00117810,C0000003,2025-11-14 10:49:21,2025-11-14 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Alaska,2025-11-15 00:00:00,1,1,45.92,False
+O00117823,C0000004,2025-06-11 13:41:18,2025-06-11 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,SHIPFREE,No event,Virginia,2025-06-15 00:00:00,4,1,174.33,False
+O00117859,C0000165,2026-01-24 18:01:05,2026-01-24 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,No event,Ohio,2026-01-28 00:00:00,4,1,22.51,False
+O00117957,,2026-08-07 18:11:32,2026-08-07 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Connecticut,2026-08-12 00:00:00,5,1,106.84,False
+O00118081,C0000001,2026-07-26 16:56:39,2026-07-26 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,South Dakota,2026-07-30 00:00:00,4,2,58.06,False
+O00118091,C0000389,2026-09-29 16:16:39,2026-09-29 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Oklahoma,2026-10-03 00:00:00,4,1,53.77,False
+O00118325,C0000002,2025-11-22 02:54:42,2025-11-22 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Autumn Mega Sale,Connecticut,2025-11-27 00:00:00,5,1,66.55,False
+O00118499,C0000071,2026-07-04 16:16:23,2026-07-04 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Nevada,2026-07-11 00:00:00,7,1,115.01,False
+O00118972,C0000299,2025-01-04 13:43:15,2025-01-04 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Oklahoma,2025-01-11 00:00:00,7,2,380.35,False
+O00119306,C0004659,2026-05-25 14:33:05,2026-05-25 00:00:00,2026-05-01 00:00:00,Delivered,Completed,,Mobile App,No coupon,No event,Georgia,2026-05-28 00:00:00,3,1,25.5,False
+O00119403,C0000005,2025-03-31 16:07:47,2025-03-31 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alabama,2025-04-03 00:00:00,3,2,104.17,False
+O00119545,C0000002,2025-12-25 21:06:16,2025-12-25 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,No coupon,No event,Connecticut,2025-12-26 00:00:00,1,1,34.22,False
+O00119801,C0000009,2025-02-01 14:35:08,2025-02-01 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SAVE15,No event,Mississippi,2025-02-04 00:00:00,3,2,76.67,False
+O00119922,C0000011,2025-06-28 22:46:01,2025-06-28 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Hawaii,2025-07-01 00:00:00,3,2,163.43,False
+O00120320,C0000230,2025-04-12 16:16:24,2025-04-12 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Montana,2025-04-15 00:00:00,3,1,11.97,False
+O00120528,C0000150,2025-01-24 13:08:50,2025-01-24 00:00:00,2025-01-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,No event,Hawaii,2025-01-31 00:00:00,7,1,70.63,False
+O00120777,C0000085,2025-10-14 04:32:09,2025-10-14 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,New Jersey,2025-10-16 00:00:00,2,1,31.7,False
+O00120955,C0000029,2026-04-02 11:42:56,2026-04-02 00:00:00,2026-04-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,No event,Texas,2026-04-05 00:00:00,3,1,22.58,False
+O00121062,C0000001,2025-01-12 09:28:24,2025-01-12 00:00:00,2025-01-01 00:00:00,Cancelled,Failed,Standard,Desktop,No coupon,No event,South Dakota,2025-01-17 00:00:00,5,1,32.02,False
+O00121097,C0000005,2025-11-28 12:38:43,2025-11-28 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,Autumn Mega Sale,Alabama,2025-12-01 00:00:00,3,2,89.23,False
+O00121103,,2026-01-27 18:21:27,2026-01-27 00:00:00,2026-01-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,No event,Louisiana,2026-02-02 00:00:00,6,1,10.23,False
+O00121269,C0000001,2026-01-24 10:05:39,2026-01-24 00:00:00,2026-01-01 00:00:00,Cancelled,Failed,Standard,Mobile Web,No coupon,No event,South Dakota,,,1,27.7,False
+O00121461,C0000016,2025-02-04 09:11:55,2025-02-04 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,WELCOME10,No event,Indiana,2025-02-09 00:00:00,5,1,9.6,False
+O00121612,C0000004,2025-02-26 18:11:44,2025-02-26 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Virginia,2025-03-02 00:00:00,4,1,31.78,False
+O00121622,C0000001,2026-07-07 20:45:55,2026-07-07 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2026-07-10 00:00:00,3,2,127.58,False
+O00121641,C0000004,2025-02-25 13:30:46,2025-02-25 00:00:00,2025-02-01 00:00:00,Shipped,Completed,Standard,Desktop,,No event,Virginia,2025-03-03 00:00:00,6,1,81.21,False
+O00121920,C0000333,2026-01-16 11:04:29,2026-01-16 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Vermont,2026-01-18 00:00:00,2,1,30.68,False
+O00122282,C0000002,2026-06-16 08:13:58,2026-06-16 00:00:00,2026-06-01 00:00:00,Processing,Completed,Standard,Mobile Web,SHIPFREE,No event,Connecticut,2026-06-23 00:00:00,7,1,11.47,False
+O00122318,C0000042,2026-03-21 15:56:33,2026-03-21 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,Spring Refresh,Alabama,2026-03-24 00:00:00,3,1,18.11,False
+O00122516,C0028666,2025-11-06 20:07:53,2025-11-06 00:00:00,2025-11-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,No event,Colorado,2025-11-12 00:00:00,6,1,104.5,False
+O00122664,C0000028,2026-10-10 20:29:31,2026-10-10 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Washington,2026-10-17 00:00:00,7,1,14.49,False
+O00122944,C0036583,2026-08-01 19:23:58,2026-08-01 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Montana,2026-08-04 00:00:00,3,1,8.53,False
+O00123144,C0000289,2025-02-16 05:08:47,2025-02-16 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Kansas,2025-02-21 00:00:00,5,1,20.32,False
+O00123226,C0000001,2025-07-14 21:45:12,2025-07-14 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,Midyear Savings,South Dakota,2025-07-21 00:00:00,7,2,164.76,False
+O00123328,C0003583,2025-05-17 11:25:12,2025-05-17 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Montana,2025-05-22 00:00:00,5,1,102.57,False
+O00123574,C0000020,2026-02-19 09:16:41,2026-02-19 00:00:00,2026-02-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,No event,Rhode Island,2026-02-26 00:00:00,7,2,190.77,False
+O00123642,C0000001,2026-10-02 13:37:49,2026-10-02 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2026-10-09 00:00:00,7,1,88.91,False
+O00123762,C0000007,2026-09-15 11:27:12,2026-09-15 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Rhode Island,2026-09-22 00:00:00,7,1,18.91,False
+O00123884,C0000001,2026-09-02 13:09:20,2026-09-02 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,SHIPFREE,Flash Event,South Dakota,2026-09-07 00:00:00,5,2,149.47,False
+O00123951,C0007246,2026-05-18 21:03:44,2026-05-18 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,SAVE15,No event,Nebraska,2026-05-21 00:00:00,3,1,12.13,False
+O00124004,C0000219,2025-06-09 17:54:02,2025-06-09 00:00:00,2025-06-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,No event,Alaska,2025-06-12 00:00:00,3,1,7.23,False
+O00124088,C0004565,2025-07-06 07:57:01,2025-07-06 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,New York,2025-07-13 00:00:00,7,1,30.86,False
+O00124222,C0000003,2026-06-14 18:04:41,2026-06-14 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,No event,Alaska,2026-06-17 00:00:00,3,1,5.05,False
+O00124282,C0000416,2026-01-02 01:43:01,2026-01-02 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Louisiana,2026-01-05 00:00:00,3,1,12.39,False
+O00124502,C0005456,2026-05-28 13:26:43,2026-05-28 00:00:00,2026-05-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,No event,Texas,2026-05-31 00:00:00,3,1,16.99,False
+O00124659,C0000440,2026-03-16 12:52:12,2026-03-16 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Ohio,2026-03-19 00:00:00,3,1,18.99,False
+O00124868,C0000404,2026-06-05 18:52:11,2026-06-05 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Texas,2026-06-09 00:00:00,4,3,520.63,False
+O00124928,C0000004,2025-03-12 15:48:21,2025-03-12 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Virginia,2025-03-18 00:00:00,6,2,73.46,False
+O00125054,C0003697,2026-05-02 06:48:49,2026-05-02 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Vermont,2026-05-06 00:00:00,4,3,278.51,False
+O00125202,C0000017,2025-06-30 09:35:52,2025-06-30 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Florida,2025-07-03 00:00:00,3,1,99.57,False
+O00125293,C0019955,2026-02-07 16:31:21,2026-02-07 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Florida,2026-02-11 00:00:00,4,1,27.44,False
+O00125557,C0023337,2025-03-07 00:02:19,2025-03-07 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Mississippi,2025-03-13 00:00:00,6,1,17.52,False
+O00125645,C0000001,2026-04-30 00:00:00,2026-04-30 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,No event,South Dakota,2026-05-05 00:00:00,5,2,91.86,False
+O00126354,C0000216,2026-09-18 00:00:00,2026-09-18 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Desktop,WELCOME10,No event,Oklahoma,2026-09-24 00:00:00,6,2,62.61,False
+O00126384,C0000012,2026-05-13 08:59:42,2026-05-13 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Expedited,Desktop,MEMBER5,No event,Tennessee,2026-05-14 00:00:00,1,1,59.17,False
+O00126636,C0000001,2026-01-25 17:54:11,2026-01-25 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2026-01-29 00:00:00,4,1,66.92,False
+O00126786,C0006656,2026-02-25 14:39:05,2026-02-25 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Oregon,2026-03-04 00:00:00,7,1,25.65,False
+O00126835,C0000659,2026-05-27 16:12:13,2026-05-27 00:00:00,2026-05-01 00:00:00,,Unknown,Standard,Tablet,No coupon,Flash Event,Kentucky,2026-05-30 00:00:00,3,1,42.45,False
+O00126849,C0013120,2026-04-10 20:14:24,2026-04-10 00:00:00,2026-04-01 00:00:00,Cancelled,Failed,Expedited,Desktop,EVENT20,No event,Maryland,2026-04-12 00:00:00,2,1,66.38,False
+O00126859,C0000022,2026-08-18 23:42:06,2026-08-18 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Louisiana,2026-08-24 00:00:00,6,1,9.98,False
+O00127107,C0000013,2026-06-22 03:57:19,2026-06-22 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,New Jersey,2026-06-29 00:00:00,7,1,44.44,False
+O00127373,C0000019,2025-07-08 22:32:33,2025-07-08 00:00:00,2025-07-01 00:00:00,Delivered,Completed,,Tablet,SAVE15,No event,Colorado,2025-07-11 00:00:00,3,1,35.94,False
+O00127396,C0000009,2026-08-02 16:22:54,2026-08-02 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Mississippi,2026-08-05 00:00:00,3,1,6.36,False
+O00127702,C0000004,2026-05-25 04:05:37,2026-05-25 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Same Day,Mobile App,No coupon,No event,Virginia,2026-05-26 00:00:00,1,1,7.16,False
+O00127840,C0000068,2025-09-12 16:17:59,2025-09-12 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Ohio,2025-09-19 00:00:00,7,2,269.02,False
+O00128188,C0000028,2025-08-18 14:07:20,2025-08-18 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Washington,2025-08-21 00:00:00,3,1,118.01,False
+O00128220,C0000050,2026-02-01 13:13:34,2026-02-01 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Same Day,Tablet,SAVE15,,Massachusetts,2026-02-02 00:00:00,1,2,150.05,False
+O00128289,C0000012,2025-09-16 19:59:53,2025-09-16 00:00:00,2025-09-01 00:00:00,Cancelled,Failed,Standard,Tablet,No coupon,No event,Tennessee,2025-09-20 00:00:00,4,1,15.2,False
+O00128609,C0000090,2025-08-03 13:10:42,2025-08-03 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Georgia,2025-08-07 00:00:00,4,1,5.56,False
+O00128825,C0000001,2025-12-27 10:39:59,2025-12-27 00:00:00,2025-12-01 00:00:00,Payment Failed,Failed,Standard,Desktop,No coupon,No event,South Dakota,2026-01-02 00:00:00,6,2,973.6,False
+O00129231,C0000193,2025-06-15 14:47:19,2025-06-15 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Tennessee,2025-06-19 00:00:00,4,1,26.16,False
+O00129232,C0000060,2025-08-10 07:50:26,2025-08-10 00:00:00,2025-08-01 00:00:00,Cancelled,Failed,Standard,Tablet,EVENT20,No event,Pennsylvania,2025-08-17 00:00:00,7,2,36.68,False
+O00129359,C0000002,2025-06-15 20:47:48,2025-06-15 00:00:00,2025-06-01 00:00:00,Payment Failed,Failed,Expedited,Mobile Web,No coupon,No event,Connecticut,2025-06-18 00:00:00,3,2,148.44,False
+O00129395,C0000004,2025-01-08 18:27:10,2025-01-08 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Virginia,2025-01-13 00:00:00,5,1,23.81,False
+O00129509,C0000035,2025-11-17 10:53:09,2025-11-17 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Oregon,2025-11-24 00:00:00,7,4,238.62,False
+O00129545,C0000028,2025-01-28 13:56:30,2025-01-28 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Washington,2025-02-04 00:00:00,7,1,32.21,False
+O00130146,C0010916,2026-01-05 05:34:08,2026-01-05 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,North Carolina,2026-01-06 00:00:00,1,1,96.07,False
+O00130352,C0000744,2025-07-19 07:18:24,2025-07-19 00:00:00,2025-07-01 00:00:00,Processing,Completed,Standard,Tablet,No coupon,No event,Alaska,2025-07-25 00:00:00,6,1,24.17,False
+O00130428,C0000003,2025-01-09 13:03:36,2025-01-09 00:00:00,2025-01-01 00:00:00,Processing,Completed,Standard,Tablet,No coupon,No event,Alaska,2025-01-13 00:00:00,4,1,23.03,False
+O00130498,C0000001,2026-07-08 00:00:00,2026-07-08 00:00:00,2026-07-01 00:00:00,Shipped,Completed,Standard,Desktop,EVENT20,No event,South Dakota,2026-07-14 00:00:00,6,3,188.83,False
+O00130511,C0001135,2025-08-26 08:28:38,2025-08-26 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Wisconsin,2025-09-01 00:00:00,6,1,610.97,False
+O00130531,C0003880,2025-05-04 14:34:35,2025-05-04 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Delaware,2025-05-07 00:00:00,3,3,68.67,False
+O00130770,C0000002,2025-06-14 15:27:18,2025-06-14 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Connecticut,2025-06-19 00:00:00,5,1,37.24,False
+O00130820,C0003428,2025-12-05 14:44:43,2025-12-05 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,Holiday Deals,Iowa,2025-12-07 00:00:00,2,1,8.73,False
+O00130858,C0000103,2025-07-14 19:20:15,2025-07-14 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,Midyear Savings,Mississippi,2025-07-17 00:00:00,3,2,92.06,False
+O00131042,C0000281,2025-05-25 06:56:49,2025-05-25 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Tablet,MEMBER5,No event,Tennessee,2025-05-30 00:00:00,5,1,15.5,False
+O00131309,C0000047,2026-10-01 18:37:29,2026-10-01 00:00:00,2026-10-01 00:00:00,Cancelled,Failed,Standard,Desktop,EVENT20,No event,Oregon,2026-10-06 00:00:00,5,1,39.43,False
+O00131427,C0000004,2025-08-08 06:40:52,2025-08-08 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,No coupon,No event,Virginia,2025-08-09 00:00:00,1,1,18.72,False
+O00131449,C0012322,2026-01-23 18:50:49,2026-01-23 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,No event,Illinois,2026-01-29 00:00:00,6,3,145.8,False
+O00131469,C0000007,2025-05-25 19:23:18,2025-05-25 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Rhode Island,2025-05-29 00:00:00,4,1,132.99,False
+O00131480,C0000068,2025-06-26 18:37:38,2025-06-26 00:00:00,2025-06-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,Ohio,2025-07-03 00:00:00,7,2,808.86,False
+O00131716,C0000002,2026-01-20 07:45:20,2026-01-20 00:00:00,2026-01-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,No event,Connecticut,2026-01-27 00:00:00,7,1,429.29,False
+O00131736,C0000240,2026-07-21 16:06:40,2026-07-21 00:00:00,2026-07-01 00:00:00,Cancelled,Failed,Expedited,Tablet,No coupon,No event,New Jersey,2026-07-22 00:00:00,1,1,,True
+O00132300,C0000003,2026-09-26 20:45:10,2026-09-26 00:00:00,2026-09-01 00:00:00,Cancelled,Failed,Standard,Mobile Web,SHIPFREE,No event,Alaska,2026-10-02 00:00:00,6,1,117.8,False
+O00132309,C0000010,2026-05-30 13:20:33,2026-05-30 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Expedited,Desktop,EVENT20,No event,Colorado,2026-06-01 00:00:00,2,1,32.58,False
+O00132430,C0000001,2026-01-30 12:52:35,2026-01-30 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2026-02-02 00:00:00,3,1,76.45,False
+O00132660,C0000004,2026-09-21 06:47:50,2026-09-21 00:00:00,2026-09-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,No event,Virginia,2026-09-27 00:00:00,6,3,254.72,False
+O00132939,C0000061,2025-11-25 19:28:40,2025-11-25 00:00:00,2025-11-01 00:00:00,Shipped,Completed,Standard,Tablet,EVENT20,Autumn Mega Sale,District of Columbia,2025-12-02 00:00:00,7,1,90.75,False
+O00132945,C0000880,2025-10-08 22:50:23,2025-10-08 00:00:00,2025-10-01 00:00:00,Processing,Completed,Standard,Mobile Web,MEMBER5,No event,Nebraska,2025-10-14 00:00:00,6,2,49.06,False
+O00133130,C0000001,2025-02-21 13:41:52,2025-02-21 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2025-02-27 00:00:00,6,1,3.06,False
+O00133370,C0000003,2025-01-10 22:27:22,2025-01-10 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Alaska,2025-01-12 00:00:00,2,1,40.74,False
+O00133561,C0000001,2026-02-26 13:53:23,2026-02-26 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,South Dakota,2026-03-03 00:00:00,5,1,58.09,False
+O00133581,C0000745,2025-06-21 00:41:30,2025-06-21 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Arizona,2025-06-23 00:00:00,2,1,76.94,False
+O00133591,C0011359,2026-05-08 19:43:52,2026-05-08 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Georgia,2026-05-15 00:00:00,7,1,31.48,False
+O00133726,C0000003,2025-09-02 16:28:22,2025-09-02 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alaska,2025-09-06 00:00:00,4,2,65.22,False
+O00133760,C0000006,2025-10-10 06:50:29,2025-10-10 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,No event,Wisconsin,2025-10-13 00:00:00,3,1,13.87,False
+O00133974,C0000027,2025-06-30 11:37:22,2025-06-30 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Tablet,SHIPFREE,No event,Maryland,2025-07-07 00:00:00,7,1,31.06,False
+O00134331,C0000009,2025-12-04 16:58:32,2025-12-04 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,Holiday Deals,Mississippi,2025-12-09 00:00:00,5,3,112.56,False
+O00134348,C0000002,2026-10-20 15:53:19,2026-10-20 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,Connecticut,2026-10-23 00:00:00,3,1,181.24,False
+O00134368,C0000004,2026-02-28 22:32:43,2026-02-28 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Virginia,2026-03-03 00:00:00,3,1,66.74,False
+O00134383,C0000013,2025-09-25 10:33:19,2025-09-25 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,EVENT20,No event,New Jersey,2025-09-29 00:00:00,4,1,9.7,False
+O00134766,C0000004,2025-07-13 03:59:18,2025-07-13 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,Midyear Savings,Virginia,2025-07-15 00:00:00,2,1,70.8,False
+O00134838,C0000674,2025-02-23 09:11:43,2025-02-23 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,SAVE15,No event,Louisiana,2025-02-24 00:00:00,1,1,54.89,False
+O00134858,C0058195,2026-05-14 22:29:27,2026-05-14 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Minnesota,2026-05-19 00:00:00,5,1,83.79,False
+O00135001,C0000018,2025-08-12 14:17:21,2025-08-12 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Tablet,MEMBER5,No event,Pennsylvania,2025-08-17 00:00:00,5,3,108.1,True
+O00135068,C0000556,2025-04-13 16:18:55,2025-04-13 00:00:00,2025-04-01 00:00:00,Cancelled,Failed,Standard,Mobile Web,No coupon,No event,Alaska,2025-04-16 00:00:00,3,1,19.33,False
+O00135101,C0000002,2026-06-18 06:37:47,2026-06-18 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Connecticut,2026-06-20 00:00:00,2,2,141.14,False
+O00135570,,2026-02-27 18:27:15,2026-02-27 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Desktop,EVENT20,No event,Indiana,2026-03-03 00:00:00,4,1,31.2,False
+O00135869,C0000001,2026-07-13 16:36:32,2026-07-13 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,Midyear Savings,South Dakota,2026-07-17 00:00:00,4,2,133.1,False
+O00136178,C0000019,2026-08-26 17:02:19,2026-08-26 00:00:00,2026-08-01 00:00:00,Shipped,Completed,Standard,Tablet,EVENT20,No event,Colorado,2026-08-29 00:00:00,3,1,26.62,False
+O00136328,C0000101,2025-01-10 15:24:31,2025-01-10 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,EVENT20,No event,Alaska,2025-01-11 00:00:00,1,1,46.34,False
+O00136394,C0016267,2025-06-24 04:18:32,2025-06-24 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Kentucky,2025-06-26 00:00:00,2,1,106.85,False
+O00136490,C0000016,2025-06-15 20:43:40,2025-06-15 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Indiana,2025-06-19 00:00:00,4,3,158.28,False
+O00136564,C0000003,2026-01-20 15:40:51,2026-01-20 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Tablet,SAVE15,No event,Alaska,2026-01-23 00:00:00,3,1,106.75,False
+O00136684,C0000005,2025-06-29 14:43:06,2025-06-29 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Alabama,2025-07-04 00:00:00,5,3,194.95,False
+O00136724,C0000226,2026-08-06 17:06:49,2026-08-06 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Tablet,EVENT20,No event,Delaware,2026-08-10 00:00:00,4,1,5.76,False
+O00136947,C0001698,2026-02-07 07:59:18,2026-02-07 00:00:00,2026-02-01 00:00:00,Cancelled,Failed,Standard,Mobile Web,No coupon,No event,Hawaii,2026-02-10 00:00:00,3,2,116.5,False
+O00137188,C0008845,2025-08-26 15:26:27,2025-08-26 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Same Day,Mobile App,No coupon,No event,Wisconsin,2025-08-27 00:00:00,1,1,77.31,False
+O00137281,C0000003,2026-05-18 19:20:16,2026-05-18 00:00:00,2026-05-01 00:00:00,Cancelled,Failed,Standard,Desktop,WELCOME10,No event,Alaska,2026-05-23 00:00:00,5,1,61.3,False
+O00137387,C0000008,2026-07-18 21:07:32,2026-07-18 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Missouri,2026-07-23 00:00:00,5,1,22.2,False
+O00137819,C0000565,2025-11-27 16:17:42,2025-11-27 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,Autumn Mega Sale,Delaware,2025-11-29 00:00:00,2,1,38.85,False
+O00138323,C0000020,2025-12-30 04:56:03,2025-12-30 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Rhode Island,2026-01-02 00:00:00,3,1,31.35,False
+O00138634,C0000043,2025-10-27 21:22:59,2025-10-27 00:00:00,2025-10-01 00:00:00,Shipped,Completed,Standard,Desktop,No coupon,No event,Vermont,2025-11-02 00:00:00,6,2,182.36,False
+O00138640,C0057122,2025-07-27 13:30:19,2025-07-27 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Virginia,2025-07-31 00:00:00,4,1,66.5,False
+O00138672,C0001361,2026-02-08 12:28:39,2026-02-08 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,No event,Missouri,2026-02-15 00:00:00,7,4,238.09,False
+O00138781,C0000002,2026-06-16 16:10:34,2026-06-16 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,,2026-06-20 00:00:00,4,1,40.45,False
+O00139079,C0000005,2025-10-14 14:35:35,2025-10-14 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SAVE15,No event,Alabama,2025-10-19 00:00:00,5,2,60.62,False
+O00139386,C0000382,2025-03-15 10:29:39,2025-03-15 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,EVENT20,No event,Washington,2025-03-22 00:00:00,7,1,41.8,False
+O00139623,C0001621,2026-02-13 14:24:42,2026-02-13 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,,No coupon,No event,Minnesota,2026-02-17 00:00:00,4,1,100.01,False
+O00140157,C0000016,2026-01-13 12:20:01,2026-01-13 00:00:00,2026-01-01 00:00:00,Processing,Completed,Standard,Mobile App,SAVE15,No event,Indiana,2026-01-20 00:00:00,7,2,220.09,False
+O00140285,C0000174,2025-05-18 16:37:17,2025-05-18 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,SAVE15,No event,Missouri,2025-05-25 00:00:00,7,3,199.51,False
+O00140739,C0000001,2026-04-28 16:38:32,2026-04-28 00:00:00,2026-04-01 00:00:00,Processing,Completed,Standard,Tablet,No coupon,No event,South Dakota,2026-05-03 00:00:00,5,2,87.04,False
+O00140845,C0000002,2026-04-03 18:42:59,2026-04-03 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Desktop,WELCOME10,No event,Connecticut,2026-04-10 00:00:00,7,2,58.05,False
+O00141311,C0003636,2026-02-09 18:08:14,2026-02-09 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Michigan,2026-02-16 00:00:00,7,1,166.27,False
+O00141726,C0001379,2026-09-10 12:53:34,2026-09-10 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Same Day,Tablet,No coupon,No event,South Dakota,2026-09-11 00:00:00,1,1,28.17,False
+O00142401,C0004197,2026-05-30 13:53:38,2026-05-30 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,No event,Alaska,2026-06-03 00:00:00,4,1,53.32,False
+O00142690,C0000056,2025-03-07 07:52:00,2025-03-07 00:00:00,2025-03-01 00:00:00,Payment Failed,Failed,Standard,Tablet,No coupon,No event,North Carolina,2025-03-11 00:00:00,4,2,132.41,False
+O00142745,C0000059,2025-02-04 01:54:06,2025-02-04 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Delaware,2025-02-05 00:00:00,1,1,88.09,False
+O00143035,C0000078,2025-10-22 09:50:27,2025-10-22 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Expedited,Mobile App,SAVE15,No event,District of Columbia,2025-10-25 00:00:00,3,1,7.8,False
+O00143052,C0000005,2026-04-11 11:21:55,2026-04-11 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alabama,2026-04-14 00:00:00,3,1,26.04,False
+O00143118,C0000049,2026-01-03 19:28:26,2026-01-03 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Massachusetts,2026-01-09 00:00:00,6,1,16.47,False
+O00143167,C0000030,2025-09-16 16:10:31,2025-09-16 00:00:00,2025-09-01 00:00:00,Shipped,Completed,Expedited,Desktop,SAVE15,No event,Indiana,2025-09-18 00:00:00,2,1,44.85,False
+O00143410,C0000002,2025-03-10 22:56:02,2025-03-10 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Tablet,EVENT20,No event,Connecticut,2025-03-15 00:00:00,5,3,264.58,False
+O00143470,C0000160,2026-05-25 10:37:34,2026-05-25 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Georgia,2026-06-01 00:00:00,7,1,58.33,False
+O00143520,C0000170,2025-11-18 14:22:54,2025-11-18 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Utah,2025-11-24 00:00:00,6,1,6.01,False
+O00143607,C0000569,2025-02-28 07:41:28,2025-02-28 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Washington,2025-03-01 00:00:00,1,1,59.52,False
+O00143706,C0000449,2026-08-22 14:25:50,2026-08-22 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Expedited,Mobile App,SAVE15,No event,Kentucky,2026-08-24 00:00:00,2,1,87.75,False
+O00143814,C0000025,2025-04-07 09:05:07,2025-04-07 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Mississippi,2025-04-11 00:00:00,4,1,25.19,False
+O00143840,C0000001,2025-02-20 13:34:15,2025-02-20 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,South Dakota,2025-02-26 00:00:00,6,1,49.26,False
+O00144043,C0000033,2026-01-07 15:04:15,2026-01-07 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Expedited,Tablet,MEMBER5,No event,Iowa,2026-01-10 00:00:00,3,1,101.48,False
+O00144315,C0004940,2025-02-23 04:48:40,2025-02-23 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,No event,Nevada,2025-02-27 00:00:00,4,1,87.63,False
+O00145225,C0000014,2025-02-18 12:32:58,2025-02-18 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SAVE15,No event,Utah,2025-02-22 00:00:00,4,2,267.1,False
+O00145262,C0000048,2025-04-07 16:56:09,2025-04-07 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Tablet,WELCOME10,No event,Pennsylvania,2025-04-14 00:00:00,7,1,13.92,False
+O00145783,C0000155,2025-09-06 11:48:59,2025-09-06 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,District of Columbia,2025-09-11 00:00:00,5,1,68.42,False
+O00146194,C0000024,2025-02-21 16:06:57,2025-02-21 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Connecticut,2025-02-26 00:00:00,5,2,111.11,False
+O00146291,C0000016,2026-09-27 11:04:20,2026-09-27 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Indiana,2026-10-01 00:00:00,4,2,76.43,False
+O00146423,C0000004,2026-05-18 07:36:36,2026-05-18 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Virginia,2026-05-20 00:00:00,2,3,125.65,False
+O00147153,C0000199,2025-09-27 13:43:52,2025-09-27 00:00:00,2025-09-01 00:00:00,Processing,Completed,Standard,Mobile App,No coupon,No event,Minnesota,2025-09-30 00:00:00,3,1,50.46,False
+O00147244,C0038087,2025-01-05 13:14:34,2025-01-05 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,No event,New Jersey,2025-01-09 00:00:00,4,1,41.72,False
+O00147305,C0000039,2025-08-10 16:44:34,2025-08-10 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,New Jersey,2025-08-14 00:00:00,4,1,18.61,False
+O00147651,C0000174,2026-04-29 20:26:29,2026-04-29 00:00:00,2026-04-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,Missouri,,,2,37.07,False
+O00147852,C0000281,2026-10-20 19:18:29,2026-10-20 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Tennessee,2026-10-27 00:00:00,7,1,17.5,False
+O00148610,C0002916,2026-10-18 13:50:54,2026-10-18 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Expedited,Mobile App,SAVE15,No event,Louisiana,2026-10-21 00:00:00,3,2,64.65,False
+O00148796,C0000362,2026-02-08 10:22:18,2026-02-08 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,SAVE15,No event,Rhode Island,2026-02-12 00:00:00,4,2,551.51,False
+O00149252,C0000613,2025-05-09 19:14:39,2025-05-09 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Kansas,2025-05-16 00:00:00,7,1,35.12,False
+O00149352,C0000002,2025-02-27 18:38:08,2025-02-27 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,WELCOME10,No event,Connecticut,2025-03-06 00:00:00,7,1,22.43,False
+O00149459,C0000063,2025-02-14 13:33:25,2025-02-14 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,No event,Hawaii,2025-02-16 00:00:00,2,1,149.45,False
+O00149524,C0000247,2025-01-23 19:07:12,2025-01-23 00:00:00,2025-01-01 00:00:00,Processing,Completed,Same Day,Mobile Web,No coupon,No event,South Dakota,2025-01-24 00:00:00,1,2,82.89,False
+O00150055,C0000001,2025-01-13 20:42:44,2025-01-13 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,South Dakota,2025-01-17 00:00:00,4,2,288.73,False
+O00150757,C0034524,2026-08-18 18:40:50,2026-08-18 00:00:00,2026-08-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,Flash Event,Maryland,2026-08-21 00:00:00,3,1,185.66,False
+O00150976,C0000011,2026-03-15 13:59:41,2026-03-15 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Hawaii,2026-03-16 00:00:00,1,2,90.96,False
+O00151228,C0000015,2026-05-31 16:55:57,2026-05-31 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,,Louisiana,2026-06-03 00:00:00,3,1,26.5,False
+O00151770,C0000002,2026-09-19 14:08:10,2026-09-19 00:00:00,2026-09-01 00:00:00,Cancelled,Failed,Expedited,Desktop,No coupon,No event,Connecticut,2026-09-21 00:00:00,2,2,95.5,False
+O00151782,C0000215,2025-11-07 15:53:12,2025-11-07 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Oklahoma,2025-11-13 00:00:00,6,1,186.54,False
+O00151832,C0001371,2026-06-06 13:00:55,2026-06-06 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Alaska,2026-06-11 00:00:00,5,1,9.13,False
+O00152110,C0000045,2026-08-30 16:26:50,2026-08-30 00:00:00,2026-08-01 00:00:00,Cancelled,Failed,Standard,Tablet,No coupon,No event,North Dakota,2026-09-05 00:00:00,6,1,22.43,False
+O00152198,C0001293,2025-06-19 13:57:39,2025-06-19 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Alaska,2025-06-23 00:00:00,4,1,355.48,False
+O00152254,C0000017,2025-07-03 00:00:00,2025-07-03 00:00:00,2025-07-01 00:00:00,Processing,Completed,Standard,Mobile Web,No coupon,No event,Florida,2025-07-10 00:00:00,7,2,58.84,False
+O00152411,C0000067,2025-08-18 07:05:27,2025-08-18 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,,California,2025-08-23 00:00:00,5,1,49.23,False
+O00152423,C0000004,2025-04-25 13:43:29,2025-04-25 00:00:00,2025-04-01 00:00:00,Shipped,Completed,Standard,Desktop,No coupon,No event,Virginia,2025-04-29 00:00:00,4,1,16.13,False
+O00152528,C0003094,2025-03-28 16:28:36,2025-03-28 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,New Hampshire,2025-04-01 00:00:00,4,2,90.84,True
+O00153458,C0000026,2026-10-06 16:15:59,2026-10-06 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,SHIPFREE,No event,Rhode Island,2026-10-07 00:00:00,1,2,126.89,False
+O00153921,C0003103,2026-01-19 19:36:50,2026-01-19 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Ohio,2026-01-25 00:00:00,6,1,26.78,False
+O00154103,C0044777,2026-04-24 10:16:22,2026-04-24 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Nevada,2026-04-28 00:00:00,4,4,506.16,False
+O00154491,C0000006,2026-04-30 03:01:28,2026-04-30 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Wisconsin,2026-05-07 00:00:00,7,1,69.25,False
+O00154645,C0000263,2025-04-26 14:49:49,2025-04-26 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Colorado,2025-05-01 00:00:00,5,1,52.23,False
+O00154715,C0000267,2025-04-11 19:42:30,2025-04-11 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,South Carolina,2025-04-16 00:00:00,5,1,25.38,False
+O00154839,C0000186,2025-01-23 20:35:18,2025-01-23 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Oklahoma,2025-01-26 00:00:00,3,3,217.97,False
+O00154916,C0000003,2026-01-26 00:00:00,2026-01-26 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alaska,2026-01-30 00:00:00,4,1,25.21,False
+O00155318,C0000009,2025-11-23 07:31:43,2025-11-23 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,Autumn Mega Sale,Mississippi,2025-11-27 00:00:00,4,1,25.68,False
+O00155545,C0000005,2026-01-16 19:54:46,2026-01-16 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Alabama,2026-01-22 00:00:00,6,1,18.16,False
+O00155601,C0003285,2026-05-12 00:00:00,2026-05-12 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Carolina,2026-05-19 00:00:00,7,3,124.66,False
+O00155615,C0000004,2026-10-29 09:06:35,2026-10-29 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Tablet,MEMBER5,No event,Virginia,2026-11-02 00:00:00,4,2,148.52,False
+O00155631,C0000001,2025-04-11 13:32:02,2025-04-11 00:00:00,2025-04-01 00:00:00,Cancelled,Failed,Expedited,Tablet,SAVE15,No event,South Dakota,2025-04-13 00:00:00,2,1,27.5,False
+O00155950,C0000736,2025-04-26 07:49:25,2025-04-26 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile Web,MEMBER5,No event,Illinois,2025-04-29 00:00:00,3,2,70.94,False
+O00156106,C0000011,2025-02-01 06:52:47,2025-02-01 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Hawaii,2025-02-05 00:00:00,4,2,124.32,False
+O00156221,C0000260,2026-10-09 05:30:05,2026-10-09 00:00:00,2026-10-01 00:00:00,Shipped,Completed,Standard,Desktop,No coupon,No event,Illinois,2026-10-16 00:00:00,7,1,29.6,False
+O00156341,C0002467,2025-08-08 10:44:18,2025-08-08 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Expedited,Tablet,EVENT20,No event,West Virginia,2025-08-11 00:00:00,3,1,54.04,False
+O00156516,C0000361,2026-09-02 00:00:00,2026-09-02 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,South Carolina,2026-09-03 00:00:00,1,1,25.73,False
+O00156630,C0013722,2025-04-20 21:23:57,2025-04-20 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Rhode Island,2025-04-27 00:00:00,7,1,22.69,False
+O00156702,C0007925,2025-08-25 21:36:14,2025-08-25 00:00:00,2025-08-01 00:00:00,Shipped,Completed,Standard,Mobile Web,SAVE15,No event,District of Columbia,2025-08-30 00:00:00,5,1,147.62,False
+O00157030,C0000005,2026-04-21 14:03:46,2026-04-21 00:00:00,2026-04-01 00:00:00,Payment Failed,Failed,Standard,Tablet,No coupon,No event,Alabama,2026-04-26 00:00:00,5,1,15.64,False
+O00157077,C0000152,2026-07-01 12:25:42,2026-07-01 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Tablet,SHIPFREE,No event,Maine,2026-07-07 00:00:00,6,1,13.92,False
+O00157383,C0000012,2025-01-18 18:16:48,2025-01-18 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Tennessee,2025-01-21 00:00:00,3,2,99.41,False
+O00157396,C0023279,2026-05-12 17:32:26,2026-05-12 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,New Mexico,2026-05-19 00:00:00,7,1,28.26,False
+O00157652,C0000028,2025-10-05 11:59:24,2025-10-05 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Washington,2025-10-10 00:00:00,5,1,100.72,False
+O00157750,C0000020,2026-09-27 04:55:44,2026-09-27 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,No event,Rhode Island,2026-10-01 00:00:00,4,1,113.85,False
+O00157966,C0000001,2025-09-24 12:52:56,2025-09-24 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,No event,,2025-09-27 00:00:00,3,1,35.77,False
+O00158401,C0000002,2026-09-25 18:28:48,2026-09-25 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Connecticut,2026-10-02 00:00:00,7,1,204.19,False
+O00158588,C0000003,2025-10-22 14:15:37,2025-10-22 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,No coupon,No event,Alaska,2025-10-23 00:00:00,1,1,54.82,False
+O00158968,C0000012,2026-07-25 11:51:06,2026-07-25 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,No event,Tennessee,2026-07-28 00:00:00,3,1,17.08,False
+O00159129,C0000008,2025-04-21 16:05:50,2025-04-21 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Missouri,2025-04-22 00:00:00,1,2,512.37,False
+O00159302,C0004464,2026-09-26 09:50:33,2026-09-26 00:00:00,2026-09-01 00:00:00,Delivered,Completed,,Mobile App,SAVE15,No event,Nevada,2026-10-01 00:00:00,5,1,78.91,False
+O00160234,C0000001,2026-05-18 17:03:17,2026-05-18 00:00:00,2026-05-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,South Dakota,2026-05-22 00:00:00,4,1,16.82,False
+O00160620,C0000335,2025-02-10 18:30:01,2025-02-10 00:00:00,2025-02-01 00:00:00,Cancelled,Failed,,Tablet,EVENT20,No event,Texas,2025-02-11 00:00:00,1,3,241.48,False
+O00160722,C0001546,2026-05-28 15:00:06,2026-05-28 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,No event,Alabama,2026-06-02 00:00:00,5,1,22.04,False
+O00161178,C0000003,2025-03-15 14:29:14,2025-03-15 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Alaska,2025-03-18 00:00:00,3,1,8.7,False
+O00161219,C0000001,2025-02-22 08:51:29,2025-02-22 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,SAVE15,No event,South Dakota,2025-02-23 00:00:00,1,1,15.15,False
+O00161514,C0000021,2025-04-13 12:01:45,2025-04-13 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Oklahoma,2025-04-17 00:00:00,4,1,16.55,False
+O00161601,C0000024,2025-08-16 19:11:05,2025-08-16 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Connecticut,2025-08-23 00:00:00,7,3,67.71,False
+O00161695,C0000096,2025-02-02 08:35:16,2025-02-02 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Same Day,Tablet,WELCOME10,No event,South Carolina,2025-02-03 00:00:00,1,2,56.92,False
+O00161724,C0000001,2025-09-02 08:45:10,2025-09-02 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,South Dakota,2025-09-09 00:00:00,7,1,46.82,False
+O00162055,C0002802,2025-10-29 03:50:33,2025-10-29 00:00:00,2025-10-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,No event,Washington,2025-11-03 00:00:00,5,1,68.16,False
+O00162455,C0003649,2025-11-30 17:04:39,2025-11-30 00:00:00,2025-11-01 00:00:00,Delivered,Completed,Standard,Mobile App,MEMBER5,Autumn Mega Sale,Kansas,2025-12-07 00:00:00,7,1,87.08,False
+O00162583,C0000003,2026-03-16 22:22:17,2026-03-16 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Alaska,2026-03-19 00:00:00,3,2,34.22,False
+O00162620,C0000019,2025-12-21 16:11:57,2025-12-21 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Colorado,2025-12-22 00:00:00,1,3,91.71,False
+O00162629,C0000017,2026-10-21 00:00:00,2026-10-21 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Same Day,Mobile App,No coupon,No event,Florida,2026-10-22 00:00:00,1,2,73.01,False
+O00162833,C0000003,2025-06-08 05:51:11,2025-06-08 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Tablet,WELCOME10,No event,Alaska,2025-06-10 00:00:00,2,1,19.53,False
+O00162910,C0005183,2026-08-23 12:21:53,2026-08-23 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Iowa,2026-08-24 00:00:00,1,2,105.05,False
+O00163140,C0000010,2026-10-20 14:34:17,2026-10-20 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Expedited,Mobile App,MEMBER5,No event,Colorado,2026-10-23 00:00:00,3,1,31.7,False
+O00163311,C0000072,2026-07-20 21:06:01,2026-07-20 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,West Virginia,2026-07-26 00:00:00,6,1,17.26,False
+O00163338,C0059815,2026-03-20 10:25:41,2026-03-20 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Tablet,MEMBER5,Spring Refresh,Wisconsin,2026-03-27 00:00:00,7,2,186.31,False
+O00163540,C0034962,2026-08-09 18:45:22,2026-08-09 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Maryland,2026-08-15 00:00:00,6,2,294.75,False
+O00163761,C0000001,2026-05-05 11:47:16,2026-05-05 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,South Dakota,2026-05-10 00:00:00,5,1,11.41,False
+O00163902,C0000002,2026-10-24 05:45:56,2026-10-24 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Connecticut,2026-10-30 00:00:00,6,1,21.51,False
+O00163903,C0000538,2025-06-05 00:50:05,2025-06-05 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,EVENT20,No event,Iowa,2025-06-07 00:00:00,2,3,113.88,False
+O00164010,C0000213,2026-05-21 15:29:13,2026-05-21 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Nevada,2026-05-24 00:00:00,3,1,4.02,False
+O00164051,C0000416,2026-03-28 12:51:47,2026-03-28 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,WELCOME10,No event,Louisiana,2026-03-31 00:00:00,3,1,77.67,False
+O00164513,C0000001,2025-04-30 21:01:10,2025-04-30 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,WELCOME10,No event,South Dakota,2025-05-03 00:00:00,3,1,37.3,False
+O00164530,C0000942,2025-08-05 18:08:58,2025-08-05 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,North Dakota,2025-08-08 00:00:00,3,3,190.95,False
+O00164749,C0045675,2026-06-29 23:24:08,2026-06-29 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,North Carolina,2026-07-05 00:00:00,6,1,121.18,False
+O00165212,C0000001,2025-08-24 10:20:24,2025-08-24 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,South Dakota,2025-08-27 00:00:00,3,1,41.64,False
+O00165746,C0000028,2026-03-31 15:30:55,2026-03-31 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Washington,2026-04-06 00:00:00,6,1,27.95,False
+O00165847,C0000003,2025-06-12 05:43:27,2025-06-12 00:00:00,2025-06-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,No event,Alaska,2025-06-16 00:00:00,4,1,28.34,False
+O00165879,C0000039,2026-01-21 06:28:47,2026-01-21 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Same Day,Tablet,No coupon,No event,New Jersey,2026-01-22 00:00:00,1,2,133.72,False
+O00166233,C0055006,2026-07-05 15:39:22,2026-07-05 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Iowa,2026-07-09 00:00:00,4,3,154.44,True
+O00166582,C0000175,2025-05-21 00:00:00,2025-05-21 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Expedited,Tablet,MEMBER5,No event,Vermont,2025-05-23 00:00:00,2,1,35.88,False
+O00166625,C0000081,2026-10-06 15:29:02,2026-10-06 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,New Jersey,2026-10-12 00:00:00,6,2,41.79,True
+O00167167,C0017310,2025-01-07 18:31:13,2025-01-07 00:00:00,2025-01-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Colorado,2025-01-13 00:00:00,6,3,188.93,False
+O00167169,C0007761,2026-09-23 12:04:02,2026-09-23 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Same Day,Tablet,No coupon,No event,Maine,2026-09-24 00:00:00,1,2,199.04,False
+O00167248,C0001348,2026-03-09 13:43:21,2026-03-09 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,North Dakota,2026-03-12 00:00:00,3,2,113.72,False
+O00167419,C0000129,2025-02-16 16:17:58,2025-02-16 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Desktop,SAVE15,No event,Missouri,2025-02-23 00:00:00,7,1,42.01,False
+O00167668,C0006331,2025-06-30 11:23:17,2025-06-30 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,Flash Event,Alabama,2025-07-03 00:00:00,3,1,5.68,False
+O00167805,C0000022,2026-02-12 03:29:40,2026-02-12 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Louisiana,2026-02-14 00:00:00,2,1,5.86,False
+O00167916,C0030088,2026-01-31 11:25:58,2026-01-31 00:00:00,2026-01-01 00:00:00,Shipped,Completed,Standard,Mobile Web,EVENT20,No event,Vermont,2026-02-03 00:00:00,3,1,45.51,False
+O00167967,C0000051,2025-06-18 05:05:33,2025-06-18 00:00:00,2025-06-01 00:00:00,Processing,Completed,Standard,Mobile App,No coupon,No event,California,2025-06-22 00:00:00,4,1,40.73,False
+O00167983,C0000035,2025-03-02 12:53:25,2025-03-02 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Oregon,2025-03-03 00:00:00,1,1,110.04,False
+O00168010,C0000027,2026-09-09 10:47:04,2026-09-09 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Maryland,2026-09-12 00:00:00,3,1,26.31,False
+O00168290,C0000027,2025-09-19 18:55:16,2025-09-19 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Maryland,2025-09-23 00:00:00,4,1,81.7,False
+O00168319,C0001368,2025-09-20 00:00:00,2025-09-20 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Alaska,2025-09-24 00:00:00,4,3,156.24,False
+O00168982,C0007138,2026-02-19 09:01:17,2026-02-19 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Illinois,2026-02-24 00:00:00,5,1,11.5,False
+O00169523,C0000020,2026-04-19 19:26:25,2026-04-19 00:00:00,2026-04-01 00:00:00,Shipped,Completed,Standard,Mobile App,SHIPFREE,No event,Rhode Island,2026-04-24 00:00:00,5,1,79.59,False
+O00169624,C0020820,2025-07-17 09:21:22,2025-07-17 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Expedited,Mobile App,WELCOME10,Midyear Savings,Tennessee,2025-07-20 00:00:00,3,1,52.13,False
+O00169770,C0000013,2026-01-06 13:49:42,2026-01-06 00:00:00,2026-01-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,New Jersey,2026-01-11 00:00:00,5,1,25.15,False
+O00170060,C0000021,2025-09-07 21:40:04,2025-09-07 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,No coupon,Flash Event,Oklahoma,2025-09-10 00:00:00,3,1,63.2,False
+O00170219,C0001038,2025-03-17 15:25:05,2025-03-17 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Tablet,WELCOME10,No event,Hawaii,2025-03-22 00:00:00,5,1,87.73,False
+O00170320,C0000075,2025-07-20 17:44:10,2025-07-20 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Same Day,Mobile App,No coupon,No event,Nebraska,2025-07-21 00:00:00,1,2,71.0,False
+O00170598,C0000031,2026-02-27 06:24:06,2026-02-27 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,New Hampshire,2026-02-28 00:00:00,1,1,15.46,False
+O00170648,C0000144,2025-04-30 18:22:43,2025-04-30 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Vermont,,,1,17.42,False
+O00170664,C0000024,2026-05-17 15:23:57,2026-05-17 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,Connecticut,2026-05-18 00:00:00,1,1,25.71,False
+O00170759,C0000690,2026-08-25 14:08:56,2026-08-25 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,North Carolina,2026-08-28 00:00:00,3,2,38.17,False
+O00171121,C0001037,2025-03-04 20:27:46,2025-03-04 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Oregon,2025-03-08 00:00:00,4,1,75.95,False
+O00171225,C0047609,2026-09-18 10:53:25,2026-09-18 00:00:00,2026-09-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Hawaii,2026-09-22 00:00:00,4,1,62.31,False
+O00171314,C0000097,2026-05-28 02:28:05,2026-05-28 00:00:00,2026-05-01 00:00:00,Shipped,Completed,Expedited,Tablet,No coupon,No event,Nevada,2026-05-31 00:00:00,3,1,159.06,False
+O00171330,C0000002,2025-03-12 08:26:24,2025-03-12 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Standard,Desktop,EVENT20,No event,Connecticut,2025-03-19 00:00:00,7,2,162.58,False
+O00171379,C0001770,2025-08-19 19:51:53,2025-08-19 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,No event,Delaware,2025-08-22 00:00:00,3,1,87.62,False
+O00171491,C0000001,2025-08-20 17:36:42,2025-08-20 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,South Dakota,2025-08-22 00:00:00,2,2,90.29,False
+O00171588,C0000002,2025-01-06 09:31:15,2025-01-06 00:00:00,2025-01-01 00:00:00,Payment Failed,Failed,Expedited,Mobile App,SAVE15,No event,Connecticut,2025-01-07 00:00:00,1,1,39.18,False
+O00171714,C0001138,2026-09-30 20:18:15,2026-09-30 00:00:00,2026-09-01 00:00:00,Shipped,Completed,Standard,Tablet,No coupon,No event,Illinois,2026-10-03 00:00:00,3,2,42.37,False
+O00171823,C0000028,2025-09-01 16:27:34,2025-09-01 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Desktop,MEMBER5,No event,Washington,2025-09-07 00:00:00,6,1,98.89,False
+O00171961,C0000014,2026-10-26 12:53:28,2026-10-26 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Utah,2026-10-31 00:00:00,5,2,287.69,False
+O00171988,C0000229,2026-04-22 16:31:16,2026-04-22 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Expedited,Mobile App,No coupon,No event,Oregon,2026-04-25 00:00:00,3,1,175.85,False
+O00172080,C0000866,2026-05-04 16:22:54,2026-05-04 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,New Jersey,2026-05-06 00:00:00,2,1,43.49,False
+O00172121,C0000022,2025-12-21 19:10:37,2025-12-21 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Louisiana,2025-12-25 00:00:00,4,1,20.68,False
+O00172527,C0000012,2025-08-14 08:20:05,2025-08-14 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Tennessee,2025-08-21 00:00:00,7,1,259.26,False
+O00172756,C0000135,2026-07-30 16:48:00,2026-07-30 00:00:00,2026-07-01 00:00:00,Shipped,Completed,Expedited,Mobile App,No coupon,No event,Illinois,2026-08-02 00:00:00,3,1,4.66,False
+O00172931,C0000014,2026-07-20 14:58:56,2026-07-20 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Utah,2026-07-23 00:00:00,3,2,144.61,False
+O00173153,C0000486,2025-01-22 05:41:57,2025-01-22 00:00:00,2025-01-01 00:00:00,Shipped,Completed,Expedited,Mobile App,No coupon,No event,Ohio,2025-01-23 00:00:00,1,1,77.36,False
+O00173220,C0000233,2025-10-09 13:05:39,2025-10-09 00:00:00,2025-10-01 00:00:00,Delivered,Completed,Standard,Desktop,SHIPFREE,No event,Wyoming,2025-10-13 00:00:00,4,1,20.67,False
+O00173234,C0000058,2025-05-09 12:59:39,2025-05-09 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Kentucky,2025-05-12 00:00:00,3,1,125.32,False
+O00173352,C0000014,2025-04-14 14:38:20,2025-04-14 00:00:00,2025-04-01 00:00:00,Payment Failed,Failed,Standard,Tablet,No coupon,No event,Utah,2025-04-18 00:00:00,4,3,219.18,False
+O00173373,C0000026,2026-03-12 00:02:39,2026-03-12 00:00:00,2026-03-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,Rhode Island,2026-03-17 00:00:00,5,1,20.69,False
+O00173596,C0004311,2026-07-06 00:16:40,2026-07-06 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,WELCOME10,No event,Alabama,2026-07-09 00:00:00,3,1,15.35,False
+O00173628,C0000334,2026-07-09 11:29:12,2026-07-09 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,West Virginia,2026-07-16 00:00:00,7,1,90.06,False
+O00174135,C0000475,2025-03-20 17:45:05,2025-03-20 00:00:00,2025-03-01 00:00:00,Shipped,Completed,Standard,Mobile Web,No coupon,Spring Refresh,Delaware,2025-03-23 00:00:00,3,2,57.69,False
+O00174394,C0000652,2025-09-09 16:38:07,2025-09-09 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Connecticut,2025-09-12 00:00:00,3,2,219.71,False
+O00174417,C0000494,2026-04-22 06:06:15,2026-04-22 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,No coupon,No event,California,2026-04-23 00:00:00,1,2,22.44,False
+O00174530,C0000394,2025-04-01 10:08:22,2025-04-01 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Same Day,Desktop,No coupon,No event,New Mexico,2025-04-02 00:00:00,1,1,404.92,False
+O00174757,C0000004,2026-02-10 05:15:40,2026-02-10 00:00:00,2026-02-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Virginia,2026-02-13 00:00:00,3,2,206.96,False
+O00174936,C0000005,2025-08-29 20:04:28,2025-08-29 00:00:00,2025-08-01 00:00:00,Payment Failed,Failed,Standard,Desktop,No coupon,No event,Alabama,2025-09-01 00:00:00,3,1,151.13,False
+O00174977,C0001843,2026-10-04 12:11:10,2026-10-04 00:00:00,2026-10-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Georgia,2026-10-10 00:00:00,6,2,243.52,False
+O00175228,C0000001,2025-03-31 14:47:33,2025-03-31 00:00:00,2025-03-01 00:00:00,Delivered,Completed,Expedited,Tablet,No coupon,No event,South Dakota,2025-04-02 00:00:00,2,1,88.91,False
+O00175237,C0000003,2025-06-01 08:08:10,2025-06-01 00:00:00,2025-06-01 00:00:00,Delivered,Completed,Standard,Mobile App,EVENT20,No event,Alaska,2025-06-05 00:00:00,4,1,38.48,False
+O00175369,C0009247,2026-10-30 15:05:07,2026-10-30 00:00:00,2026-10-01 00:00:00,Cancelled,Failed,Standard,Tablet,SAVE15,No event,Maine,2026-11-02 00:00:00,3,1,87.94,False
+O00175650,C0000102,2025-05-08 18:58:04,2025-05-08 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,New Mexico,2025-05-12 00:00:00,4,2,373.59,False
+O00175727,C0000717,2026-07-21 15:38:42,2026-07-21 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Standard,Tablet,No coupon,No event,Wyoming,2026-07-25 00:00:00,4,1,39.57,False
+O00175758,C0000163,2025-05-11 20:24:57,2025-05-11 00:00:00,2025-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Vermont,2025-05-14 00:00:00,3,1,26.92,False
+O00175908,C0002097,2026-05-09 11:40:45,2026-05-09 00:00:00,2026-05-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Idaho,2026-05-16 00:00:00,7,1,234.36,False
+O00176011,C0000002,2026-08-02 07:58:43,2026-08-02 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Mobile Web,No coupon,No event,Connecticut,2026-08-09 00:00:00,7,1,97.63,False
+O00176140,C0000183,2025-04-21 21:45:52,2025-04-21 00:00:00,2025-04-01 00:00:00,Delivered,Completed,Expedited,Desktop,No coupon,No event,Iowa,2025-04-23 00:00:00,2,2,70.65,False
+O00176217,C0000003,2026-02-18 11:01:03,2026-02-18 00:00:00,2026-02-01 00:00:00,Payment Failed,Failed,Standard,Desktop,SHIPFREE,No event,Alaska,2026-02-22 00:00:00,4,1,74.03,False
+O00176349,C0001670,2026-08-27 11:31:49,2026-08-27 00:00:00,2026-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,North Carolina,2026-09-01 00:00:00,5,2,79.06,False
+O00176577,C0000005,2025-09-12 19:12:41,2025-09-12 00:00:00,2025-09-01 00:00:00,Delivered,Completed,Standard,Mobile Web,SAVE15,No event,Alabama,2025-09-19 00:00:00,7,4,413.54,False
+O00176914,C0000029,2026-06-23 05:28:01,2026-06-23 00:00:00,2026-06-01 00:00:00,Shipped,Completed,Standard,Mobile App,No coupon,No event,Texas,2026-06-28 00:00:00,5,1,9.57,False
+O00177273,C0000001,2025-02-02 13:18:21,2025-02-02 00:00:00,2025-02-01 00:00:00,Delivered,Completed,Standard,Mobile App,No coupon,No event,South Dakota,2025-02-06 00:00:00,4,1,38.86,False
+O00177380,C0000004,2026-06-04 20:12:32,2026-06-04 00:00:00,2026-06-01 00:00:00,Delivered,Completed,Expedited,Mobile Web,WELCOME10,No event,Virginia,2026-06-05 00:00:00,1,1,104.84,False
+O00177542,C0001458,2025-08-25 10:49:17,2025-08-25 00:00:00,2025-08-01 00:00:00,Delivered,Completed,Standard,Desktop,No coupon,No event,Wisconsin,2025-09-01 00:00:00,7,1,94.44,False
+O00177979,C0000008,2026-07-30 08:02:08,2026-07-30 00:00:00,2026-07-01 00:00:00,Delivered,Completed,Same Day,Mobile Web,SHIPFREE,No event,Missouri,2026-07-31 00:00:00,1,3,417.94,False
+O00178345,C0000023,2025-01-06 00:00:15,2025-01-06 00:00:00,2025-01-01 00:00:00,Shipped,Completed,Standard,Mobile App,SHIPFREE,No event,Washington,2025-01-10 00:00:00,4,1,44.13,False
+O00178648,C0000001,2025-12-01 20:31:06,2025-12-01 00:00:00,2025-12-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,Holiday Deals,South Dakota,2025-12-04 00:00:00,3,1,94.01,False
+O00178730,C0000322,2025-07-08 03:15:34,2025-07-08 00:00:00,2025-07-01 00:00:00,Delivered,Completed,Expedited,Desktop,SAVE15,No event,Oklahoma,2025-07-10 00:00:00,2,1,20.82,False
+O00179624,C0000005,2026-04-04 19:08:09,2026-04-04 00:00:00,2026-04-01 00:00:00,Delivered,Completed,Standard,Mobile App,WELCOME10,No event,Alabama,2026-04-11 00:00:00,7,1,117.27,False
+O00179728,C0000031,2025-10-07 16:27:56,2025-10-07 00:00:00,2025-10-01 00:00:00,Cancelled,Failed,Standard,Mobile App,No coupon,No event,New Hampshire,2025-10-10 00:00:00,3,1,27.37,False

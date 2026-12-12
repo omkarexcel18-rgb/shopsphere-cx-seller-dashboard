@@ -1,0 +1,1410 @@
+product_id,seller_id,category,sub_category,brand,list_price,is_active
+P0000005,S00102,Grocery,Pantry,Brighton,25.19,True
+P0000018,S00222,Grocery,Pantry,Oakridge,11.59,True
+P0000046,S00175,Electronics,Smart Home,Cedar,192.71,True
+P0000078,S00010,Home & Kitchen,Decor,Pinecrest,94.6,True
+P0000093,S00001,Sports & Fitness,Outdoor,Clearwater,131.44,True
+P0000105,S00022,Books & Media,Books,Westfield,33.65,True
+P0000128,S00007,Books & Media,Games,Everwell,57.81,True
+P0000137,S00076,Fashion,Clothing,Cedar,54.38,True
+P0000141,S00024,Electronics,Smart Home,Clearwater,87.81,True
+P0000154,S00045,Grocery,Snacks,Clearwater,10.83,True
+P0000165,S00110,Electronics,Smart Home,Cedar,70.01,True
+P0000209,S00048,Home & Kitchen,Decor,Oakridge,125.79,True
+P0000237,S00006,Beauty,Hair Care,Oakridge,31.39,True
+P0000264,S00116,Books & Media,Music,Everwell,13.32,True
+P0000267,S00004,Fashion,Outerwear,Clearwater,105.24,False
+P0000271,S00004,Fashion,Watches,Oakridge,40.82,True
+P0000273,S00071,Beauty,Skin Care,Silverleaf,66.52,True
+P0000282,S00052,Sports & Fitness,Yoga,Everwell,105.72,True
+P0000315,S00680,Home & Kitchen,Storage,Everwell,72.07,True
+P0000316,S00001,Sports & Fitness,Outdoor,Everwell,78.31,True
+P0000347,S00187,Toys & Games,Learning Toys,Everwell,58.01,True
+P0000400,S00145,Fashion,Watches,Oakridge,41.09,True
+P0000421,S00313,Toys & Games,Action Figures,Pinecrest,25.53,True
+P0000423,S00030,Books & Media,Games,Cedar,25.74,True
+P0000427,S00390,Beauty,Hair Care,Luma,9.96,True
+P0000434,S00016,Electronics,Accessories,Silverleaf,29.77,True
+P0000440,S00092,Home & Kitchen,Decor,Cedar,141.09,True
+P0000460,S00021,Toys & Games,Board Games,Northline,57.91,True
+P0000465,S00008,Grocery,Pantry,Clearwater,19.4,True
+P0000508,S00055,Books & Media,Books,Clearwater,6.8,True
+P0000513,S00006,Beauty,Makeup,Oakridge,21.52,True
+P0000554,S00047,Electronics,Computers,Silverleaf,248.91,True
+P0000569,S00011,Fashion,Outerwear,Northline,123.2,True
+P0000613,S00002,Grocery,Household,Pinecrest,18.06,True
+P0000671,S00190,Beauty,Hair Care,Northline,9.92,True
+P0000686,S00587,Electronics,Accessories,Brighton,94.08,True
+P0000726,S00093,Electronics,Cameras,Brighton,157.73,True
+P0000729,S00021,Toys & Games,Board Games,Luma,52.67,True
+P0000733,S00071,Beauty,Personal Care,Clearwater,12.92,True
+P0000757,S00086,Accessories,Travel,Pinecrest,28.23,False
+P0000772,S00011,Fashion,Clothing,Cedar,24.57,True
+P0000798,S00004,Fashion,Bags,Luma,55.19,True
+P0000810,S00019,Fashion,Outerwear,Clearwater,55.16,True
+P0000826,S00008,Grocery,Snacks,Luma,5.13,True
+P0000828,S00019,Fashion,Watches,Brighton,58.92,False
+P0000863,S00025,Home & Kitchen,Bedding,Northline,116.49,True
+P0000865,S00029,Accessories,Phone Accessories,Clearwater,21.46,True
+P0000869,S00003,Home & Kitchen,Furniture,Everwell,96.88,True
+P0000892,S00301,Grocery,Household,Luma,14.63,True
+P0000900,S00003,Home & Kitchen,Decor,Clearwater,57.21,True
+P0000915,S00218,Beauty,Hair Care,Pinecrest,43.36,True
+P0000921,S00051,Toys & Games,Learning Toys,Oakridge,140.67,True
+P0000939,S00010,Home & Kitchen,Bedding,Silverleaf,79.82,True
+P0000945,S00168,Books & Media,Music,Pinecrest,12.4,True
+P0000947,S00721,Fashion,Bags,Cedar,92.99,True
+P0000965,S00016,Electronics,Computers,Silverleaf,387.44,True
+P0000970,S00008,Grocery,Beverages,Northline,20.73,True
+P0000984,S01065,Grocery,Beverages,Northline,18.96,True
+P0001013,S00001,Sports & Fitness,Fitness Equipment,Cedar,47.4,True
+P0001037,S00009,Fashion,Clothing,Clearwater,140.14,True
+P0001057,S00002,Grocery,Beverages,Silverleaf,9.36,False
+P0001071,S00857,Accessories,Travel,Luma,21.34,True
+P0001093,S00114,Toys & Games,Learning Toys,Pinecrest,42.84,True
+P0001103,S00007,Books & Media,Books,Pinecrest,24.76,True
+P0001109,S00079,Grocery,Beverages,Pinecrest,6.25,True
+P0001123,S00163,Accessories,Wallets,Clearwater,38.19,True
+P0001140,S00008,Grocery,Snacks,Pinecrest,26.43,True
+P0001157,S00009,Fashion,Clothing,,37.22,True
+P0001173,S00434,Toys & Games,Action Figures,Luma,28.68,True
+P0001174,S00060,Home & Kitchen,Storage,Silverleaf,73.35,False
+P0001201,S00005,Grocery,Pantry,Northline,3.26,True
+P0001252,S00119,Electronics,Accessories,Oakridge,214.98,True
+P0001275,S00001,Sports & Fitness,Fitness Equipment,Northline,49.63,True
+P0001308,S00010,Home & Kitchen,Kitchenware,Northline,119.93,True
+P0001310,S00010,Home & Kitchen,Bedding,Brighton,40.16,True
+P0001335,S00138,Beauty,Skin Care,Luma,36.52,True
+P0001337,S00001,Sports & Fitness,Team Sports,Everwell,172.52,True
+P0001342,S00239,Electronics,Cameras,Clearwater,129.04,True
+P0001399,S00172,Sports & Fitness,Yoga,Northline,67.45,True
+P0001407,S00002,Grocery,Snacks,Cedar,22.95,True
+P0001420,S00008,Grocery,Household,Cedar,27.59,True
+P0001447,S00181,Accessories,Wallets,Cedar,30.1,True
+P0001450,S00041,Books & Media,Music,Westfield,18.5,True
+P0001474,S00252,Accessories,Jewelry,Pinecrest,28.71,True
+P0001479,S00015,Electronics,Smart Home,Clearwater,78.0,True
+P0001480,S00021,Toys & Games,Board Games,Brighton,17.47,True
+P0001487,S00002,Grocery,Beverages,Silverleaf,8.05,True
+P0001500,S00202,Grocery,Beverages,Pinecrest,6.24,True
+P0001506,S00185,Grocery,Pantry,Pinecrest,3.28,True
+P0001527,S00395,Beauty,Personal Care,Brighton,19.37,True
+P0001540,S00019,Fashion,Bags,Northline,30.17,False
+P0001608,S00814,Fashion,Bags,Westfield,89.35,True
+P0001644,S00081,Beauty,Makeup,Luma,16.45,True
+P0001663,S00041,Books & Media,Books,Everwell,39.57,True
+P0001698,S00036,Home & Kitchen,Furniture,Silverleaf,37.57,True
+P0001708,S00751,Books & Media,Books,Pinecrest,21.34,True
+P0001753,S00124,Fashion,Watches,Silverleaf,73.73,True
+P0001815,S00163,Accessories,Travel,Northline,24.13,True
+P0001824,S00080,Grocery,Household,Pinecrest,6.73,True
+P0001852,S00008,Grocery,Household,Pinecrest,19.49,True
+P0001883,S00508,Electronics,Accessories,Northline,112.12,True
+P0001888,S00014,Accessories,Jewelry,Northline,29.65,True
+P0001913,S00062,Sports & Fitness,Outdoor,Northline,98.19,True
+P0001943,S00028,Fashion,Clothing,Westfield,44.12,True
+P0001980,S00141,Toys & Games,Board Games,Pinecrest,38.06,True
+P0001988,S00130,Electronics,Smart Home,Cedar,161.94,True
+P0002005,S00007,Books & Media,Games,Clearwater,20.22,True
+P0002012,S00201,Home & Kitchen,Kitchenware,Everwell,87.14,True
+P0002029,S00136,Home & Kitchen,Furniture,Everwell,70.14,True
+P0002064,S00002,Grocery,Household,Silverleaf,8.16,True
+P0002065,S00376,Books & Media,Books,Northline,17.34,True
+P0002077,S00262,,Music,Northline,24.46,True
+P0002080,S00834,Home & Kitchen,Storage,Oakridge,34.44,True
+P0002096,S00027,Accessories,Wallets,Westfield,59.75,True
+P0002101,S00100,Books & Media,Music,Clearwater,20.91,True
+P0002102,S00019,Fashion,Watches,Clearwater,37.69,True
+P0002109,S00033,Fashion,Clothing,Westfield,80.35,False
+P0002111,S00046,Toys & Games,Learning Toys,Northline,26.34,True
+P0002132,S00005,Grocery,Beverages,Luma,18.74,True
+P0002136,S00009,Fashion,Outerwear,Clearwater,51.21,True
+P0002214,S00009,Fashion,Outerwear,Brighton,116.98,True
+P0002272,S00005,Grocery,Beverages,Clearwater,28.64,True
+P0002293,S00007,Books & Media,Music,Pinecrest,19.42,True
+P0002302,S00723,Toys & Games,Board Games,Silverleaf,99.6,False
+P0002312,S00016,Electronics,Audio,Luma,89.08,True
+P0002334,S00011,Fashion,Shoes,Luma,18.36,False
+P0002350,S00028,Fashion,Clothing,Luma,44.44,True
+P0002365,S00116,Books & Media,Games,Clearwater,21.74,True
+P0002366,S00010,Home & Kitchen,Decor,Silverleaf,62.14,True
+P0002374,S01088,Home & Kitchen,Kitchenware,Silverleaf,70.24,True
+P0002427,S00045,Grocery,Beverages,Silverleaf,15.83,True
+P0002467,S00031,Accessories,Jewelry,Brighton,57.72,False
+P0002522,S01169,Beauty,Makeup,Northline,40.12,True
+P0002534,S00136,Home & Kitchen,Decor,Everwell,109.57,True
+P0002604,S00199,Fashion,Bags,Brighton,42.98,True
+P0002610,S00015,Electronics,Smart Home,Everwell,101.68,True
+P0002630,S00002,Grocery,Snacks,Oakridge,12.6,True
+P0002651,S00065,Electronics,Audio,Silverleaf,145.94,True
+P0002660,S00025,Home & Kitchen,Furniture,Silverleaf,61.67,False
+P0002661,S00045,Grocery,Snacks,Oakridge,54.55,True
+P0002662,S00013,Fashion,Clothing,Silverleaf,101.83,False
+P0002664,S00331,Books & Media,Books,Northline,36.9,True
+P0002676,S00135,Beauty,Personal Care,Silverleaf,63.36,True
+P0002719,S00015,Electronics,Accessories,Oakridge,219.03,True
+P0002748,S00224,Home & Kitchen,Decor,Luma,122.5,True
+P0002756,S00570,Fashion,Watches,Luma,72.42,True
+P0002762,S00037,Grocery,Snacks,Luma,10.01,True
+P0002768,S00061,Grocery,Household,Silverleaf,17.91,True
+P0002776,S00014,Accessories,Jewelry,Oakridge,59.48,True
+P0002825,S00148,Grocery,Beverages,Westfield,7.34,True
+P0002830,S00134,Electronics,Accessories,Everwell,103.34,True
+P0002837,S00029,Accessories,Travel,Cedar,48.92,False
+P0002844,S00001,Sports & Fitness,Yoga,Brighton,98.38,True
+P0002865,S00003,Home & Kitchen,Storage,Pinecrest,84.41,True
+P0002883,S00031,Accessories,Jewelry,Oakridge,26.5,True
+P0002901,S00002,Grocery,Pantry,Silverleaf,14.17,True
+P0002943,S00023,Sports & Fitness,Fitness Equipment,Brighton,70.45,True
+P0002946,S00373,Books & Media,Games,Everwell,19.13,True
+P0002952,S00009,Fashion,Bags,Clearwater,17.61,True
+P0002981,S00062,Sports & Fitness,Outdoor,Northline,65.0,True
+P0002997,S00017,Beauty,Makeup,Northline,41.12,True
+P0003012,S00595,Sports & Fitness,Yoga,Clearwater,41.29,True
+P0003014,S00012,Electronics,Audio,Pinecrest,227.75,True
+P0003020,S00882,Home & Kitchen,Bedding,Westfield,96.23,True
+P0003044,S00002,Grocery,Household,Clearwater,12.28,True
+P0003049,S00177,Grocery,Pantry,Brighton,36.47,True
+P0003050,S00015,Electronics,Computers,Clearwater,70.26,True
+P0003066,S00689,Electronics,Smart Home,Luma,298.84,True
+P0003083,S00155,Home & Kitchen,Bedding,Oakridge,53.67,True
+P0003091,S01114,Sports & Fitness,Yoga,Luma,28.13,True
+P0003114,S00003,Home & Kitchen,Kitchenware,Brighton,171.81,False
+P0003197,S00021,Toys & Games,Action Figures,Oakridge,46.39,True
+P0003202,S00306,Accessories,Phone Accessories,Brighton,12.22,True
+P0003211,S00010,Home & Kitchen,Storage,Pinecrest,38.44,True
+P0003239,S00001,Sports & Fitness,Outdoor,Clearwater,130.21,True
+P0003287,S00005,Grocery,Pantry,Brighton,8.02,True
+P0003288,S00209,Books & Media,Books,Luma,19.86,True
+P0003299,S00020,Accessories,Jewelry,Northline,49.12,True
+P0003300,S00003,Home & Kitchen,Bedding,Cedar,103.12,True
+P0003313,S00619,Accessories,Phone Accessories,Pinecrest,117.39,True
+P0003319,S00004,Fashion,Outerwear,Everwell,23.06,True
+P0003333,S00148,Grocery,Snacks,Westfield,20.3,True
+P0003344,S00046,Toys & Games,Board Games,Everwell,51.78,True
+P0003345,S00004,Fashion,Shoes,Westfield,57.65,True
+P0003372,S00154,Home & Kitchen,Kitchenware,Silverleaf,114.14,False
+P0003388,S00275,Sports & Fitness,Yoga,Silverleaf,72.54,False
+P0003406,S00006,Beauty,Skin Care,Pinecrest,32.97,True
+P0003407,S00130,Electronics,Accessories,Cedar,68.74,True
+P0003430,S00299,Electronics,Audio,Luma,262.68,True
+P0003454,S00017,Beauty,Hair Care,Pinecrest,19.79,True
+P0003463,S00010,Home & Kitchen,Kitchenware,Luma,125.46,True
+P0003466,S00001,Sports & Fitness,Fitness Equipment,Pinecrest,23.65,True
+P0003476,S00011,Fashion,Shoes,Pinecrest,66.75,True
+P0003484,S00008,Grocery,Household,Clearwater,12.01,False
+P0003491,S00001,Sports & Fitness,,Silverleaf,28.37,True
+P0003527,S00017,Beauty,Personal Care,Northline,20.58,True
+P0003538,S00001,Sports & Fitness,Yoga,Northline,35.49,True
+P0003563,S00009,Fashion,Clothing,Northline,27.59,True
+P0003587,S00122,Beauty,Personal Care,Silverleaf,37.3,True
+P0003599,S00009,Fashion,Shoes,Everwell,47.65,True
+P0003632,S00004,Fashion,Watches,Westfield,13.35,True
+P0003635,S00006,Beauty,Hair Care,Pinecrest,33.89,True
+P0003651,S00014,Accessories,Phone Accessories,Luma,69.6,True
+P0003670,S00221,Home & Kitchen,Bedding,Oakridge,60.58,True
+P0003672,S00073,Electronics,Cameras,Pinecrest,121.0,True
+P0003675,S00149,Toys & Games,Board Games,Oakridge,46.02,True
+P0003679,S00005,Grocery,Pantry,Cedar,5.34,True
+P0003684,S00074,Toys & Games,Action Figures,Oakridge,68.35,True
+P0003703,S00001,Sports & Fitness,Outdoor,Pinecrest,158.52,True
+P0003742,S00098,Electronics,Computers,Oakridge,259.21,True
+P0003764,S00045,Grocery,Household,Pinecrest,16.7,True
+P0003792,S00003,Home & Kitchen,Furniture,Cedar,66.04,True
+P0003799,S00001,Sports & Fitness,Fitness Equipment,,77.57,True
+P0003814,S00407,Beauty,Personal Care,Brighton,49.42,False
+P0003821,S00051,Toys & Games,Board Games,Luma,68.45,True
+P0003831,S00149,Toys & Games,Learning Toys,Everwell,34.28,True
+P0003847,S00194,Fashion,Outerwear,Luma,125.11,True
+P0003854,S00034,Toys & Games,Learning Toys,Brighton,46.79,True
+P0003865,S00023,Sports & Fitness,Outdoor,Westfield,107.56,True
+P0003868,S01164,Beauty,Makeup,Oakridge,18.85,False
+P0003872,S00316,Beauty,Hair Care,Clearwater,30.89,True
+P0003882,S00030,Books & Media,Books,Luma,43.78,True
+P0003888,S00009,Fashion,Watches,Luma,52.33,True
+P0003910,S00020,Accessories,Wallets,Clearwater,12.0,True
+P0003914,S00034,Toys & Games,Action Figures,Northline,106.38,True
+P0003932,S00002,Grocery,Snacks,Northline,6.12,False
+P0004001,S00007,Books & Media,Books,Brighton,18.53,True
+P0004015,S00050,Sports & Fitness,Yoga,Brighton,59.38,True
+P0004035,S00838,Beauty,Hair Care,Everwell,21.68,True
+P0004049,S00013,Fashion,Watches,Cedar,32.98,True
+P0004053,S00210,Grocery,Beverages,Everwell,27.75,True
+P0004056,S00998,Grocery,Snacks,Northline,21.44,True
+P0004057,S00015,Electronics,Cameras,Luma,342.44,False
+P0004067,S00106,Home & Kitchen,Bedding,Brighton,50.36,True
+P0004142,S00292,Sports & Fitness,Fitness Equipment,Westfield,37.27,True
+P0004147,S00002,Grocery,Pantry,Silverleaf,4.5,False
+P0004148,S00032,Grocery,Pantry,Northline,19.36,True
+P0004174,S01198,Fashion,Outerwear,Brighton,81.69,True
+P0004186,S00354,Accessories,Wallets,Northline,40.73,True
+P0004203,S00002,Grocery,Snacks,Silverleaf,9.23,True
+P0004207,S00028,Fashion,Outerwear,Westfield,32.24,True
+P0004235,S00006,Beauty,Skin Care,Cedar,41.52,True
+P0004250,S00143,Grocery,Pantry,Brighton,25.83,True
+P0004269,S00009,Fashion,Shoes,Oakridge,52.71,True
+P0004295,S00019,Fashion,Shoes,Luma,78.72,True
+P0004307,S00002,Grocery,,Pinecrest,23.33,True
+P0004311,S00231,Home & Kitchen,Kitchenware,Cedar,194.48,True
+P0004321,S00004,Fashion,Watches,Silverleaf,38.81,False
+P0004345,S00127,Home & Kitchen,Storage,Luma,71.01,True
+P0004358,S00152,Toys & Games,Board Games,Westfield,49.99,True
+P0004360,S00801,Toys & Games,Learning Toys,Northline,33.03,True
+P0004361,S00015,Electronics,Computers,Clearwater,77.04,True
+P0004366,S00438,Fashion,Watches,Oakridge,37.61,True
+P0004374,S00029,Accessories,Travel,Cedar,13.36,True
+P0004388,S00003,Home & Kitchen,Furniture,Luma,78.9,True
+P0004452,S00011,Fashion,Watches,Luma,38.99,True
+P0004463,S00008,Grocery,Beverages,Clearwater,5.93,False
+P0004469,S00052,Sports & Fitness,Yoga,Pinecrest,30.15,True
+P0004497,S00302,Toys & Games,Learning Toys,Clearwater,24.47,True
+P0004509,S00041,Books & Media,Music,Westfield,18.64,True
+P0004548,S00580,Toys & Games,Board Games,Oakridge,43.35,True
+P0004579,S00212,Accessories,Jewelry,Brighton,45.94,True
+P0004584,S00008,Grocery,Pantry,Luma,9.46,True
+P0004589,S00152,Toys & Games,Learning Toys,Cedar,44.99,True
+P0004610,S00128,Home & Kitchen,Storage,Oakridge,182.67,True
+P0004628,S00005,Grocery,Pantry,Pinecrest,33.69,True
+P0004659,S00024,Electronics,Computers,Westfield,119.36,True
+P0004676,S00042,Home & Kitchen,Decor,Oakridge,46.06,True
+P0004742,S00006,Beauty,Hair Care,Luma,45.36,True
+P0004756,S00695,Beauty,Skin Care,Oakridge,34.13,True
+P0004766,S00198,Fashion,Bags,Oakridge,44.87,True
+P0004786,S00010,Home & Kitchen,Bedding,Brighton,142.39,True
+P0004787,S00010,Home & Kitchen,Bedding,Brighton,84.17,True
+P0004801,S00016,Electronics,Computers,Luma,87.53,True
+P0004811,S00754,Home & Kitchen,Decor,Everwell,41.65,True
+P0004860,S00919,Home & Kitchen,Bedding,Brighton,136.1,True
+P0004868,S00172,Sports & Fitness,Team Sports,Silverleaf,74.28,True
+P0004885,S00005,Grocery,Household,Pinecrest,5.54,True
+P0004939,S00017,Beauty,Hair Care,Everwell,24.65,True
+P0004948,S00018,Toys & Games,Learning Toys,Oakridge,70.86,True
+P0004978,S00220,Toys & Games,Action Figures,Brighton,42.4,False
+P0005001,S00396,Books & Media,Music,Northline,21.05,True
+P0005019,S00026,Books & Media,Books,Cedar,20.8,True
+P0005030,S00808,Electronics,Smart Home,Cedar,294.83,False
+P0005042,S00001,Sports & Fitness,Fitness Equipment,Brighton,111.93,True
+P0005056,S00035,Beauty,Hair Care,Clearwater,22.4,True
+P0005066,S00008,Grocery,Pantry,Pinecrest,4.39,True
+P0005067,S00337,Fashion,Watches,Clearwater,31.52,True
+P0005068,S00083,Home & Kitchen,Furniture,Cedar,36.85,True
+P0005095,S00168,Books & Media,Games,Everwell,58.54,True
+P0005098,S00270,Electronics,Cameras,Westfield,111.47,False
+P0005114,S01099,Electronics,Audio,Silverleaf,107.66,True
+P0005118,S00868,Grocery,Pantry,Oakridge,10.23,True
+P0005154,S00080,Grocery,Household,Oakridge,11.21,True
+P0005189,S00007,Books & Media,Games,Clearwater,21.31,True
+P0005192,S00001,Sports & Fitness,Fitness Equipment,Pinecrest,20.55,True
+P0005235,S00117,Home & Kitchen,Furniture,Everwell,61.51,True
+P0005257,S00519,Grocery,Pantry,Pinecrest,26.21,True
+P0005263,S00561,Home & Kitchen,Decor,Everwell,65.01,True
+P0005283,S00029,Accessories,Wallets,Pinecrest,13.17,True
+P0005294,S00116,Books & Media,Games,Clearwater,38.28,True
+P0005300,S00271,Beauty,Personal Care,Oakridge,24.88,True
+P0005301,S00024,Electronics,Smart Home,Luma,88.01,True
+P0005304,S00056,Electronics,Audio,Oakridge,30.04,True
+P0005327,S00140,Sports & Fitness,Outdoor,Clearwater,302.43,True
+P0005337,S00011,Fashion,Outerwear,Clearwater,74.98,True
+P0005351,S00030,Books & Media,Games,Luma,6.77,True
+P0005370,S00107,,Games,Oakridge,23.6,True
+P0005373,S00009,Fashion,Watches,Northline,39.47,True
+P0005389,S00565,Sports & Fitness,Fitness Equipment,Oakridge,93.08,True
+P0005425,S00011,Fashion,Clothing,Silverleaf,34.12,True
+P0005456,S00004,Fashion,Clothing,Oakridge,48.18,False
+P0005464,S00275,Sports & Fitness,Fitness Equipment,Cedar,17.65,True
+P0005469,S00019,Fashion,Bags,Luma,22.79,True
+P0005482,S00393,Books & Media,Books,Pinecrest,39.39,True
+P0005502,S00003,Home & Kitchen,Storage,Westfield,191.17,True
+P0005510,S00967,Home & Kitchen,Bedding,Oakridge,40.74,False
+P0005512,S00575,,Computers,Clearwater,130.78,True
+P0005549,S00005,Grocery,Snacks,Clearwater,13.41,True
+P0005564,S00370,Accessories,Jewelry,Clearwater,25.92,True
+P0005576,S00008,Grocery,Pantry,Silverleaf,13.59,True
+P0005580,S00707,Books & Media,Books,Pinecrest,30.86,True
+P0005594,S00038,Sports & Fitness,Team Sports,Everwell,26.62,True
+P0005601,S00338,Electronics,Accessories,Oakridge,22.98,True
+P0005614,S00755,Fashion,Shoes,Oakridge,25.27,False
+P0005645,S00123,Electronics,Accessories,Everwell,88.88,True
+P0005661,S00014,Accessories,Wallets,Brighton,11.7,True
+P0005686,S00005,Grocery,Pantry,Cedar,11.82,True
+P0005688,S00001,Sports & Fitness,Yoga,Pinecrest,42.58,True
+P0005690,S00260,Beauty,Hair Care,Oakridge,47.96,True
+P0005702,S00060,Home & Kitchen,Furniture,Silverleaf,37.83,True
+P0005725,S00034,Toys & Games,Learning Toys,Silverleaf,773.7,True
+P0005731,S00030,Books & Media,Games,Northline,27.67,True
+P0005744,S00036,Home & Kitchen,Bedding,Luma,65.15,True
+P0005803,S00002,Grocery,Beverages,,8.11,True
+P0005806,S00276,Accessories,Travel,Silverleaf,18.14,True
+P0005838,S00577,Electronics,Audio,Silverleaf,198.89,False
+P0005858,S00009,Fashion,Watches,Westfield,28.42,True
+P0005861,S00002,Grocery,Household,Pinecrest,8.25,True
+P0005865,S00095,Electronics,Cameras,Everwell,180.39,True
+P0005882,S00602,Books & Media,Music,Luma,8.5,True
+P0005911,S00010,Home & Kitchen,Decor,Cedar,24.8,True
+P0005914,S00029,Accessories,Phone Accessories,Northline,44.29,True
+P0005946,S00052,Sports & Fitness,Yoga,Westfield,116.65,True
+P0005966,S00045,Grocery,Beverages,Silverleaf,35.42,False
+P0005967,S00096,Electronics,Computers,Clearwater,345.06,True
+P0005981,S00096,Electronics,Computers,Everwell,108.38,True
+P0005989,S00115,Beauty,Hair Care,Clearwater,20.47,True
+P0006082,S00077,Books & Media,Games,Clearwater,33.96,True
+P0006086,S00006,Beauty,Personal Care,Northline,9.13,False
+P0006092,S00298,Fashion,Shoes,Silverleaf,35.51,True
+P0006120,S00042,Home & Kitchen,Kitchenware,Clearwater,113.2,True
+P0006144,S00172,Sports & Fitness,Team Sports,Oakridge,103.67,True
+P0006158,S00272,Sports & Fitness,Yoga,Brighton,84.49,False
+P0006192,S00015,Electronics,Computers,Northline,95.72,True
+P0006208,S00011,Fashion,Bags,Westfield,21.93,True
+P0006227,S00694,Accessories,Jewelry,Brighton,36.45,True
+P0006249,S00173,Grocery,Beverages,Silverleaf,35.57,True
+P0006262,S00222,Grocery,Beverages,Luma,13.05,False
+P0006268,S00177,Grocery,Snacks,Cedar,31.13,True
+P0006271,S00303,Home & Kitchen,Decor,Brighton,55.07,True
+P0006273,S00601,Beauty,Skin Care,Pinecrest,33.99,True
+P0006301,S00722,Beauty,Hair Care,Cedar,24.1,True
+P0006307,S00328,Books & Media,Music,Cedar,26.68,True
+P0006329,S00055,Books & Media,Games,Clearwater,26.94,True
+P0006355,S00003,Home & Kitchen,Decor,Cedar,37.44,True
+P0006390,S00028,Fashion,Bags,Everwell,45.92,True
+P0006400,S00189,Fashion,Shoes,Clearwater,28.96,True
+P0006418,S00656,Grocery,Pantry,Everwell,54.53,True
+P0006423,S00015,Electronics,Computers,Luma,298.7,True
+P0006466,S00020,Accessories,Jewelry,Pinecrest,51.94,True
+P0006537,S00204,Beauty,Skin Care,Luma,22.91,True
+P0006567,S00735,Books & Media,Music,Westfield,39.88,True
+P0006588,S00151,Books & Media,Games,Westfield,9.17,True
+P0006596,S00111,Accessories,Travel,Cedar,81.34,True
+P0006623,S00284,Accessories,Wallets,Clearwater,25.04,True
+P0006636,S00055,Books & Media,Music,Everwell,51.36,True
+P0006653,S00041,Books & Media,Books,Pinecrest,17.35,True
+P0006655,S00011,Fashion,Clothing,Cedar,119.09,True
+P0006661,S00015,Electronics,Cameras,Westfield,80.98,True
+P0006673,S00083,Home & Kitchen,Storage,Northline,71.44,True
+P0006705,S00894,Accessories,Travel,Cedar,45.24,True
+P0006713,S00123,Electronics,Cameras,Clearwater,188.11,True
+P0006724,S00005,Grocery,Pantry,Brighton,9.62,True
+P0006735,S00004,Fashion,Outerwear,Everwell,74.01,True
+P0006758,S00070,Fashion,Outerwear,Brighton,40.97,True
+P0006764,S00001,Sports & Fitness,Fitness Equipment,Luma,59.2,True
+P0006765,S00019,Fashion,Clothing,Pinecrest,16.32,False
+P0006766,S01124,Home & Kitchen,Bedding,Oakridge,30.53,True
+P0006785,S00053,Fashion,Shoes,Silverleaf,43.94,True
+P0006792,S00026,Books & Media,Music,Brighton,11.63,True
+P0006799,S00036,Home & Kitchen,Storage,Northline,152.83,True
+P0006808,S00013,Fashion,Outerwear,Pinecrest,54.53,False
+P0006839,S00022,Books & Media,Books,Luma,28.11,True
+P0006856,S00061,Grocery,,Everwell,22.36,True
+P0006859,S00002,Grocery,Beverages,Everwell,11.77,True
+P0006870,S00220,Toys & Games,Learning Toys,Luma,40.08,True
+P0006871,S00050,Sports & Fitness,Outdoor,Westfield,52.91,True
+P0006872,S00006,Beauty,Hair Care,Silverleaf,58.2,True
+P0006873,S00074,Toys & Games,Learning Toys,Westfield,24.16,True
+P0006886,S01117,Home & Kitchen,Storage,Clearwater,36.94,True
+P0006965,S00004,Fashion,Watches,Westfield,86.2,True
+P0006982,S00014,Accessories,Phone Accessories,Clearwater,18.31,True
+P0006987,S00002,Grocery,Snacks,Oakridge,22.4,True
+P0006994,S00078,Home & Kitchen,Bedding,Clearwater,106.42,True
+P0007053,S00075,Toys & Games,Board Games,Cedar,62.16,True
+P0007058,S01055,Fashion,Outerwear,Everwell,26.61,True
+P0007061,S00080,Grocery,Beverages,Luma,26.51,True
+P0007065,S00568,Books & Media,Music,Westfield,9.63,True
+P0007082,S00029,Accessories,Travel,Cedar,8.29,True
+P0007106,S00012,Electronics,Accessories,Northline,56.17,True
+P0007109,S00129,Sports & Fitness,Yoga,Oakridge,24.16,True
+P0007148,S00288,Beauty,Makeup,Cedar,21.0,True
+P0007195,S00148,Grocery,Beverages,Oakridge,34.94,True
+P0007239,S00023,Sports & Fitness,Outdoor,Cedar,263.89,True
+P0007252,S00046,Toys & Games,Board Games,Silverleaf,25.1,True
+P0007286,S00726,Home & Kitchen,Decor,Northline,37.66,True
+P0007288,S00176,Books & Media,Books,Northline,10.62,True
+P0007299,S00104,Accessories,Phone Accessories,Westfield,19.34,True
+P0007306,S00387,Accessories,Jewelry,Cedar,14.47,True
+P0007377,S00003,Home & Kitchen,Kitchenware,Clearwater,356.82,True
+P0007405,S00034,Toys & Games,Board Games,Pinecrest,68.96,True
+P0007460,S00002,Grocery,,Oakridge,21.8,False
+P0007489,S00888,Toys & Games,Learning Toys,Northline,96.14,True
+P0007493,S00090,Home & Kitchen,Decor,Everwell,76.4,True
+P0007502,S00030,Books & Media,Music,Westfield,101.29,False
+P0007512,S00068,Fashion,Outerwear,Luma,68.99,True
+P0007538,S00007,Books & Media,Games,Brighton,45.14,True
+P0007583,S00201,Home & Kitchen,Storage,Clearwater,33.8,True
+P0007589,S00089,Accessories,Travel,Oakridge,112.5,True
+P0007669,S00550,Books & Media,Books,Silverleaf,10.96,False
+P0007698,S00031,Accessories,Travel,Pinecrest,45.91,True
+P0007723,S00029,,Wallets,Oakridge,7.71,True
+P0007739,S00111,Accessories,Travel,Everwell,34.39,True
+P0007755,S00007,Books & Media,Games,Westfield,52.48,True
+P0007777,S00007,Books & Media,Books,Silverleaf,7.07,True
+P0007794,S00291,Books & Media,Games,Northline,6.65,True
+P0007798,S00684,Fashion,Shoes,Pinecrest,43.74,True
+P0007819,S00058,Grocery,Household,Luma,9.22,True
+P0007854,S00343,Accessories,Travel,Pinecrest,30.05,True
+P0007864,S00019,Fashion,Watches,Brighton,29.89,True
+P0007871,S00006,Beauty,Personal Care,Silverleaf,35.21,True
+P0007887,S00115,Beauty,Makeup,Northline,49.55,True
+P0007912,S00010,Home & Kitchen,Decor,Everwell,115.32,True
+P0007935,S00009,Fashion,Watches,Cedar,42.94,True
+P0007937,S00022,Books & Media,Books,Clearwater,19.6,True
+P0007976,S00003,Home & Kitchen,Bedding,Clearwater,133.19,True
+P0007982,S00235,Sports & Fitness,Team Sports,Clearwater,102.52,True
+P0007989,S00005,Grocery,Snacks,Oakridge,19.38,True
+P0007994,S00027,Accessories,Jewelry,Pinecrest,22.44,True
+P0007995,S00001,Sports & Fitness,Outdoor,Cedar,64.92,True
+P0008011,S00375,Toys & Games,Learning Toys,Cedar,52.42,True
+P0008023,S00205,Electronics,Smart Home,Brighton,175.35,True
+P0008063,S00308,Accessories,Jewelry,Cedar,24.5,True
+P0008088,S00177,Grocery,Snacks,Westfield,16.65,True
+P0008101,S00004,Fashion,Clothing,Luma,48.93,True
+P0008108,S00004,Fashion,Bags,Cedar,99.56,True
+P0008123,S00138,Beauty,Personal Care,Cedar,34.44,True
+P0008137,S00848,Accessories,Travel,Cedar,17.89,True
+P0008144,S00004,Fashion,Bags,Luma,99.87,True
+P0008161,S00210,Grocery,Beverages,Northline,9.68,True
+P0008198,S00010,Home & Kitchen,Kitchenware,Luma,194.61,True
+P0008203,S00020,Accessories,Jewelry,Clearwater,11.79,True
+P0008216,S00008,Grocery,Household,Oakridge,10.7,False
+P0008247,S00095,Electronics,Accessories,Everwell,123.35,True
+P0008283,S00015,Electronics,Cameras,Brighton,46.27,True
+P0008335,S00111,Accessories,Phone Accessories,Everwell,22.38,True
+P0008341,S00001,Sports & Fitness,Yoga,Westfield,47.78,True
+P0008342,S00212,Accessories,Travel,Luma,61.4,True
+P0008348,S00049,Sports & Fitness,Yoga,Clearwater,90.17,True
+P0008387,S00178,Sports & Fitness,Yoga,,83.43,True
+P0008396,S00224,Home & Kitchen,Furniture,Oakridge,58.35,False
+P0008397,S01108,Sports & Fitness,Yoga,Northline,84.79,True
+P0008407,S00056,Electronics,Accessories,Luma,172.27,True
+P0008419,S00033,Fashion,Watches,Clearwater,97.58,True
+P0008420,S00017,Beauty,Skin Care,Cedar,17.18,True
+P0008422,S00020,Accessories,Phone Accessories,Silverleaf,59.18,True
+P0008428,S00007,Books & Media,Music,Clearwater,35.56,True
+P0008434,S00137,Toys & Games,Learning Toys,Silverleaf,47.67,True
+P0008444,S00585,Fashion,Clothing,Brighton,196.53,True
+P0008477,S00008,Grocery,Beverages,Northline,15.87,True
+P0008540,S00643,Electronics,Cameras,Silverleaf,172.05,True
+P0008559,S00566,Sports & Fitness,Team Sports,Silverleaf,114.84,True
+P0008576,S00034,Toys & Games,Learning Toys,Clearwater,53.59,True
+P0008583,S00261,Fashion,Watches,Luma,14.62,True
+P0008633,S00045,Grocery,Beverages,Brighton,5.59,True
+P0008662,S00125,Accessories,Travel,Westfield,37.98,True
+P0008665,S00004,Fashion,Bags,Brighton,51.81,True
+P0008668,S00004,Fashion,Bags,Pinecrest,31.66,True
+P0008681,S00048,Home & Kitchen,Decor,Pinecrest,143.65,True
+P0008712,S00207,Electronics,Computers,Pinecrest,193.27,True
+P0008718,S00001,Sports & Fitness,Yoga,Silverleaf,72.14,True
+P0008759,S00001,Sports & Fitness,Fitness Equipment,Clearwater,64.2,True
+P0008761,S00005,Grocery,Pantry,Clearwater,27.13,True
+P0008767,S00006,Beauty,Hair Care,Silverleaf,17.7,True
+P0008778,S00056,Electronics,Computers,Everwell,86.44,True
+P0008810,S00004,Fashion,Watches,Northline,101.16,True
+P0008850,S00860,Grocery,Household,Pinecrest,23.24,True
+P0008886,S00001,Sports & Fitness,Team Sports,Northline,174.82,True
+P0008910,S00349,Sports & Fitness,Fitness Equipment,Pinecrest,81.61,True
+P0008952,S00841,Beauty,Makeup,Everwell,20.8,True
+P0008971,S00222,Grocery,Snacks,Oakridge,23.99,False
+P0009009,S00819,Accessories,Travel,Luma,37.37,True
+P0009010,S00002,Grocery,Pantry,Luma,35.05,True
+P0009021,S00210,Grocery,Household,Clearwater,28.53,False
+P0009039,S00694,Accessories,Jewelry,Oakridge,41.51,True
+P0009052,S00446,Grocery,Snacks,Luma,37.83,True
+P0009084,S00017,Beauty,Makeup,Clearwater,24.76,True
+P0009092,S00988,Books & Media,Games,Pinecrest,7.9,False
+P0009100,S00011,Fashion,Clothing,Oakridge,39.78,True
+P0009104,S00012,Electronics,Smart Home,Clearwater,63.79,True
+P0009117,S00041,Books & Media,Music,Cedar,13.44,True
+P0009142,S00020,Accessories,Phone Accessories,Pinecrest,21.7,True
+P0009153,S00114,Toys & Games,Action Figures,Oakridge,33.97,True
+P0009183,S00080,Grocery,Snacks,Northline,15.01,False
+P0009186,S00013,Fashion,Outerwear,Oakridge,21.76,True
+P0009197,S00012,Electronics,Smart Home,Pinecrest,92.47,True
+P0009200,S00006,Beauty,Personal Care,Northline,70.9,True
+P0009209,S00267,Sports & Fitness,Outdoor,Westfield,54.99,True
+P0009216,S00009,Fashion,Bags,Northline,72.71,True
+P0009222,S00014,Accessories,Jewelry,Pinecrest,24.86,True
+P0009242,S00006,Beauty,Hair Care,Luma,15.65,True
+P0009263,S00029,Accessories,Travel,Brighton,61.95,True
+P0009283,S00014,Accessories,Travel,Pinecrest,37.02,True
+P0009316,S00052,Sports & Fitness,Fitness Equipment,Brighton,60.77,True
+P0009321,S00307,Electronics,Cameras,Northline,60.03,True
+P0009328,S00954,Books & Media,Games,Luma,19.57,True
+P0009336,S00769,Fashion,Bags,Luma,29.7,True
+P0009338,S00020,Accessories,Wallets,Brighton,34.45,False
+P0009339,S00012,Electronics,Accessories,Northline,75.97,True
+P0009340,S00092,Home & Kitchen,Decor,Luma,28.21,True
+P0009353,S00029,Accessories,Jewelry,,17.58,True
+P0009431,S00012,Electronics,Smart Home,Everwell,122.82,True
+P0009437,S00046,Toys & Games,Board Games,Everwell,107.63,True
+P0009446,S00905,Sports & Fitness,Fitness Equipment,Cedar,101.92,True
+P0009458,S00002,Grocery,Household,Westfield,23.85,True
+P0009484,S00038,Sports & Fitness,Team Sports,Oakridge,66.84,True
+P0009487,S00120,Beauty,Skin Care,Pinecrest,116.22,True
+P0009490,S00010,Home & Kitchen,Bedding,Westfield,13.26,True
+P0009498,S00003,Home & Kitchen,Kitchenware,Oakridge,84.78,True
+P0009516,S00779,Books & Media,Games,Pinecrest,54.92,True
+P0009532,S00117,Home & Kitchen,Bedding,Northline,39.08,True
+P0009548,S00303,Home & Kitchen,Bedding,Westfield,28.72,True
+P0009587,S00027,Accessories,Wallets,Pinecrest,42.04,True
+P0009602,S00074,Toys & Games,Board Games,Cedar,26.81,True
+P0009635,S00021,Toys & Games,Board Games,Brighton,32.35,True
+P0009660,S00739,Home & Kitchen,Furniture,Cedar,181.51,False
+P0009664,S00166,Beauty,Skin Care,Everwell,11.79,True
+P0009673,S00001,Sports & Fitness,Team Sports,Pinecrest,53.95,True
+P0009697,S00072,Accessories,Phone Accessories,Everwell,18.61,True
+P0009741,S00391,Home & Kitchen,Furniture,Silverleaf,79.25,True
+P0009759,S00236,Beauty,Hair Care,Oakridge,123.26,True
+P0009760,S00261,Fashion,Outerwear,Silverleaf,66.04,True
+P0009779,S00051,Toys & Games,Board Games,Clearwater,118.37,True
+P0009818,S00005,Grocery,Household,Oakridge,6.17,True
+P0009831,S00033,Fashion,Bags,Westfield,60.07,True
+P0009836,S00014,Accessories,Wallets,Pinecrest,77.83,True
+P0009855,S00001,Sports & Fitness,Fitness Equipment,Luma,124.11,True
+P0009869,S00033,Fashion,Shoes,Clearwater,94.12,True
+P0009888,S00010,Home & Kitchen,Storage,Everwell,17.61,True
+P0009936,S00160,Sports & Fitness,Yoga,Brighton,65.98,True
+P0009947,S00007,Books & Media,Books,Westfield,15.82,True
+P0009948,S00150,Grocery,Household,Northline,24.01,True
+P0009949,S00112,Grocery,Pantry,Everwell,43.51,True
+P0009962,S00002,Grocery,Household,Northline,3.73,True
+P0010013,S00794,Books & Media,Games,Pinecrest,40.66,True
+P0010034,S00027,Accessories,Phone Accessories,Westfield,27.09,True
+P0010069,S00086,Accessories,Jewelry,Cedar,9.76,True
+P0010092,S00003,Home & Kitchen,Furniture,Cedar,72.88,True
+P0010110,S00187,Toys & Games,Action Figures,Luma,38.21,True
+P0010117,S01076,Toys & Games,Learning Toys,Silverleaf,57.15,True
+P0010135,S00006,Beauty,Makeup,Silverleaf,20.76,True
+P0010139,S00067,Accessories,Phone Accessories,Oakridge,91.19,True
+P0010158,S00035,Beauty,Makeup,Everwell,49.36,True
+P0010214,S00776,Electronics,Computers,Luma,107.92,True
+P0010220,S00075,,Learning Toys,Silverleaf,29.66,True
+P0010303,S00042,Home & Kitchen,Furniture,Clearwater,37.25,True
+P0010322,S00002,Grocery,Household,Oakridge,11.86,True
+P0010366,S00017,Beauty,Hair Care,Pinecrest,17.77,True
+P0010370,S00027,Accessories,Travel,Westfield,20.87,True
+P0010376,S00486,Home & Kitchen,Storage,Silverleaf,117.55,True
+P0010383,S00008,Grocery,Snacks,Pinecrest,24.76,False
+P0010404,S00121,Home & Kitchen,Decor,Luma,49.97,True
+P0010405,S00004,Fashion,Outerwear,Luma,74.85,True
+P0010410,S00977,Electronics,Accessories,Westfield,92.27,True
+P0010415,S01138,Sports & Fitness,Outdoor,Northline,45.93,True
+P0010451,S00020,Accessories,,Clearwater,37.64,True
+P0010468,S00088,Toys & Games,Board Games,Cedar,34.55,True
+P0010487,S00014,Accessories,Wallets,Oakridge,60.91,True
+P0010519,S00009,Fashion,Shoes,Northline,72.53,True
+P0010520,S00005,Grocery,Snacks,Cedar,7.74,True
+P0010521,S00232,Fashion,Outerwear,Oakridge,69.52,True
+P0010544,S00462,Home & Kitchen,Bedding,Oakridge,24.75,True
+P0010555,S00105,Accessories,Jewelry,Brighton,16.72,True
+P0010567,S00001,Sports & Fitness,Team Sports,Oakridge,122.08,True
+P0010573,S00016,Electronics,Audio,Northline,83.85,True
+P0010577,S00323,Sports & Fitness,Yoga,Pinecrest,164.34,True
+P0010584,S00004,Fashion,Clothing,Luma,31.56,True
+P0010599,S00701,Grocery,Household,Pinecrest,8.06,True
+P0010621,S00296,Home & Kitchen,Bedding,Everwell,107.64,False
+P0010656,S00001,Sports & Fitness,Outdoor,Clearwater,64.59,True
+P0010657,S00181,Accessories,Phone Accessories,Pinecrest,29.54,False
+P0010666,S00024,Electronics,Computers,Pinecrest,199.93,True
+P0010672,S00001,Sports & Fitness,Team Sports,Silverleaf,80.39,False
+P0010679,S00020,Accessories,Phone Accessories,Everwell,15.06,True
+P0010688,S00080,Grocery,Beverages,Silverleaf,28.12,True
+P0010714,S00121,Home & Kitchen,Storage,Luma,76.72,True
+P0010756,S00048,Home & Kitchen,Bedding,Northline,124.84,True
+P0010778,S00262,Books & Media,Books,Pinecrest,9.21,True
+P0010779,S00046,Toys & Games,Learning Toys,Clearwater,17.31,True
+P0010854,S00665,Sports & Fitness,Yoga,Brighton,55.34,True
+P0010878,S00041,Books & Media,Books,Luma,19.48,True
+P0010908,S00178,Sports & Fitness,Team Sports,Oakridge,79.82,True
+P0010912,S00097,Grocery,Household,Pinecrest,8.51,True
+P0010919,S00066,Beauty,Skin Care,Luma,30.01,True
+P0010928,S00006,Beauty,Makeup,Cedar,21.48,True
+P0010990,S00072,Accessories,Jewelry,Everwell,13.5,True
+P0011004,S00017,Beauty,Hair Care,Cedar,43.42,True
+P0011039,S00021,Toys & Games,Board Games,Northline,128.89,True
+P0011041,S00079,Grocery,Household,Everwell,10.2,True
+P0011074,S00008,Grocery,Pantry,Cedar,20.19,True
+P0011075,S00040,Accessories,Jewelry,Westfield,42.55,True
+P0011078,S00007,Books & Media,Books,Northline,18.58,True
+P0011084,S00243,Home & Kitchen,Furniture,Oakridge,95.35,True
+P0011094,S00031,Accessories,Travel,Brighton,39.8,True
+P0011096,S00295,Fashion,Watches,Pinecrest,38.23,True
+P0011106,S00175,Electronics,Computers,Clearwater,131.05,True
+P0011112,S00571,Grocery,Pantry,Oakridge,19.65,True
+P0011115,S00287,Electronics,Audio,Brighton,84.56,True
+P0011120,S00103,Electronics,Computers,Silverleaf,82.21,True
+P0011139,S00054,Sports & Fitness,Team Sports,Brighton,39.87,True
+P0011165,S00872,Sports & Fitness,Fitness Equipment,Northline,23.31,True
+P0011168,S00085,Sports & Fitness,Yoga,Everwell,32.41,True
+P0011169,S00006,Beauty,Makeup,Silverleaf,23.89,True
+P0011171,S00013,Fashion,Outerwear,Brighton,45.51,True
+P0011184,S00013,Fashion,,Silverleaf,24.07,True
+P0011189,S00006,,Hair Care,Oakridge,34.07,True
+P0011197,S00041,Books & Media,Games,Silverleaf,8.6,False
+P0011199,S00348,Grocery,Snacks,Silverleaf,11.07,True
+P0011222,S00068,Fashion,Clothing,Northline,86.78,False
+P0011235,S00034,Toys & Games,Action Figures,Oakridge,24.2,True
+P0011257,S00720,Sports & Fitness,Fitness Equipment,Northline,50.96,True
+P0011258,S00003,Home & Kitchen,Decor,Westfield,95.04,True
+P0011272,S00009,Fashion,Outerwear,Everwell,16.47,True
+P0011288,S00714,Grocery,Pantry,Westfield,33.02,True
+P0011295,S00338,Electronics,Audio,Pinecrest,180.06,True
+P0011300,S00543,Books & Media,Books,Oakridge,18.38,True
+P0011376,S00117,Home & Kitchen,Bedding,Everwell,76.87,True
+P0011410,S00022,,Games,Pinecrest,9.56,True
+P0011427,S00016,Electronics,Smart Home,Pinecrest,138.67,True
+P0011434,S00106,Home & Kitchen,Decor,Brighton,84.33,True
+P0011447,S00913,Electronics,Smart Home,Luma,45.15,True
+P0011450,S00331,Books & Media,Books,Clearwater,9.91,True
+P0011471,S00020,Accessories,Travel,Brighton,54.73,True
+P0011484,S00208,Accessories,Travel,Northline,268.94,True
+P0011497,S00211,Beauty,Skin Care,Everwell,32.71,True
+P0011555,S00015,Electronics,Cameras,Brighton,95.21,True
+P0011609,S00002,Grocery,Snacks,Brighton,9.65,True
+P0011618,S00014,Accessories,Travel,Westfield,32.32,False
+P0011628,S01009,Sports & Fitness,Team Sports,Oakridge,109.11,True
+P0011657,S00046,Toys & Games,Board Games,Luma,24.56,True
+P0011658,S00031,Accessories,Jewelry,Westfield,15.53,False
+P0011677,S00022,Books & Media,Music,Pinecrest,26.02,True
+P0011699,S00093,Electronics,Accessories,Clearwater,92.94,True
+P0011708,S00015,Electronics,Cameras,Westfield,79.18,True
+P0011715,S00039,Electronics,Smart Home,Clearwater,58.39,True
+P0011729,S00187,Toys & Games,Action Figures,Clearwater,25.05,True
+P0011731,S00008,Grocery,Snacks,Brighton,9.26,True
+P0011780,S00060,Home & Kitchen,Decor,Luma,58.68,True
+P0011784,S00788,Home & Kitchen,Bedding,Luma,87.36,True
+P0011822,S00236,Beauty,Hair Care,Westfield,17.26,True
+P0011830,S00049,Sports & Fitness,Fitness Equipment,Oakridge,70.18,True
+P0011839,S00020,Accessories,Travel,Cedar,19.94,True
+P0011859,S00004,,Bags,Luma,53.35,True
+P0011880,S00011,Fashion,Outerwear,Silverleaf,62.24,True
+P0011883,S00524,Electronics,Cameras,Clearwater,337.07,True
+P0011893,S00213,Books & Media,Music,Clearwater,30.26,True
+P0011894,S00572,Toys & Games,Learning Toys,Northline,49.88,True
+P0011897,S00014,Accessories,Travel,Cedar,54.22,True
+P0011899,S00270,Electronics,Accessories,Silverleaf,141.68,True
+P0011919,S00003,Home & Kitchen,Bedding,Westfield,23.88,True
+P0011929,S00182,Grocery,Pantry,Northline,14.98,True
+P0011935,S00003,Home & Kitchen,Kitchenware,Cedar,74.79,True
+P0011937,S00018,Toys & Games,Action Figures,Cedar,19.08,True
+P0011976,S00016,Electronics,Smart Home,Cedar,44.53,False
+P0011992,S01187,Toys & Games,Board Games,Westfield,21.59,True
+P0011998,S00166,Beauty,Hair Care,Clearwater,24.14,True
+P0012038,S00133,Books & Media,Books,Westfield,17.95,True
+P0012042,S00315,Sports & Fitness,Team Sports,Silverleaf,54.27,True
+P0012046,S00002,Grocery,Pantry,Brighton,20.2,True
+P0012081,S00165,Beauty,Personal Care,Silverleaf,23.87,True
+P0012105,S00015,Electronics,Accessories,Northline,100.18,True
+P0012123,S00065,Electronics,Computers,Luma,149.03,True
+P0012126,S00023,Sports & Fitness,Fitness Equipment,Luma,56.46,True
+P0012181,S00042,Home & Kitchen,Storage,Clearwater,77.6,True
+P0012222,S00101,Beauty,Personal Care,Silverleaf,14.84,True
+P0012224,S00001,Sports & Fitness,Fitness Equipment,Oakridge,40.13,False
+P0012234,S00013,Fashion,Bags,Pinecrest,36.84,True
+P0012259,S01002,Home & Kitchen,Storage,Brighton,61.09,True
+P0012263,S01002,Home & Kitchen,Bedding,Cedar,45.89,True
+P0012277,S00004,Fashion,Shoes,Westfield,96.03,True
+P0012337,S00004,Fashion,Shoes,Everwell,94.41,True
+P0012385,S00009,Fashion,Outerwear,Luma,58.58,True
+P0012393,S00076,Fashion,Bags,Oakridge,25.28,True
+P0012401,S00005,Grocery,Snacks,Luma,11.02,True
+P0012406,S00008,Grocery,Beverages,Pinecrest,16.96,True
+P0012412,S00024,Electronics,Cameras,Cedar,102.42,True
+P0012416,S00083,Home & Kitchen,Decor,Northline,93.84,True
+P0012433,S00001,Sports & Fitness,Yoga,Everwell,65.57,True
+P0012457,S00002,Grocery,Household,Clearwater,21.31,True
+P0012518,S00008,Grocery,Pantry,Clearwater,26.69,False
+P0012550,S00005,Grocery,Household,Oakridge,26.39,True
+P0012620,S00015,Electronics,Computers,Cedar,70.33,True
+P0012622,S00151,Books & Media,Books,Brighton,15.04,True
+P0012633,S00088,Toys & Games,Action Figures,Clearwater,53.28,True
+P0012649,S00002,Grocery,Beverages,Westfield,31.32,True
+P0012651,S00225,Fashion,Watches,Everwell,36.63,True
+P0012655,S00019,Fashion,Clothing,Silverleaf,13.97,True
+P0012663,S00696,Toys & Games,Board Games,Cedar,24.03,True
+P0012680,S00002,Grocery,Household,Brighton,9.05,True
+P0012683,S00105,Accessories,Phone Accessories,Brighton,37.81,True
+P0012689,S00011,Fashion,Clothing,Clearwater,39.5,True
+P0012700,S00003,Home & Kitchen,Decor,Clearwater,87.95,True
+P0012711,S00008,Grocery,Household,Brighton,19.83,True
+P0012728,S00441,Accessories,Jewelry,Westfield,36.41,True
+P0012731,S00013,Fashion,Shoes,Pinecrest,51.14,True
+P0012746,S00036,Home & Kitchen,,Clearwater,30.07,True
+P0012810,S00008,Grocery,Snacks,Westfield,3.55,True
+P0012823,S00030,Books & Media,Books,Brighton,55.31,True
+P0012848,S00001,Sports & Fitness,Yoga,Clearwater,113.77,True
+P0012859,S00828,Beauty,Hair Care,Luma,28.56,True
+P0012863,S00210,Grocery,Snacks,Northline,31.51,True
+P0012869,S00049,Sports & Fitness,Team Sports,Silverleaf,85.81,True
+P0012914,S00118,Books & Media,Books,Cedar,37.56,True
+P0012924,S00831,Electronics,Smart Home,Oakridge,97.79,True
+P0012949,S00021,Toys & Games,Action Figures,Clearwater,22.75,True
+P0012967,S00008,Grocery,Snacks,Cedar,31.25,True
+P0013024,S00275,Sports & Fitness,Fitness Equipment,Clearwater,61.93,True
+P0013039,S00099,Electronics,Audio,Northline,102.37,True
+P0013042,S00050,Sports & Fitness,Fitness Equipment,Brighton,84.72,True
+P0013067,S00002,Grocery,Beverages,Silverleaf,3.59,True
+P0013083,S00002,Grocery,Beverages,Pinecrest,5.1,True
+P0013116,S00023,Sports & Fitness,Fitness Equipment,Oakridge,15.92,True
+P0013117,S00011,Fashion,Bags,Everwell,110.54,True
+P0013128,S00061,Grocery,Beverages,Everwell,28.78,True
+P0013149,S00135,Beauty,Skin Care,Brighton,14.92,True
+P0013207,S00019,Fashion,Shoes,Everwell,29.54,True
+P0013222,S00003,Home & Kitchen,Furniture,Oakridge,54.89,True
+P0013230,S00020,Accessories,Travel,Luma,31.87,True
+P0013249,S00001,Sports & Fitness,Outdoor,Oakridge,36.87,False
+P0013266,S00725,Electronics,Cameras,Pinecrest,241.34,True
+P0013282,S00098,Electronics,Smart Home,Cedar,122.88,True
+P0013289,S00011,Fashion,Clothing,Pinecrest,21.7,True
+P0013298,S00012,Electronics,Cameras,Luma,135.49,True
+P0013326,S00006,Beauty,Hair Care,Everwell,70.6,True
+P0013342,S00132,Books & Media,Games,,18.25,True
+P0013350,S00005,Grocery,Pantry,Luma,6.22,True
+P0013404,S00021,Toys & Games,Learning Toys,Everwell,67.77,True
+P0013405,S00005,Grocery,Household,Silverleaf,15.68,True
+P0013407,S00013,Fashion,Clothing,Oakridge,33.42,True
+P0013427,S00107,Books & Media,Games,Pinecrest,13.66,False
+P0013480,S00045,Grocery,Snacks,Northline,24.26,True
+P0013482,S00024,Electronics,Accessories,Luma,262.2,True
+P0013487,S00040,Accessories,Phone Accessories,Luma,27.69,True
+P0013499,S00010,Home & Kitchen,Bedding,Everwell,152.22,True
+P0013505,S00002,Grocery,Household,Luma,14.07,True
+P0013518,S00296,Home & Kitchen,Furniture,Pinecrest,66.28,True
+P0013519,S00567,Books & Media,Music,Brighton,12.42,True
+P0013521,S00093,Electronics,,Silverleaf,85.21,True
+P0013526,S00013,Fashion,Clothing,Westfield,44.9,True
+P0013623,S00032,Grocery,Beverages,Luma,16.46,True
+P0013629,S00214,Accessories,Phone Accessories,Everwell,78.56,True
+P0013660,S00003,Home & Kitchen,Furniture,Northline,31.65,True
+P0013693,S00642,Grocery,Beverages,Clearwater,71.42,True
+P0013730,S00018,Toys & Games,Board Games,Northline,18.43,True
+P0013731,S00356,Toys & Games,Board Games,Pinecrest,10.96,True
+P0013783,S00080,Grocery,Snacks,Oakridge,20.8,True
+P0013793,S00257,Accessories,Jewelry,Silverleaf,15.71,True
+P0013801,S01150,Fashion,Watches,Pinecrest,70.18,False
+P0013821,S00051,Toys & Games,Board Games,Northline,19.53,True
+P0013838,S00324,Sports & Fitness,Yoga,Clearwater,105.08,True
+P0013848,S00438,Fashion,Outerwear,Cedar,91.77,True
+P0013904,S00007,Books & Media,Books,Silverleaf,50.0,True
+P0013937,S00007,Books & Media,Games,Everwell,43.94,True
+P0013993,S00034,Toys & Games,Action Figures,Cedar,29.84,False
+P0014012,S00005,Grocery,Pantry,Clearwater,35.43,True
+P0014022,S00414,Electronics,Audio,Pinecrest,224.78,True
+P0014030,S00127,Home & Kitchen,Storage,Westfield,186.25,True
+P0014034,S00001,Sports & Fitness,Outdoor,Westfield,49.23,True
+P0014063,S00005,Grocery,Beverages,Everwell,7.19,True
+P0014071,S00027,Accessories,Phone Accessories,Silverleaf,59.63,False
+P0014075,S00001,,Outdoor,Cedar,111.39,True
+P0014077,S00371,Fashion,Bags,Silverleaf,49.9,True
+P0014083,S00451,Accessories,Travel,Luma,15.19,True
+P0014126,S00028,Fashion,Watches,Everwell,23.91,True
+P0014169,S00050,Sports & Fitness,Outdoor,Everwell,103.34,True
+P0014189,S00364,Accessories,Wallets,Pinecrest,41.37,True
+P0014196,S00006,Beauty,Skin Care,Cedar,23.92,True
+P0014208,S00014,Accessories,Travel,Luma,45.99,False
+P0014213,S00934,Books & Media,Books,Luma,37.22,False
+P0014226,S00274,Books & Media,Games,Clearwater,7.71,True
+P0014238,S00007,Books & Media,Music,Westfield,13.11,True
+P0014273,S00518,Beauty,Hair Care,Westfield,101.02,True
+P0014274,S00021,Toys & Games,,Clearwater,16.68,True
+P0014280,S00005,Grocery,Snacks,Brighton,6.09,False
+P0014286,S00034,Toys & Games,Learning Toys,Northline,31.27,True
+P0014296,S00034,Toys & Games,Board Games,Oakridge,22.66,True
+P0014311,S00023,Sports & Fitness,Outdoor,Silverleaf,41.39,True
+P0014327,S00385,Grocery,Snacks,Westfield,10.56,True
+P0014354,S00170,Accessories,Phone Accessories,Pinecrest,24.09,True
+P0014357,S00166,Beauty,Makeup,Everwell,33.43,True
+P0014360,S00124,Fashion,Shoes,Westfield,50.39,False
+P0014363,S00004,Fashion,Outerwear,Pinecrest,76.55,True
+P0014373,S00037,Grocery,Pantry,Everwell,6.27,True
+P0014411,S00004,Fashion,Shoes,Pinecrest,42.76,True
+P0014445,S00006,Beauty,Hair Care,Cedar,39.11,True
+P0014481,S00637,Home & Kitchen,Furniture,Everwell,647.22,True
+P0014490,S00043,Beauty,Skin Care,Northline,43.01,True
+P0014494,S00001,Sports & Fitness,Team Sports,Westfield,82.07,True
+P0014538,S00036,Home & Kitchen,Storage,Cedar,375.75,True
+P0014573,S00090,Home & Kitchen,Decor,Silverleaf,75.91,True
+P0014574,S00007,Books & Media,Games,Cedar,17.25,True
+P0014582,S00041,Books & Media,Games,Oakridge,49.71,True
+P0014586,S00751,Books & Media,Books,Clearwater,19.88,True
+P0014599,S00001,Sports & Fitness,Outdoor,Westfield,16.08,True
+P0014613,S00008,Grocery,Household,Oakridge,6.32,False
+P0014619,S00060,Home & Kitchen,Kitchenware,Northline,67.7,True
+P0014626,S00016,Electronics,Smart Home,Oakridge,81.96,True
+P0014633,S00398,Books & Media,Music,Northline,27.12,True
+P0014684,S00284,Accessories,Phone Accessories,Brighton,69.09,True
+P0014692,S00023,Sports & Fitness,Team Sports,Brighton,88.56,True
+P0014696,S00023,Sports & Fitness,Outdoor,Clearwater,29.25,True
+P0014705,S00012,Electronics,Accessories,Luma,80.67,True
+P0014719,S00092,Home & Kitchen,Kitchenware,Westfield,64.61,True
+P0014727,S00026,Books & Media,Music,Westfield,29.13,True
+P0014729,S00043,Beauty,Skin Care,Luma,46.76,True
+P0014742,S00168,Books & Media,Games,Clearwater,11.03,True
+P0014772,S00311,Sports & Fitness,Outdoor,Clearwater,38.43,False
+P0014798,S00527,Sports & Fitness,Yoga,Oakridge,130.08,True
+P0014818,S00004,Fashion,Outerwear,Pinecrest,12.79,True
+P0014820,S00001,Sports & Fitness,Team Sports,Westfield,79.83,True
+P0014847,S00095,Electronics,Accessories,Everwell,50.61,True
+P0014851,S00015,Electronics,Audio,Oakridge,87.42,True
+P0014867,S00007,Books & Media,Music,Everwell,15.97,True
+P0014871,S00520,Books & Media,Books,Luma,15.1,True
+P0014888,S00211,Beauty,Hair Care,Cedar,29.76,False
+P0014945,S00010,Home & Kitchen,Kitchenware,Cedar,64.19,True
+P0014961,S00263,Toys & Games,Board Games,Oakridge,34.73,True
+P0014977,S00017,Beauty,Makeup,Everwell,17.06,True
+P0014990,S00002,Grocery,Pantry,Westfield,5.16,True
+P0015030,S00006,Beauty,Skin Care,Westfield,36.01,True
+P0015041,S00005,Grocery,Snacks,Silverleaf,9.99,True
+P0015071,S00045,Grocery,,Pinecrest,23.74,True
+P0015081,S00441,Accessories,Travel,Oakridge,48.22,True
+P0015142,S00079,Grocery,Snacks,Clearwater,19.34,True
+P0015153,S00012,Electronics,Smart Home,Oakridge,101.93,True
+P0015169,S00001,Sports & Fitness,Outdoor,Cedar,72.7,True
+P0015211,S00007,Books & Media,Music,Northline,35.41,True
+P0015220,S00086,Accessories,Wallets,Pinecrest,19.8,True
+P0015265,S00003,Home & Kitchen,Furniture,Westfield,345.57,True
+P0015302,S00059,Books & Media,Books,Westfield,30.38,True
+P0015313,S00003,Home & Kitchen,Decor,Brighton,55.27,True
+P0015341,S00307,Electronics,Computers,Northline,121.63,True
+P0015378,S00001,Sports & Fitness,Team Sports,Luma,101.14,True
+P0015383,S00171,Beauty,Skin Care,Westfield,13.68,True
+P0015402,S00026,Books & Media,Music,Clearwater,62.0,True
+P0015412,S00004,Fashion,Watches,Oakridge,29.36,True
+P0015413,S00356,Toys & Games,Board Games,Everwell,34.31,True
+P0015460,S00024,Electronics,Audio,Everwell,247.59,True
+P0015489,S00002,Grocery,Household,Westfield,25.27,True
+P0015490,S00071,Beauty,Hair Care,Silverleaf,33.85,True
+P0015503,S00113,Toys & Games,Board Games,Oakridge,20.78,True
+P0015536,S00025,Home & Kitchen,Furniture,Westfield,44.8,True
+P0015589,S00056,Electronics,Cameras,Brighton,130.01,True
+P0015626,S00046,Toys & Games,Action Figures,Pinecrest,50.0,True
+P0015635,S00004,Fashion,Bags,Silverleaf,35.71,True
+P0015669,S00011,Fashion,Bags,Cedar,43.01,False
+P0015680,S00003,Home & Kitchen,Kitchenware,Brighton,112.15,True
+P0015695,S00014,Accessories,Jewelry,Oakridge,32.3,True
+P0015696,S00063,Books & Media,Music,Brighton,17.84,True
+P0015710,S00089,Accessories,Phone Accessories,Luma,13.8,True
+P0015730,S00002,Grocery,Household,Brighton,19.71,True
+P0015755,S00001,Sports & Fitness,Fitness Equipment,Silverleaf,87.13,True
+P0015767,S00703,Home & Kitchen,Kitchenware,Westfield,125.84,True
+P0015770,S00105,Accessories,Wallets,Northline,12.76,True
+P0015788,S00009,Fashion,Outerwear,Pinecrest,79.0,True
+P0015828,S00024,Electronics,Audio,Luma,147.15,True
+P0015846,S00056,Electronics,Cameras,Everwell,43.89,True
+P0015868,S00145,Fashion,Watches,Brighton,49.36,True
+P0015871,S00444,Sports & Fitness,Fitness Equipment,,53.87,True
+P0015878,S00782,Books & Media,Books,Pinecrest,5.13,False
+P0015882,S00001,Sports & Fitness,Fitness Equipment,Westfield,46.5,True
+P0015931,S00043,Beauty,Skin Care,Northline,13.37,True
+P0015951,S00119,Electronics,Cameras,Cedar,93.29,True
+P0015955,S00208,Accessories,Travel,Cedar,51.14,True
+P0015983,S00004,Fashion,Shoes,Oakridge,53.3,True
+P0015992,S00011,Fashion,Shoes,Silverleaf,23.26,True
+P0016040,S00110,Electronics,Cameras,Clearwater,62.52,True
+P0016046,S00016,Electronics,Computers,Luma,128.33,True
+P0016067,S00250,Books & Media,Music,Northline,58.51,True
+P0016075,S00006,Beauty,Skin Care,Northline,9.21,False
+P0016087,S00014,Accessories,Phone Accessories,Clearwater,36.85,True
+P0016139,S00844,Beauty,Hair Care,Silverleaf,7.2,True
+P0016155,S00004,Fashion,Clothing,Oakridge,97.94,True
+P0016190,S00374,Books & Media,Games,Everwell,49.78,True
+P0016209,S00005,Grocery,Snacks,Everwell,9.78,True
+P0016215,S00015,Electronics,Cameras,Brighton,176.19,True
+P0016220,S00001,Sports & Fitness,,Pinecrest,36.95,True
+P0016257,S00931,Fashion,Watches,Everwell,61.33,True
+P0016282,S00054,Sports & Fitness,Outdoor,Cedar,169.47,True
+P0016330,S00509,Grocery,Pantry,Westfield,12.39,True
+P0016334,S00025,Home & Kitchen,Furniture,Luma,287.2,False
+P0016338,S00189,Fashion,Watches,Cedar,27.75,True
+P0016360,S00030,Books & Media,Music,Luma,14.75,True
+P0016384,S00402,Electronics,Smart Home,Oakridge,101.42,True
+P0016388,S00016,Electronics,Accessories,Everwell,56.86,True
+P0016403,S00207,Electronics,Cameras,Pinecrest,43.8,True
+P0016420,S00091,Accessories,Jewelry,Clearwater,29.79,True
+P0016431,S01052,Accessories,Travel,Silverleaf,58.17,True
+P0016434,S00024,Electronics,Cameras,Brighton,189.78,True
+P0016498,S00016,Electronics,Cameras,Northline,20.25,True
+P0016530,S00462,Home & Kitchen,Decor,Pinecrest,118.3,True
+P0016538,S00418,Books & Media,Books,Clearwater,17.94,True
+P0016545,S00650,Home & Kitchen,Storage,Westfield,83.37,True
+P0016567,S00017,Beauty,Hair Care,Pinecrest,87.95,True
+P0016591,S00450,Sports & Fitness,Yoga,Northline,65.69,True
+P0016608,S00206,Accessories,Travel,Pinecrest,38.98,True
+P0016620,S00047,Electronics,Smart Home,Silverleaf,86.24,True
+P0016630,S00013,,Shoes,Pinecrest,52.87,True
+P0016706,S00026,Books & Media,Music,Northline,16.4,True
+P0016715,S00091,Accessories,Phone Accessories,Westfield,16.29,True
+P0016716,S00012,Electronics,Smart Home,Oakridge,170.58,True
+P0016727,S00200,Books & Media,Books,Westfield,14.28,True
+P0016730,S00746,Grocery,Beverages,Cedar,8.29,True
+P0016738,S00046,Toys & Games,Learning Toys,Clearwater,35.62,True
+P0016770,S00022,Books & Media,Music,Pinecrest,39.65,True
+P0016772,S00036,Home & Kitchen,Bedding,Northline,29.7,True
+P0016773,S00773,Home & Kitchen,Kitchenware,Everwell,93.54,True
+P0016774,S00232,Fashion,Shoes,Silverleaf,24.07,True
+P0016793,S00977,Electronics,Smart Home,Pinecrest,92.13,True
+P0016804,S00291,Books & Media,Music,Brighton,3.0,True
+P0016816,S00337,Fashion,Outerwear,Clearwater,32.39,True
+P0016819,S00026,Books & Media,Games,Northline,6.77,True
+P0016821,S00095,Electronics,Computers,Everwell,90.56,True
+P0016832,S00053,Fashion,Bags,Northline,49.64,True
+P0016878,S00004,Fashion,Watches,Northline,51.84,True
+P0016900,S00008,Grocery,Beverages,Silverleaf,6.4,True
+P0016925,S00056,Electronics,Smart Home,Cedar,223.0,True
+P0016936,S00117,Home & Kitchen,Bedding,Luma,73.85,True
+P0016952,S00058,Grocery,Pantry,,18.67,True
+P0016957,S00066,Beauty,Skin Care,Luma,7.87,True
+P0016964,S00123,Electronics,Computers,Northline,170.67,True
+P0016976,S00783,Beauty,Makeup,Everwell,45.03,True
+P0016992,S00383,Sports & Fitness,Yoga,Clearwater,119.06,True
+P0017016,S00002,Grocery,Snacks,Brighton,25.39,True
+P0017040,S00006,Beauty,Hair Care,Clearwater,30.77,True
+P0017052,S00001,Sports & Fitness,Team Sports,Pinecrest,70.04,True
+P0017059,S00074,Toys & Games,Action Figures,Silverleaf,87.83,True
+P0017063,S00128,Home & Kitchen,Storage,Cedar,50.8,True
+P0017081,S00289,Books & Media,Games,Everwell,43.61,True
+P0017092,S00104,Accessories,Wallets,Luma,32.77,True
+P0017098,S00076,Fashion,Bags,Cedar,76.79,True
+P0017101,S00313,Toys & Games,Action Figures,Northline,36.79,True
+P0017120,S00010,Home & Kitchen,Kitchenware,Northline,82.58,True
+P0017138,S00016,,Smart Home,Northline,45.29,True
+P0017165,S00005,Grocery,Pantry,Brighton,17.11,True
+P0017168,S00001,Sports & Fitness,Fitness Equipment,Oakridge,194.6,True
+P0017208,S00330,Sports & Fitness,Fitness Equipment,Luma,35.4,True
+P0017211,S00412,Accessories,Jewelry,Northline,25.54,True
+P0017213,S00007,Books & Media,Games,Everwell,7.14,True
+P0017237,S00001,Sports & Fitness,Yoga,Brighton,91.94,True
+P0017249,S00027,Accessories,Jewelry,Cedar,30.07,True
+P0017252,S00942,Home & Kitchen,Bedding,Brighton,66.76,True
+P0017256,S00879,Books & Media,Games,Cedar,84.94,True
+P0017278,S00138,Beauty,Makeup,Everwell,27.36,True
+P0017304,S00007,Books & Media,Books,Clearwater,21.09,True
+P0017323,S00009,Fashion,Shoes,Westfield,46.16,True
+P0017324,S00007,Books & Media,Music,Brighton,53.08,True
+P0017334,S00427,Grocery,Beverages,Brighton,26.49,False
+P0017338,S00004,Fashion,Clothing,Northline,49.56,True
+P0017383,S00711,Electronics,Accessories,Brighton,96.34,True
+P0017384,S00003,Home & Kitchen,Bedding,Westfield,36.9,True
+P0017385,S00012,Electronics,Audio,Oakridge,185.53,True
+P0017400,S00047,Electronics,Audio,Cedar,101.28,True
+P0017410,S00052,Sports & Fitness,Yoga,Pinecrest,140.39,True
+P0017413,S00314,Electronics,Smart Home,Everwell,206.21,True
+P0017419,S00443,Beauty,Makeup,Clearwater,24.02,True
+P0017439,S00294,Accessories,Phone Accessories,Silverleaf,54.15,True
+P0017504,S00303,Home & Kitchen,Kitchenware,Westfield,26.81,True
+P0017508,S00016,Electronics,Computers,Pinecrest,46.32,True
+P0017517,S00234,Sports & Fitness,Outdoor,Cedar,107.31,True
+P0017529,S00021,Toys & Games,Board Games,,33.91,True
+P0017531,S00106,Home & Kitchen,Storage,Silverleaf,110.8,True
+P0017576,S00167,Home & Kitchen,Furniture,Silverleaf,93.81,False
+P0017593,S00009,Fashion,Clothing,Northline,167.95,True
+P0017613,S00381,Fashion,Clothing,Northline,120.14,True
+P0017628,S00014,Accessories,Wallets,Silverleaf,47.38,True
+P0017637,S00029,Accessories,Phone Accessories,Clearwater,34.32,True
+P0017660,S00003,Home & Kitchen,Kitchenware,Pinecrest,45.78,False
+P0017664,S00002,Grocery,Pantry,Brighton,17.8,True
+P0017695,S00118,Books & Media,Games,Silverleaf,41.54,True
+P0017703,S01069,Grocery,Household,Silverleaf,29.64,True
+P0017707,S00060,Home & Kitchen,Storage,Pinecrest,145.06,False
+P0017734,S00020,Accessories,Jewelry,Westfield,10.62,True
+P0017797,S00002,Grocery,Snacks,Brighton,7.16,False
+P0017853,S00699,Fashion,Clothing,Northline,79.63,True
+P0017871,S00190,Beauty,Skin Care,Westfield,16.11,True
+P0017888,S00821,Accessories,Travel,Pinecrest,25.03,False
+P0017902,S00023,Sports & Fitness,Team Sports,Clearwater,159.6,True
+P0017906,S00927,Home & Kitchen,Kitchenware,Silverleaf,90.3,True
+P0017943,S00071,Beauty,Skin Care,Northline,19.92,False
+P0017970,S00014,Accessories,Phone Accessories,Everwell,34.58,True
+P0017978,S00004,Fashion,Bags,Northline,45.56,True
+P0017982,S00072,Accessories,Jewelry,Cedar,34.01,True
+P0018002,S00006,Beauty,Skin Care,Westfield,13.36,True
+P0018011,S00020,Accessories,Jewelry,Cedar,17.15,True
+P0018021,S00127,Home & Kitchen,Storage,Westfield,25.88,True
+P0018023,S00112,Grocery,Snacks,Westfield,21.33,True
+P0018078,S00076,Fashion,Clothing,Northline,48.37,True
+P0018080,S00039,Electronics,Audio,Oakridge,166.06,True
+P0018088,S00001,Sports & Fitness,Outdoor,Cedar,58.8,True
+P0018133,S00037,Grocery,Beverages,Silverleaf,10.85,True
+P0018138,S00128,Home & Kitchen,Storage,Northline,70.01,True
+P0018148,S00875,Sports & Fitness,Outdoor,Brighton,38.39,True
+P0018178,S00003,Home & Kitchen,Kitchenware,Silverleaf,68.14,True
+P0018187,S00004,Fashion,Outerwear,Silverleaf,218.51,True
+P0018195,S00002,Grocery,Household,Westfield,23.29,True
+P0018196,S00070,Fashion,Watches,Clearwater,19.78,True
+P0018245,S00147,Toys & Games,Action Figures,Clearwater,42.89,True
+P0018267,S00048,Home & Kitchen,Decor,Pinecrest,85.35,False
+P0018281,S00969,Accessories,Jewelry,Brighton,75.22,False
+P0018317,S00003,Home & Kitchen,Kitchenware,Westfield,48.58,True
+P0018331,S00004,Fashion,Outerwear,Silverleaf,108.9,True
+P0018338,S00118,Books & Media,Games,Everwell,56.67,True
+P0018366,S00038,Sports & Fitness,Team Sports,Westfield,35.61,True
+P0018387,S00001,Sports & Fitness,Team Sports,Clearwater,26.17,True
+P0018391,S00013,Fashion,Clothing,Oakridge,115.57,True
+P0018397,S00025,Home & Kitchen,Storage,Oakridge,228.18,True
+P0018408,S00012,Electronics,Audio,Northline,127.61,True
+P0018422,S00012,Electronics,Computers,Everwell,113.56,True
+P0018431,S00007,Books & Media,Music,Silverleaf,25.15,True
+P0018454,S00001,Sports & Fitness,Team Sports,Cedar,32.24,True
+P0018464,S00001,Sports & Fitness,Yoga,Brighton,109.85,True
+P0018476,S00149,Toys & Games,Action Figures,Everwell,53.78,False
+P0018512,S00007,Books & Media,Music,Silverleaf,10.65,True
+P0018514,S00001,Sports & Fitness,Outdoor,Luma,118.88,True
+P0018527,S00578,Books & Media,Books,Northline,7.87,True
+P0018536,S00244,Toys & Games,Action Figures,Clearwater,17.15,True
+P0018562,S00018,Toys & Games,Learning Toys,Silverleaf,26.23,True
+P0018569,S00546,Grocery,Snacks,Pinecrest,6.99,True
+P0018571,S00083,Home & Kitchen,Kitchenware,Clearwater,38.86,True
+P0018614,S00206,Accessories,Phone Accessories,Silverleaf,23.02,True
+P0018626,S00001,Sports & Fitness,Outdoor,Pinecrest,56.53,True
+P0018643,S00766,Books & Media,Games,Oakridge,13.84,True
+P0018644,S00018,,Learning Toys,Brighton,33.13,True
+P0018645,S00113,Toys & Games,Board Games,Brighton,25.17,True
+P0018649,S00010,Home & Kitchen,Kitchenware,Brighton,43.62,True
+P0018674,S00225,Fashion,Outerwear,Luma,17.1,True
+P0018689,S00044,Toys & Games,Action Figures,Everwell,26.17,True
+P0018711,S00052,Sports & Fitness,Team Sports,Luma,35.35,False
+P0018731,S00211,Beauty,Hair Care,Everwell,13.05,True
+P0018743,S00071,Beauty,Skin Care,Northline,54.91,True
+P0018793,S00036,Home & Kitchen,Decor,Pinecrest,77.75,True
+P0018813,S00026,Books & Media,Books,Pinecrest,14.0,True
+P0018814,S00394,Accessories,Travel,Cedar,20.1,True
+P0018843,S00002,Grocery,Beverages,Cedar,32.76,True
+P0018848,S00008,Grocery,Snacks,Oakridge,33.43,True
+P0018890,S00190,Beauty,Personal Care,Pinecrest,52.57,True
+P0018911,S00028,Fashion,Bags,Everwell,22.67,True
+P0018961,S00193,Sports & Fitness,Team Sports,Westfield,21.03,True
+P0018965,S00004,Fashion,Bags,Brighton,76.45,True
+P0018980,S00127,Home & Kitchen,Bedding,Clearwater,129.54,True
+P0018982,S00060,Home & Kitchen,Bedding,Westfield,49.18,True
+P0018984,S00750,Books & Media,Games,Everwell,13.51,True
+P0019039,S00013,Fashion,Outerwear,Cedar,46.46,False
+P0019055,S00067,Accessories,Phone Accessories,Westfield,26.67,True
+P0019073,S00015,Electronics,Audio,Oakridge,45.82,True
+P0019100,S00068,Fashion,Shoes,Luma,72.14,True
+P0019121,S00017,Beauty,Makeup,Luma,26.9,False
+P0019157,S00027,Accessories,Wallets,Luma,21.88,True
+P0019161,S00398,Books & Media,Music,Luma,19.27,True
+P0019221,S00043,Beauty,Skin Care,Clearwater,34.09,True
+P0019241,S00071,Beauty,Hair Care,Silverleaf,36.33,True
+P0019254,S00020,Accessories,Jewelry,Luma,23.23,True
+P0019258,S00139,Electronics,Smart Home,Silverleaf,204.08,True
+P0019272,S00485,Grocery,Household,Cedar,18.54,False
+P0019287,S00044,Toys & Games,Action Figures,Clearwater,94.13,True
+P0019318,S00084,Fashion,Shoes,Brighton,23.19,True
+P0019344,S00015,Electronics,Computers,Pinecrest,365.93,False
+P0019347,S00175,Electronics,Computers,Everwell,101.82,True
+P0019354,S00024,Electronics,Cameras,Pinecrest,50.56,True
+P0019383,S00001,Sports & Fitness,Outdoor,Cedar,59.24,True
+P0019385,S00170,Accessories,Phone Accessories,Northline,16.24,True
+P0019404,S00001,Sports & Fitness,Team Sports,Luma,17.04,True
+P0019423,S00034,Toys & Games,Board Games,Brighton,54.18,True
+P0019425,S00010,Home & Kitchen,Bedding,Silverleaf,92.01,True
+P0019443,S00023,Sports & Fitness,Outdoor,Brighton,23.26,True
+P0019477,S00407,Beauty,Makeup,Everwell,29.94,True
+P0019498,S00010,Home & Kitchen,Storage,Northline,87.15,True
+P0019516,S00003,Home & Kitchen,Kitchenware,Westfield,51.71,True
+P0019594,S00473,Books & Media,Music,Brighton,53.4,True
+P0019603,S00016,Electronics,Computers,Cedar,65.42,True
+P0019653,S00159,Home & Kitchen,Furniture,Silverleaf,93.07,True
+P0019683,S00081,Beauty,Skin Care,Pinecrest,63.45,True
+P0019699,S00055,Books & Media,Games,Luma,22.29,True
+P0019771,S00044,Toys & Games,Action Figures,Northline,28.13,True
+P0019812,S00001,Sports & Fitness,Yoga,Everwell,20.19,True
+P0019816,S00706,Sports & Fitness,Team Sports,Pinecrest,51.5,True
+P0019842,S00013,Fashion,Clothing,Northline,14.21,True
+P0019910,S00015,Electronics,Audio,Brighton,151.82,True
+P0019933,S00815,Electronics,Smart Home,Northline,157.54,True
+P0019938,S00102,Grocery,Beverages,Oakridge,18.7,True
+P0019958,S00013,Fashion,Shoes,Silverleaf,20.34,True
+P0019959,S01143,Toys & Games,Board Games,Northline,23.53,True
+P0019969,S00043,Beauty,Makeup,Silverleaf,86.82,True
+P0019991,S00063,Books & Media,Books,Cedar,7.12,True
+P0020050,S00012,Electronics,Smart Home,Westfield,92.03,True
+P0020075,S00100,Books & Media,Books,Luma,15.12,True
+P0020092,S00046,Toys & Games,Action Figures,Pinecrest,69.1,True
+P0020126,S00002,Grocery,Household,Brighton,34.76,True
+P0020154,S00225,Fashion,Shoes,Northline,117.62,True
+P0020160,S00027,Accessories,Travel,Luma,14.65,True
+P0020209,S00005,Grocery,Beverages,Westfield,15.2,True
+P0020238,S00026,Books & Media,Music,Clearwater,14.06,True
+P0020245,S00007,Books & Media,Books,Clearwater,20.3,True
+P0020275,S00003,Home & Kitchen,Kitchenware,Clearwater,68.88,True
+P0020334,S00096,Electronics,Accessories,Pinecrest,28.61,True
+P0020351,S00057,Beauty,Skin Care,Pinecrest,47.14,True
+P0020352,S00006,Beauty,Personal Care,Cedar,16.05,True
+P0020362,S00009,Fashion,Bags,Clearwater,75.34,True
+P0020370,S00169,Home & Kitchen,Kitchenware,Westfield,216.65,True
+P0020398,S00049,Sports & Fitness,Outdoor,Brighton,70.3,True
+P0020443,S00011,Fashion,Watches,Oakridge,52.5,True
+P0020451,S00041,Books & Media,Music,Silverleaf,29.12,True
+P0020468,S00114,Toys & Games,Action Figures,Oakridge,73.22,True
+P0020498,S00061,Grocery,Beverages,Oakridge,68.54,True
+P0020520,S00933,Sports & Fitness,Yoga,Westfield,94.14,True
+P0020522,S00001,Sports & Fitness,Yoga,Brighton,33.54,True
+P0020547,S00386,Grocery,Beverages,Northline,18.93,True
+P0020565,S00390,Beauty,Skin Care,Pinecrest,16.69,True
+P0020570,S00777,Accessories,Jewelry,Westfield,29.34,True
+P0020577,S00033,Fashion,Clothing,Clearwater,152.92,True
+P0020582,S00203,Accessories,Jewelry,Pinecrest,27.56,False
+P0020585,S00242,Home & Kitchen,Bedding,Brighton,62.6,False
+P0020586,S00756,Toys & Games,Board Games,Oakridge,40.31,True
+P0020592,S00007,Books & Media,Books,Northline,11.93,True
+P0020613,S00069,Electronics,Cameras,Luma,234.58,True
+P0020625,S00322,Beauty,Skin Care,Pinecrest,62.43,True
+P0020637,S00437,Fashion,Bags,Cedar,25.96,True
+P0020650,S00036,Home & Kitchen,Decor,Cedar,38.66,False
+P0020652,S00300,Accessories,Phone Accessories,Luma,57.16,True
+P0020659,S00179,Sports & Fitness,Outdoor,Everwell,25.46,True
+P0020661,S00005,Grocery,Beverages,Luma,16.62,True
+P0020668,S00447,Grocery,Snacks,Westfield,38.59,True
+P0020676,S00454,Fashion,Watches,Silverleaf,24.15,True
+P0020700,S00005,Grocery,Snacks,Cedar,7.59,True
+P0020711,S00036,Home & Kitchen,Furniture,Brighton,107.42,True
+P0020722,S00002,Grocery,Beverages,Westfield,18.35,True
+P0020733,S01036,Toys & Games,Board Games,Everwell,49.68,True
+P0020735,S00079,Grocery,Pantry,Northline,14.77,True
+P0020740,S00005,Grocery,Household,Northline,8.72,True
+P0020774,S00059,Books & Media,Music,Pinecrest,19.48,True
+P0020778,S00002,Grocery,Beverages,Westfield,17.74,True
+P0020802,S00024,Electronics,Smart Home,Oakridge,83.84,True
+P0020811,S00767,Grocery,Household,Silverleaf,9.84,True
+P0020836,S00022,Books & Media,Music,Westfield,15.96,True
+P0020865,S00001,Sports & Fitness,Outdoor,Everwell,110.3,True
+P0020888,S00004,Fashion,Shoes,Cedar,9.48,True
+P0020896,S00032,Grocery,Snacks,Clearwater,6.06,True
+P0020904,S00036,Home & Kitchen,Storage,Westfield,137.1,True
+P0020908,S00194,Fashion,Clothing,Westfield,51.33,True
+P0020959,S00115,Beauty,Hair Care,Cedar,32.05,True
+P0020992,S00007,Books & Media,Games,Silverleaf,20.05,True
+P0021025,S00117,Home & Kitchen,Bedding,Silverleaf,30.38,True
+P0021033,S00013,Fashion,Outerwear,Silverleaf,71.5,True
+P0021035,S00005,Grocery,Snacks,Cedar,36.52,True
+P0021054,S00423,Accessories,Wallets,Brighton,12.65,True
+P0021095,S00268,Sports & Fitness,Yoga,Pinecrest,72.13,True
+P0021110,S00727,Fashion,Outerwear,Oakridge,96.57,True
+P0021111,S00697,Home & Kitchen,Furniture,Pinecrest,48.2,True
+P0021115,S00382,Home & Kitchen,Furniture,Northline,23.65,True
+P0021125,S00001,Sports & Fitness,Yoga,Brighton,180.37,True
+P0021132,S00041,Books & Media,Books,Everwell,9.69,True
+P0021136,S00127,Home & Kitchen,Decor,Cedar,46.72,True
+P0021146,S00049,Sports & Fitness,Yoga,Northline,69.23,True
+P0021150,S00011,Fashion,Outerwear,Clearwater,7.72,True
+P0021156,S00001,Sports & Fitness,Outdoor,Pinecrest,37.43,True
+P0021169,S00016,Electronics,Cameras,Luma,246.68,True
+P0021204,S00036,Home & Kitchen,Storage,Westfield,79.2,True
+P0021209,S00020,Accessories,Wallets,Clearwater,70.02,True
+P0021215,S00425,Toys & Games,Learning Toys,Northline,87.88,True
+P0021236,S00029,Accessories,Wallets,Westfield,16.84,True
+P0021251,S00239,Electronics,Cameras,Pinecrest,47.43,True
+P0021269,S00028,Fashion,Clothing,,93.64,True
+P0021311,S00053,Fashion,Bags,Silverleaf,48.11,True
+P0021321,S00049,Sports & Fitness,Yoga,Cedar,82.99,True
+P0021333,S00052,Sports & Fitness,Yoga,Oakridge,98.82,True
+P0021343,S00012,Electronics,Smart Home,Cedar,93.38,True
+P0021352,S00045,Grocery,Pantry,Everwell,69.64,True
+P0021396,S00018,Toys & Games,Learning Toys,Westfield,15.08,True
+P0021400,S00094,Books & Media,Games,Cedar,15.72,True
+P0021401,S00014,Accessories,Jewelry,Everwell,29.13,True
+P0021412,S00024,Electronics,Computers,Everwell,69.76,True
+P0021451,S00078,Home & Kitchen,Decor,Cedar,77.0,True
+P0021481,S00301,Grocery,Beverages,Luma,19.35,True
+P0021502,S00060,Home & Kitchen,Furniture,Luma,96.01,True
+P0021535,S00077,Books & Media,Music,Luma,19.67,True
+P0021538,S00056,Electronics,Audio,Everwell,103.26,True
+P0021583,S00030,Books & Media,Music,Westfield,92.92,True
+P0021588,S00026,Books & Media,Books,Brighton,28.73,True
+P0021591,S00030,Books & Media,Music,Oakridge,23.89,True
+P0021601,S00029,Accessories,Travel,Brighton,44.89,True
+P0021613,S00275,Sports & Fitness,Team Sports,Northline,60.47,True
+P0021633,S01071,Beauty,Skin Care,Silverleaf,23.03,True
+P0021659,S00385,Grocery,Household,Clearwater,15.01,True
+P0021699,S00164,Grocery,Beverages,Clearwater,8.18,True
+P0021708,S00007,Books & Media,Music,Silverleaf,44.13,True
+P0021723,S00012,Electronics,Audio,Clearwater,136.61,False
+P0021730,S00487,Beauty,Skin Care,Silverleaf,68.86,True
+P0021742,S00001,Sports & Fitness,Outdoor,Clearwater,90.05,True
+P0021750,S00001,Sports & Fitness,Team Sports,Everwell,54.9,True
+P0021754,S00002,Grocery,Snacks,Cedar,24.59,True
+P0021787,S00081,Beauty,Personal Care,Northline,19.16,True
+P0021828,S01011,Grocery,Pantry,Silverleaf,15.54,True
+P0021851,S00003,Home & Kitchen,Decor,Cedar,124.07,True
+P0021856,S00883,Grocery,Snacks,Brighton,27.77,True
+P0021895,S00338,Electronics,Cameras,Brighton,102.88,True
+P0021898,S00041,Books & Media,Games,Northline,11.92,True
+P0021908,S00023,Sports & Fitness,Yoga,Everwell,20.08,False
+P0021915,S00172,Sports & Fitness,Team Sports,Brighton,63.89,True
+P0021922,S00240,Accessories,Phone Accessories,Oakridge,14.55,True
+P0021930,S00024,Electronics,Accessories,Westfield,100.74,True
+P0021937,S00062,Sports & Fitness,Team Sports,Northline,43.0,True
+P0021944,S00103,Electronics,Cameras,Westfield,452.23,True
+P0021948,S00070,Fashion,Outerwear,Northline,44.12,True
+P0021965,S00067,Accessories,Jewelry,Westfield,49.67,True
+P0021984,S00005,Grocery,,Westfield,5.76,True
+P0021989,S00283,Accessories,Wallets,Brighton,27.45,True
+P0022014,S00019,Fashion,Shoes,Pinecrest,55.08,True
+P0022041,S00674,Electronics,Smart Home,Cedar,89.23,True
+P0022060,S00044,Toys & Games,Action Figures,Cedar,16.93,True
+P0022119,S00044,Toys & Games,Board Games,Oakridge,49.4,True
+P0022142,S00367,Toys & Games,Learning Toys,Oakridge,23.59,True
+P0022160,S00065,Electronics,Computers,Oakridge,99.53,True
+P0022181,S00501,Beauty,Makeup,Silverleaf,9.63,True
+P0022182,S00054,Sports & Fitness,Fitness Equipment,Everwell,85.81,True
+P0022199,S00037,Grocery,Household,Clearwater,21.06,False
+P0022206,S00426,Home & Kitchen,Furniture,Oakridge,117.56,True
+P0022241,S00408,Toys & Games,Action Figures,Northline,69.47,True
+P0022270,S00006,Beauty,Hair Care,Clearwater,11.8,False
+P0022276,S00641,Home & Kitchen,Decor,Luma,92.14,True
+P0022301,S00088,Toys & Games,Action Figures,Cedar,27.96,True
+P0022302,S00021,Toys & Games,Action Figures,Pinecrest,21.58,True
+P0022327,S00024,Electronics,Audio,Cedar,93.68,True
+P0022329,S00036,Home & Kitchen,Furniture,Luma,133.1,True
+P0022348,S00573,Sports & Fitness,Yoga,Westfield,14.42,True
+P0022366,S00119,Electronics,Accessories,Northline,122.46,True
+P0022383,S00025,Home & Kitchen,Furniture,Northline,229.1,True
+P0022384,S00832,Fashion,Clothing,Cedar,116.77,True
+P0022392,S00316,Beauty,Personal Care,Northline,50.65,True
+P0022394,S00004,Fashion,Bags,Oakridge,69.74,True
+P0022416,S00131,Accessories,Jewelry,Silverleaf,50.62,True
+P0022418,S00973,Accessories,Travel,Everwell,67.48,False
+P0022424,S00175,Electronics,Cameras,Cedar,55.92,False
+P0022479,S00040,Accessories,Travel,,26.29,True
+P0022480,S00793,Accessories,Wallets,Cedar,33.59,True
+P0022489,S00043,Beauty,Hair Care,Cedar,58.28,True
+P0022538,S00175,Electronics,Accessories,Silverleaf,206.68,True
+P0022615,S00018,Toys & Games,Action Figures,Clearwater,20.38,True
+P0022625,S00025,Home & Kitchen,Bedding,Everwell,42.37,True
+P0022646,S00314,Electronics,Accessories,Everwell,68.56,True
+P0022660,S00051,Toys & Games,Action Figures,Silverleaf,26.77,True
+P0022661,S00002,Grocery,Household,Cedar,16.43,True
+P0022665,S00026,Books & Media,Music,,29.82,True
+P0022724,S00003,Home & Kitchen,Decor,Everwell,100.88,True
+P0022808,S00001,Sports & Fitness,Outdoor,Luma,39.27,True
+P0022823,S00041,Books & Media,Books,Brighton,21.76,True
+P0022841,S00324,Sports & Fitness,Yoga,Silverleaf,31.2,True
+P0022866,S00110,Electronics,Smart Home,Northline,85.59,True
+P0022905,S00049,Sports & Fitness,Team Sports,Clearwater,41.36,True
+P0022908,S00674,Electronics,Accessories,Cedar,55.91,True
+P0022915,S00108,Books & Media,Music,Cedar,31.31,True
+P0022968,S00039,Electronics,Computers,Oakridge,144.75,True
+P0022973,S00035,Beauty,Makeup,Pinecrest,14.18,True
+P0022994,S00051,Toys & Games,Board Games,Silverleaf,37.09,True
+P0022999,S00019,Fashion,Bags,Westfield,100.9,True
+P0023004,S00071,Beauty,Skin Care,Everwell,28.19,True
+P0023037,S00374,Books & Media,Games,Cedar,10.49,True
+P0023066,S00372,Home & Kitchen,Bedding,Cedar,51.36,True
+P0023086,S00111,Accessories,Jewelry,,62.79,True
+P0023089,S00003,Home & Kitchen,Kitchenware,Everwell,46.36,True
+P0023117,S00076,Fashion,Watches,Silverleaf,13.77,True
+P0023136,S00013,Fashion,Outerwear,Everwell,46.39,True
+P0023154,S00033,Fashion,Outerwear,Silverleaf,62.25,True
+P0023174,S00034,Toys & Games,Action Figures,Luma,12.76,True
+P0023216,S00146,Fashion,Outerwear,Cedar,142.35,True
+P0023221,S00672,Toys & Games,Board Games,Pinecrest,17.13,True
+P0023242,S00015,Electronics,Accessories,Pinecrest,48.24,True
+P0023263,S00031,Accessories,Travel,Northline,69.63,True
+P0023277,S00421,Sports & Fitness,Yoga,Luma,49.37,True
+P0023304,S00097,Grocery,Household,Oakridge,19.43,True
+P0023310,S01050,Accessories,Jewelry,Silverleaf,11.05,True
+P0023312,S00108,Books & Media,Books,Brighton,24.5,True
+P0023314,S00322,Beauty,Skin Care,Cedar,28.81,True
+P0023323,S00144,Home & Kitchen,Decor,Everwell,41.19,False
+P0023326,S00644,Accessories,Jewelry,Luma,23.14,True
+P0023327,S00124,Fashion,Shoes,Pinecrest,61.02,True
+P0023354,S00586,Books & Media,Books,Pinecrest,20.9,True
+P0023367,S00038,,Outdoor,Northline,23.44,True
+P0023371,S00803,Grocery,Beverages,Northline,14.87,True
+P0023385,S00008,Grocery,Pantry,Clearwater,8.37,True
+P0023389,S00006,Beauty,Makeup,Brighton,59.84,True
+P0023392,S00106,Home & Kitchen,Furniture,Northline,44.86,True
+P0023422,S00003,,Kitchenware,Northline,149.25,True
+P0023448,S00157,Beauty,Hair Care,Everwell,27.83,True
+P0023451,S00065,Electronics,Audio,Westfield,112.11,True
+P0023464,S00111,Accessories,Phone Accessories,Luma,59.18,True
+P0023472,S00015,Electronics,Computers,Luma,454.08,True
+P0023477,S00036,Home & Kitchen,Furniture,Clearwater,83.47,True
+P0023484,S00003,Home & Kitchen,Bedding,Clearwater,53.66,True
+P0023488,S00031,Accessories,Travel,Clearwater,54.81,True
+P0023552,S00489,Electronics,Smart Home,Luma,291.22,True
+P0023557,S00129,Sports & Fitness,Yoga,Oakridge,170.42,True
+P0023594,S00018,Toys & Games,Board Games,Oakridge,28.9,True
+P0023606,S00422,Accessories,Wallets,Pinecrest,82.21,False
+P0023617,S00326,Electronics,Accessories,Oakridge,75.06,True
+P0023622,S01008,Home & Kitchen,Kitchenware,Westfield,24.63,True
+P0023643,S00116,Books & Media,Music,Oakridge,20.2,True
+P0023648,S00011,Fashion,Watches,Brighton,52.84,True
+P0023678,S00013,Fashion,Bags,Luma,24.19,True
+P0023699,S00091,Accessories,Travel,Brighton,18.46,True
+P0023714,S00411,Toys & Games,Learning Toys,Everwell,25.75,True
+P0023735,S00452,Sports & Fitness,Outdoor,Northline,15.66,True
+P0023762,S00043,Beauty,Hair Care,Brighton,35.49,False
+P0023764,S01019,Books & Media,Music,Everwell,14.48,True
+P0023767,S00417,Accessories,Jewelry,Silverleaf,26.39,True
+P0023787,S00117,Home & Kitchen,Decor,Luma,101.85,True
+P0023828,S00148,Grocery,Pantry,Brighton,6.31,True
+P0023847,S00121,Home & Kitchen,,Oakridge,17.85,False
+P0023857,S00274,Books & Media,Games,Westfield,16.94,True
+P0023896,S00707,Books & Media,Books,Oakridge,18.84,True
+P0023915,S00152,Toys & Games,Action Figures,Cedar,12.11,True
+P0023955,S00068,Fashion,Shoes,Oakridge,27.17,True
+P0023977,S00012,Electronics,Audio,Pinecrest,210.37,True
+P0023996,S00134,Electronics,Computers,Everwell,125.69,True
+P0024022,S00004,Fashion,Watches,Pinecrest,150.7,True
+P0024023,S00089,Accessories,Phone Accessories,Clearwater,58.63,True
+P0024065,S00047,Electronics,Audio,Cedar,111.62,True
+P0024071,S00006,Beauty,Personal Care,Westfield,22.74,True
+P0024085,S00089,Accessories,Phone Accessories,Westfield,48.57,True
+P0024094,S00645,Sports & Fitness,Team Sports,Cedar,29.73,False
+P0024101,S00154,Home & Kitchen,Kitchenware,Northline,46.12,True
+P0024121,S00220,Toys & Games,Board Games,Clearwater,76.38,True
+P0024123,S00017,Beauty,Personal Care,Everwell,17.22,False
+P0024129,S00001,Sports & Fitness,Fitness Equipment,Oakridge,78.25,False
+P0024162,S00045,Grocery,Snacks,Oakridge,4.46,True
+P0024164,S00383,Sports & Fitness,Team Sports,Luma,33.63,True
+P0024170,S00002,Grocery,Pantry,Oakridge,7.9,True
+P0024178,S00123,Electronics,Accessories,Everwell,48.98,True
+P0024185,S00056,Electronics,Smart Home,Pinecrest,50.83,True
+P0024241,S00024,Electronics,Accessories,Everwell,197.93,True
+P0024248,S00002,Grocery,Snacks,Pinecrest,20.8,True
+P0024298,S00010,Home & Kitchen,Furniture,Cedar,52.6,True
+P0024318,S00010,Home & Kitchen,Kitchenware,Cedar,67.59,True
+P0024343,S00002,Grocery,Pantry,Everwell,32.99,True
+P0024363,S01022,Toys & Games,Board Games,Oakridge,53.5,True
+P0024382,S00063,Books & Media,Music,Brighton,7.5,True
+P0024385,S00003,Home & Kitchen,Bedding,Westfield,72.84,False
+P0024391,S00007,Books & Media,Books,Silverleaf,28.29,True
+P0024392,S00062,Sports & Fitness,Yoga,Oakridge,84.91,True
+P0024403,S00271,Beauty,Hair Care,Everwell,8.39,True
+P0024419,S00030,Books & Media,Books,Oakridge,14.9,True
+P0024425,S00193,Sports & Fitness,Yoga,Pinecrest,13.61,True
+P0024427,S00001,Sports & Fitness,Fitness Equipment,Oakridge,61.6,True
+P0024451,S00004,Fashion,Bags,Luma,25.43,True
+P0024460,S00385,Grocery,Pantry,Cedar,44.52,True
+P0024464,S00008,Grocery,Snacks,Oakridge,46.23,True
+P0024481,S00019,Fashion,Clothing,Silverleaf,35.5,True
+P0024538,S00272,Sports & Fitness,Yoga,Brighton,62.95,False
+P0024575,S00054,Sports & Fitness,Outdoor,Pinecrest,88.99,True
+P0024578,S00017,Beauty,Hair Care,Oakridge,31.21,True
+P0024590,S00215,Grocery,Beverages,Clearwater,18.27,True
+P0024592,S00042,Home & Kitchen,Kitchenware,Everwell,56.9,False
+P0024597,S00007,Books & Media,Music,Clearwater,8.6,True
+P0024622,S00102,Grocery,Household,Pinecrest,32.25,True
+P0024643,S00954,Books & Media,Music,Pinecrest,31.54,True
+P0024648,S00040,Accessories,Phone Accessories,Oakridge,31.1,False
+P0024666,S00031,Accessories,Travel,Brighton,30.57,True
+P0024682,S00224,Home & Kitchen,Furniture,Pinecrest,48.89,True
+P0024689,S00187,Toys & Games,Learning Toys,Pinecrest,71.77,True
+P0024704,S00122,Beauty,Personal Care,Brighton,35.96,True
+P0024705,S00011,Fashion,Bags,Northline,79.88,True
+P0024708,S00021,Toys & Games,,Everwell,63.09,True
+P0024734,S00241,Electronics,Cameras,Cedar,247.0,True
+P0024738,S00536,Beauty,Makeup,Cedar,30.56,True
+P0024746,S00636,Sports & Fitness,Team Sports,Silverleaf,35.4,True
+P0024767,S00196,Grocery,Snacks,Everwell,6.88,True
+P0024776,S01103,Sports & Fitness,Fitness Equipment,Brighton,91.43,True
+P0024817,S00103,Electronics,Cameras,Silverleaf,104.48,True
+P0024824,S00004,Fashion,Clothing,Westfield,115.57,True
+P0024831,S00020,Accessories,Travel,Northline,19.49,True
+P0024836,S00778,Sports & Fitness,Team Sports,Oakridge,79.78,True
+P0024844,S00016,Electronics,Accessories,Cedar,648.53,True
+P0024893,S00148,Grocery,Pantry,Luma,5.26,True
+P0024916,S00139,Electronics,Cameras,Brighton,129.65,True
+P0024946,S00017,Beauty,Personal Care,Silverleaf,21.87,True
+P0024973,S00027,Accessories,Wallets,Clearwater,51.76,True
+P0024995,S00014,Accessories,Wallets,Brighton,19.18,True
+P0024998,S00046,Toys & Games,Action Figures,Cedar,123.61,True

@@ -1,0 +1,12 @@
+issue,where,rows
+Duplicate rows removed,all tables,1846
+Altered IDs repaired (-R suffix),8 tables,1846
+Order items with no computable revenue,order_items,3690
+Orders with unknown status,orders,1093
+Returns on never-completed orders,returns,1280
+Orders with no customer,orders,1037
+Order items with no product,order_items,1886
+Support tickets with no CSAT score,support_tickets,5523
+Reviews with no rating,reviews,330
+Delivered shipments with no delivered date,shipments,1233
+Dates after the data window set to missing,"returns, reviews",59

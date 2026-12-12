@@ -1,0 +1,468 @@
+customer_id,state,membership_tier,acquisition_channel,preferred_device,signup_date,total_orders,completed_orders,failed_orders,first_order_date,last_order_date,total_order_value,is_buyer,is_repeat_buyer,repeat_eligible,first_order_month,first_order_delivery,order_segment,value_segment
+C0000001,South Dakota,Plus,Paid Search,Mobile App,2025-03-01 17:00:47,16369,14636,1626,2025-01-01 00:00:00,2026-10-31 00:00:00,1271163.01,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000002,Connecticut,Plus,Organic Search,Mobile App,2026-06-02 18:38:17,10341,9282,986,2025-01-01 00:00:00,2026-10-31 00:00:00,817122.85,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000003,Alaska,Standard,Referral,Desktop,2026-03-14 21:48:01,7264,6471,750,2025-01-01 00:00:00,2026-10-31 00:00:00,576471.84,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000004,Virginia,Standard,Organic Search,Desktop,2025-10-21 14:37:56,5591,4958,585,2025-01-01 00:00:00,2026-10-31 00:00:00,444079.83,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000005,Alabama,Standard,Paid Search,Mobile App,2025-10-17 16:29:33,4483,4027,433,2025-01-01 00:00:00,2026-10-31 00:00:00,350386.68,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000006,Wisconsin,Standard,Organic Search,Mobile Web,2026-07-29 09:38:53,3865,3462,377,2025-01-01 00:00:00,2026-10-31 00:00:00,306746.89,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000007,Rhode Island,Plus,Social,Tablet,2025-02-27 11:56:35,3282,2949,318,2025-01-01 00:00:00,2026-10-31 00:00:00,254748.19,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000008,Missouri,Standard,Referral,Mobile Web,2026-04-12 12:56:27,2869,2556,295,2025-01-01 00:00:00,2026-10-31 00:00:00,237607.27,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000009,Mississippi,Standard,Referral,Mobile Web,2025-05-15 18:47:41,2603,2337,252,2025-01-02 00:00:00,2026-10-31 00:00:00,203864.77,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000010,Colorado,Standard,Social,Mobile Web,2025-03-05 00:06:41,2291,2038,235,2025-01-01 00:00:00,2026-10-31 00:00:00,183344.15,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000011,Hawaii,Standard,,Mobile Web,2025-12-19 05:08:47,2121,1883,230,2025-01-01 00:00:00,2026-10-31 00:00:00,162110.3,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000012,Tennessee,Standard,Social,Mobile App,2026-10-15 16:35:32,1855,1682,166,2025-01-01 00:00:00,2026-10-31 00:00:00,155138.58,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000013,New Jersey,Premium,Referral,Desktop,2026-05-08 05:14:24,1736,1553,172,2025-01-01 00:00:00,2026-10-31 00:00:00,136329.06,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000014,Utah,Standard,Organic Search,Mobile App,2026-05-25 04:51:32,1613,1451,152,2025-01-02 00:00:00,2026-10-31 00:00:00,133972.24,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000015,Louisiana,Plus,Social,Desktop,2026-04-25 23:48:54,1526,1376,139,2025-01-01 00:00:00,2026-10-31 00:00:00,126509.27,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000016,Indiana,Plus,Referral,Mobile App,2026-06-10 21:02:54,1413,1260,143,2025-01-01 00:00:00,2026-10-30 00:00:00,107020.93,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000017,Florida,Standard,Paid Search,Desktop,2025-12-10 08:21:57,1344,1211,125,2025-01-01 00:00:00,2026-10-31 00:00:00,104781.87,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000018,Pennsylvania,Standard,Direct,Desktop,2025-03-27 16:59:32,1280,1128,144,2025-01-01 00:00:00,2026-10-31 00:00:00,102694.28,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000019,Colorado,Standard,Organic Search,Desktop,2026-07-16 18:59:51,1170,1040,120,2025-01-01 00:00:00,2026-10-31 00:00:00,90489.13,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000020,Rhode Island,Standard,Direct,Desktop,2025-10-29 07:23:47,1059,937,118,2025-01-01 00:00:00,2026-10-30 00:00:00,79489.73,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000021,Oklahoma,Plus,Referral,Desktop,2025-12-01 17:39:01,1019,908,102,2025-01-01 00:00:00,2026-10-31 00:00:00,81972.42,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000022,Louisiana,Standard,Organic Search,Mobile App,2025-09-06 01:31:59,966,876,85,2025-01-01 00:00:00,2026-10-30 00:00:00,74847.13,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000023,Washington,Premium,Email,Desktop,2025-05-03 03:01:01,943,833,106,2025-01-01 00:00:00,2026-10-31 00:00:00,69423.3,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000024,Connecticut,Plus,Social,Mobile App,2026-09-13 00:08:19,850,766,81,2025-01-01 00:00:00,2026-10-31 00:00:00,69906.96,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000025,Mississippi,Premium,Direct,Mobile Web,2026-06-07 20:50:49,886,792,91,2025-01-01 00:00:00,2026-10-31 00:00:00,64017.48,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000026,Rhode Island,Standard,Direct,Mobile Web,2026-03-07 17:53:54,858,769,86,2025-01-02 00:00:00,2026-10-31 00:00:00,69511.56,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000027,Maryland,Standard,Social,Mobile App,2025-09-27 05:09:54,778,708,68,2025-01-01 00:00:00,2026-10-30 00:00:00,67613.78,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000028,Washington,Premium,Social,Mobile App,2026-07-05 10:15:37,718,660,54,2025-01-01 00:00:00,2026-10-30 00:00:00,58060.6,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000029,Texas,Standard,Social,Desktop,2025-12-31 21:24:35,759,670,85,2025-01-02 00:00:00,2026-10-31 00:00:00,60811.23,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000030,Indiana,Standard,Direct,Desktop,2025-10-24 15:27:30,679,610,62,2025-01-01 00:00:00,2026-10-28 00:00:00,54366.58,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000031,New Hampshire,Standard,Organic Search,Mobile App,2025-10-29 08:34:42,646,579,63,2025-01-01 00:00:00,2026-10-30 00:00:00,53960.52,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000033,Iowa,Plus,Organic Search,Mobile App,2025-03-03 15:20:03,613,545,66,2025-01-01 00:00:00,2026-10-29 00:00:00,47685.08,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000034,Texas,Standard,Email,Mobile Web,2026-01-07 00:24:48,618,560,52,2025-01-02 00:00:00,2026-10-31 00:00:00,51003.92,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000035,Oregon,Plus,Email,Mobile App,2026-08-17 23:57:33,591,532,53,2025-01-01 00:00:00,2026-10-29 00:00:00,51289.85,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000036,Connecticut,Standard,Paid Search,Mobile Web,2025-02-12 16:38:59,517,460,51,2025-01-01 00:00:00,2026-10-31 00:00:00,42340.32,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000037,Arkansas,Standard,Paid Search,Mobile Web,2026-07-29 04:43:30,561,502,58,2025-01-01 00:00:00,2026-10-28 00:00:00,44884.25,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000039,New Jersey,Standard,Affiliate,Desktop,2025-07-05 03:39:13,494,451,42,2025-01-03 00:00:00,2026-10-31 00:00:00,40860.93,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000040,Arkansas,Plus,Affiliate,Mobile App,2026-02-27 14:00:12,512,459,49,2025-01-01 00:00:00,2026-10-29 00:00:00,42673.99,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000041,New York,Plus,Direct,Mobile App,2025-04-21 12:55:05,497,449,45,2025-01-02 00:00:00,2026-10-31 00:00:00,40625.36,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000042,Alabama,Plus,Email,Mobile App,2026-05-23 03:51:24,487,433,49,2025-01-01 00:00:00,2026-10-31 00:00:00,35924.53,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000043,Vermont,Standard,Organic Search,Mobile App,2026-04-14 15:35:48,469,416,50,2025-01-01 00:00:00,2026-10-31 00:00:00,37267.82,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000044,West Virginia,Standard,Organic Search,Mobile App,2025-08-26 04:16:08,453,404,47,2025-01-01 00:00:00,2026-10-24 00:00:00,35593.43,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000045,North Dakota,Premium,Organic Search,Mobile App,2025-02-15 10:31:24,458,408,47,2025-01-02 00:00:00,2026-10-27 00:00:00,34340.07,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000046,Rhode Island,Plus,Paid Search,Mobile Web,2026-10-12 09:31:38,440,389,50,2025-01-02 00:00:00,2026-10-27 00:00:00,34695.01,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000047,Oregon,Standard,Referral,Mobile App,2025-10-26 03:57:29,461,408,49,2025-01-03 00:00:00,2026-10-30 00:00:00,37461.7,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000048,Pennsylvania,Standard,Paid Search,Desktop,2026-08-21 11:57:09,440,401,35,2025-01-01 00:00:00,2026-10-31 00:00:00,37437.64,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000049,Massachusetts,Standard,Referral,Mobile App,2026-03-30 12:40:03,380,339,37,2025-01-02 00:00:00,2026-10-30 00:00:00,32145.24,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000050,Massachusetts,Standard,Direct,Tablet,2026-06-05 17:43:31,407,374,33,2025-01-05 00:00:00,2026-10-31 00:00:00,32914.84,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000051,California,Standard,Organic Search,Mobile App,2026-05-24 08:56:43,365,322,42,2025-01-02 00:00:00,2026-10-29 00:00:00,30213.22,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000053,Maryland,Plus,Paid Search,Desktop,2025-09-01 10:52:30,370,335,32,2025-01-03 00:00:00,2026-10-27 00:00:00,30229.58,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000054,Florida,Plus,Email,Mobile App,2025-11-09 05:40:20,370,335,35,2025-01-02 00:00:00,2026-10-30 00:00:00,27352.09,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000055,Maine,Standard,Referral,Mobile Web,2025-11-30 00:32:27,352,303,45,2025-01-01 00:00:00,2026-10-29 00:00:00,28196.88,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000056,North Carolina,Plus,Affiliate,Mobile App,2025-01-30 07:18:47,335,282,52,2025-01-03 00:00:00,2026-10-30 00:00:00,25128.51,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000057,Nevada,Standard,Email,Desktop,2026-01-01 15:43:11,337,303,31,2025-01-03 00:00:00,2026-10-31 00:00:00,31324.85,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000058,Kentucky,Standard,Referral,Desktop,2025-04-14 05:16:19,326,293,30,2025-01-10 00:00:00,2026-10-30 00:00:00,24946.76,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000059,Delaware,Plus,Social,Mobile Web,2026-05-13 07:38:36,319,286,29,2025-01-01 00:00:00,2026-10-29 00:00:00,24809.1,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000060,Pennsylvania,Standard,Organic Search,Mobile App,2026-04-02 23:02:02,338,305,29,2025-01-01 00:00:00,2026-10-27 00:00:00,30027.29,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000061,District of Columbia,Standard,Paid Search,Mobile App,2026-09-10 04:06:25,276,248,26,2025-01-06 00:00:00,2026-10-30 00:00:00,20403.38,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000062,Wyoming,Plus,Direct,Mobile App,2026-05-14 05:54:04,322,285,36,2025-01-02 00:00:00,2026-10-29 00:00:00,23874.09,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000063,Hawaii,Standard,Email,Mobile App,2025-09-03 06:48:52,296,270,25,2025-01-04 00:00:00,2026-10-30 00:00:00,25626.82,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000065,Arizona,Standard,Direct,Mobile App,2025-10-02 20:36:47,272,242,30,2025-01-02 00:00:00,2026-10-31 00:00:00,21503.72,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000066,District of Columbia,Standard,Organic Search,Mobile App,2025-08-06 23:27:07,298,268,30,2025-01-05 00:00:00,2026-10-31 00:00:00,22849.13,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000067,California,Standard,Paid Search,Tablet,2026-08-29 19:16:56,314,282,30,2025-01-01 00:00:00,2026-10-30 00:00:00,26559.11,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000068,Ohio,Standard,Direct,Mobile App,2025-09-05 20:06:03,277,253,21,2025-01-05 00:00:00,2026-10-28 00:00:00,21136.77,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000071,Nevada,Plus,Social,Desktop,2026-06-17 07:26:15,239,220,17,2025-01-03 00:00:00,2026-10-29 00:00:00,19211.96,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000072,West Virginia,Standard,Direct,Mobile Web,2025-05-07 18:09:07,250,229,21,2025-01-02 00:00:00,2026-10-29 00:00:00,20168.88,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000074,Maryland,Standard,Paid Search,Mobile App,2025-03-28 22:01:10,256,228,27,2025-01-02 00:00:00,2026-10-27 00:00:00,20713.97,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000075,Nebraska,Plus,Organic Search,Desktop,2026-04-05 06:05:38,251,227,21,2025-01-01 00:00:00,2026-10-25 00:00:00,20115.05,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000076,Montana,Standard,Paid Search,Desktop,2025-11-15 05:55:05,257,233,23,2025-01-01 00:00:00,2026-10-31 00:00:00,19851.62,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000078,District of Columbia,Standard,Social,Desktop,2025-06-01 19:15:23,230,204,26,2025-01-06 00:00:00,2026-10-25 00:00:00,18301.72,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000079,Michigan,Standard,Organic Search,Mobile App,2026-01-13 15:36:37,247,214,32,2025-01-03 00:00:00,2026-10-31 00:00:00,19452.67,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000081,New Jersey,Standard,Email,Mobile App,2026-09-22 01:33:16,243,221,22,2025-01-06 00:00:00,2026-10-31 00:00:00,19327.56,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000084,New Jersey,Standard,Affiliate,Mobile App,2026-07-12 01:28:52,220,192,25,2025-01-01 00:00:00,2026-10-30 00:00:00,17926.66,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000085,New Jersey,Premium,Referral,Mobile Web,2026-02-26 07:29:44,205,188,17,2025-01-04 00:00:00,2026-10-31 00:00:00,18880.27,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000086,New Hampshire,Standard,Organic Search,Mobile Web,2026-04-14 11:27:23,218,197,20,2025-01-03 00:00:00,2026-10-24 00:00:00,17093.31,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000087,New Hampshire,Plus,Paid Search,Mobile Web,2025-03-07 01:04:15,212,193,17,2025-01-05 00:00:00,2026-10-29 00:00:00,17888.46,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000088,New York,Standard,Email,Mobile App,2025-07-28 23:21:31,209,191,18,2025-01-07 00:00:00,2026-10-27 00:00:00,19553.61,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000089,Michigan,Standard,Organic Search,Mobile App,2026-05-29 16:30:06,220,195,24,2025-01-01 00:00:00,2026-10-26 00:00:00,17753.53,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000090,Georgia,Standard,Paid Search,Desktop,2026-07-11 18:45:48,215,193,21,2025-01-03 00:00:00,2026-10-27 00:00:00,18082.64,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000091,Nebraska,Plus,Paid Search,Desktop,2025-10-19 03:50:19,194,172,20,2025-01-06 00:00:00,2026-10-31 00:00:00,13034.91,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000092,Vermont,Standard,Organic Search,Mobile App,2026-06-23 09:17:47,203,191,10,2025-01-17 00:00:00,2026-10-30 00:00:00,15751.58,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000093,Wisconsin,Standard,Email,Mobile Web,2026-07-18 02:12:16,175,162,11,2025-01-02 00:00:00,2026-10-26 00:00:00,13367.42,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000094,Iowa,Standard,Social,Mobile App,2025-09-17 05:21:10,229,209,20,2025-01-01 00:00:00,2026-10-27 00:00:00,19402.02,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000095,Texas,Standard,Social,Mobile App,2026-08-24 19:41:41,179,161,18,2025-01-03 00:00:00,2026-10-29 00:00:00,14183.97,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000096,South Carolina,Standard,Referral,Mobile App,2025-07-12 21:23:45,157,134,22,2025-01-03 00:00:00,2026-10-31 00:00:00,11649.1,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000097,Nevada,Standard,Paid Search,Mobile App,2025-06-10 06:20:23,187,174,11,2025-01-03 00:00:00,2026-10-30 00:00:00,18447.4,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000098,New Jersey,Plus,Paid Search,Desktop,2026-04-02 14:08:52,193,168,23,2025-01-01 00:00:00,2026-10-31 00:00:00,15023.76,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000099,Nebraska,Standard,Email,Mobile App,2026-03-02 23:50:52,179,154,24,2025-01-05 00:00:00,2026-10-31 00:00:00,13581.43,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000100,Minnesota,Standard,Direct,Mobile App,2025-04-04 11:51:57,167,149,18,2025-01-05 00:00:00,2026-10-30 00:00:00,13082.78,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000101,Alaska,Plus,Referral,Mobile App,2026-07-12 02:25:16,185,167,18,2025-01-04 00:00:00,2026-10-31 00:00:00,13967.95,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000102,New Mexico,Plus,Social,Mobile App,2025-05-14 00:00:00,171,158,13,2025-01-01 00:00:00,2026-10-28 00:00:00,15707.16,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000103,Mississippi,Standard,Email,Mobile App,2026-06-23 11:27:36,180,160,20,2025-01-01 00:00:00,2026-10-28 00:00:00,13896.88,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000105,Missouri,Standard,Referral,Mobile Web,2026-06-18 02:06:16,183,162,20,2025-01-05 00:00:00,2026-10-28 00:00:00,14551.94,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000106,Kansas,Plus,Affiliate,Desktop,2026-06-11 10:51:28,211,172,37,2025-01-05 00:00:00,2026-10-31 00:00:00,15904.54,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000111,Nevada,Plus,Affiliate,Mobile App,2025-07-05 09:27:53,131,118,13,2025-01-05 00:00:00,2026-10-30 00:00:00,11294.67,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000112,New Hampshire,Standard,Referral,Mobile App,2026-06-07 07:23:07,169,150,18,2025-01-03 00:00:00,2026-10-28 00:00:00,12721.58,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000114,Louisiana,Standard,Direct,Mobile App,2025-11-04 00:21:06,141,127,13,2025-01-05 00:00:00,2026-10-17 00:00:00,12833.81,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000119,Maryland,Standard,Organic Search,Mobile App,2025-06-14 05:26:44,129,116,13,2025-01-05 00:00:00,2026-10-23 00:00:00,9949.75,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000121,Pennsylvania,Standard,Organic Search,Mobile App,2025-10-22 02:26:07,142,129,12,2025-01-08 00:00:00,2026-10-26 00:00:00,11961.49,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000122,Iowa,Standard,Referral,Mobile App,2026-03-24 03:52:40,144,128,16,2025-01-03 00:00:00,2026-10-14 00:00:00,11426.89,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000125,New Hampshire,Premium,Paid Search,Mobile Web,2026-07-27 01:09:52,129,111,18,2025-01-13 00:00:00,2026-10-24 00:00:00,11391.18,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000127,Georgia,Plus,Organic Search,Mobile App,2025-02-22 23:35:36,143,129,14,2025-01-11 00:00:00,2026-10-23 00:00:00,11960.97,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000128,Oklahoma,Standard,Referral,Mobile Web,2026-05-27 18:49:17,122,110,11,2025-01-01 00:00:00,2026-10-28 00:00:00,8083.57,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000129,Missouri,Standard,Social,Mobile App,2026-01-20 09:47:15,132,119,13,2025-01-15 00:00:00,2026-10-27 00:00:00,11571.85,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000134,Utah,Plus,Referral,Desktop,2026-01-10 02:37:48,131,113,18,2025-01-04 00:00:00,2026-10-18 00:00:00,10991.43,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000135,Illinois,Standard,Referral,Mobile Web,2026-06-16 19:07:01,132,116,16,2025-01-22 00:00:00,2026-10-24 00:00:00,9592.12,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000139,Massachusetts,Standard,Organic Search,Desktop,2025-08-21 11:26:49,135,120,13,2025-01-02 00:00:00,2026-10-25 00:00:00,10347.84,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000140,Oregon,Plus,Social,Desktop,2025-10-20 03:56:03,134,123,9,2025-01-05 00:00:00,2026-10-25 00:00:00,12498.46,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000142,Pennsylvania,Plus,Direct,Mobile App,2025-05-24 13:22:17,100,92,8,2025-01-24 00:00:00,2026-10-25 00:00:00,7306.02,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000143,Nebraska,Standard,Affiliate,Mobile App,2025-07-05 00:15:36,118,107,11,2025-01-01 00:00:00,2026-10-31 00:00:00,10982.71,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000144,Vermont,Standard,Paid Search,Desktop,2025-10-01 07:20:09,144,133,11,2025-01-08 00:00:00,2026-10-29 00:00:00,11816.54,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000145,Arizona,Standard,Paid Search,Tablet,2026-10-27 00:00:00,120,104,14,2025-01-04 00:00:00,2026-10-28 00:00:00,10028.23,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000150,Hawaii,Standard,Paid Search,Mobile App,2025-02-09 00:06:31,97,89,7,2025-01-07 00:00:00,2026-10-23 00:00:00,8810.16,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000152,Maine,Plus,Direct,Mobile App,2025-07-08 05:53:59,99,92,6,2025-01-04 00:00:00,2026-10-29 00:00:00,8917.44,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000155,District of Columbia,Standard,Paid Search,Desktop,2025-10-18 13:23:26,128,121,6,2025-01-04 00:00:00,2026-10-29 00:00:00,9996.82,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000156,Texas,Standard,Social,Mobile App,2026-03-19 19:43:53,90,81,9,2025-01-11 00:00:00,2026-10-10 00:00:00,6746.14,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000160,Georgia,Standard,Direct,Mobile App,2026-06-09 10:16:10,113,103,9,2025-01-05 00:00:00,2026-10-28 00:00:00,9101.65,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000161,Connecticut,Standard,Social,Desktop,2026-10-29 09:29:32,90,85,4,2025-01-15 00:00:00,2026-10-29 00:00:00,7000.79,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000162,Nebraska,Standard,Direct,Mobile App,2026-03-21 10:13:05,98,89,8,2025-01-04 00:00:00,2026-10-25 00:00:00,8354.23,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000163,Vermont,Standard,Paid Search,Desktop,2025-10-01 17:53:51,102,97,5,2025-01-04 00:00:00,2026-10-29 00:00:00,7835.75,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000165,Ohio,Standard,Referral,Mobile Web,2025-10-07 14:44:44,95,84,10,2025-01-09 00:00:00,2026-10-24 00:00:00,6910.63,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000166,Iowa,Premium,Email,Desktop,2026-06-29 13:54:40,85,73,12,2025-01-08 00:00:00,2026-10-21 00:00:00,7608.79,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000169,Nebraska,Standard,Referral,Mobile App,2025-08-12 15:23:00,120,103,16,2025-01-04 00:00:00,2026-10-28 00:00:00,9767.95,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000170,Utah,Plus,Organic Search,Mobile App,2025-01-16 04:39:54,101,89,12,2025-01-18 00:00:00,2026-10-19 00:00:00,8123.73,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000174,Missouri,Standard,Social,Desktop,2026-04-29 06:12:06,98,91,7,2025-01-13 00:00:00,2026-09-23 00:00:00,8461.78,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000175,Vermont,Premium,Referral,Mobile App,2026-04-12 03:21:06,109,98,11,2025-01-09 00:00:00,2026-10-28 00:00:00,7356.87,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000179,District of Columbia,Standard,Email,Mobile App,2026-08-26 12:22:54,94,83,11,2025-01-06 00:00:00,2026-10-15 00:00:00,8331.81,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000180,Maine,Standard,Organic Search,Mobile Web,2025-12-02 04:46:29,72,68,3,2025-01-19 00:00:00,2026-10-27 00:00:00,5530.72,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000183,Iowa,Standard,Email,Mobile App,2025-11-29 17:07:54,106,97,9,2025-01-08 00:00:00,2026-10-23 00:00:00,9883.77,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000185,Missouri,Standard,Social,Desktop,2025-11-28 13:46:08,98,85,12,2025-01-20 00:00:00,2026-10-14 00:00:00,6116.09,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000186,Oklahoma,Standard,Organic Search,Mobile Web,2025-10-26 11:29:06,100,84,16,2025-01-18 00:00:00,2026-10-23 00:00:00,8593.11,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000188,Maryland,Standard,Affiliate,Mobile App,2025-09-12 21:40:36,74,67,7,2025-01-08 00:00:00,2026-09-29 00:00:00,6653.95,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000189,New Jersey,Plus,Referral,Desktop,2025-06-09 17:37:52,93,80,13,2025-01-06 00:00:00,2026-10-30 00:00:00,6791.56,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000193,Tennessee,Standard,Organic Search,Mobile App,2026-02-11 05:08:45,81,71,9,2025-01-03 00:00:00,2026-10-27 00:00:00,6389.98,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000194,New Jersey,Standard,Referral,Tablet,2025-08-31 01:15:47,71,61,9,2025-01-02 00:00:00,2026-10-08 00:00:00,6117.71,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000197,Georgia,Standard,Direct,Tablet,2025-08-18 04:38:14,78,69,9,2025-01-02 00:00:00,2026-10-19 00:00:00,5469.94,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000199,Minnesota,Standard,Organic Search,Mobile App,2025-08-15 18:04:54,84,76,6,2025-01-22 00:00:00,2026-10-11 00:00:00,9132.46,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000200,West Virginia,Standard,Organic Search,Mobile App,2026-10-06 12:13:44,80,72,8,2025-01-19 00:00:00,2026-10-20 00:00:00,5885.98,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000203,Montana,Standard,Email,Mobile App,2025-11-28 04:46:27,72,63,9,2025-01-03 00:00:00,2026-10-06 00:00:00,5086.06,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000204,Colorado,Standard,Organic Search,Desktop,2026-04-14 02:29:51,73,62,10,2025-01-09 00:00:00,2026-10-15 00:00:00,7618.77,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000205,Pennsylvania,Standard,Direct,Desktop,2025-11-03 00:17:42,62,56,5,2025-01-06 00:00:00,2026-10-31 00:00:00,4304.14,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000210,New Mexico,Plus,Organic Search,Mobile App,2026-06-05 23:37:28,71,67,4,2025-01-29 00:00:00,2026-10-25 00:00:00,4574.7,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000211,West Virginia,Standard,Social,Desktop,2025-06-24 16:51:49,81,71,10,2025-01-01 00:00:00,2026-10-19 00:00:00,5849.91,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000213,Nevada,Standard,Paid Search,Desktop,2026-06-12 20:17:21,75,64,9,2025-01-15 00:00:00,2026-10-04 00:00:00,4684.6,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000214,Indiana,Standard,Affiliate,Mobile App,2025-10-28 14:56:53,77,64,13,2025-01-31 00:00:00,2026-10-31 00:00:00,6678.25,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000215,Oklahoma,Plus,Social,Mobile Web,2026-05-08 23:58:51,82,72,8,2025-01-04 00:00:00,2026-10-02 00:00:00,7295.46,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000216,Oklahoma,Plus,Affiliate,Mobile App,2025-07-02 03:06:37,72,69,2,2025-01-09 00:00:00,2026-10-29 00:00:00,6691.4,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000219,Alaska,Standard,Paid Search,Mobile App,2025-10-27 01:24:46,72,63,7,2025-01-15 00:00:00,2026-10-28 00:00:00,6157.91,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000220,Hawaii,Plus,Email,Desktop,2026-08-27 20:11:02,83,67,16,2025-01-03 00:00:00,2026-10-25 00:00:00,4332.05,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000226,Delaware,Plus,Organic Search,Mobile App,2025-07-24 16:26:22,62,55,7,2025-01-06 00:00:00,2026-10-22 00:00:00,4125.61,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000229,Oregon,Standard,,Mobile App,2026-01-01 21:08:35,79,73,6,2025-01-07 00:00:00,2026-10-19 00:00:00,4520.88,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000230,Montana,Standard,Direct,Mobile App,2025-04-29 06:15:49,78,69,7,2025-01-08 00:00:00,2026-10-24 00:00:00,4903.32,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000232,Montana,Plus,Email,Mobile App,2026-07-28 01:47:56,74,61,12,2025-01-01 00:00:00,2026-10-29 00:00:00,4370.61,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000233,Wyoming,Standard,Organic Search,Desktop,2025-01-14 01:28:37,62,61,0,2025-01-03 00:00:00,2026-10-28 00:00:00,7360.13,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000234,Wyoming,Plus,Affiliate,Mobile Web,2026-05-23 10:47:22,65,58,7,2025-01-10 00:00:00,2026-10-31 00:00:00,5062.52,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000237,Oregon,Plus,Social,Desktop,2026-03-20 17:54:46,71,65,6,2025-01-05 00:00:00,2026-10-26 00:00:00,5282.8,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000240,New Jersey,Standard,Affiliate,Mobile App,2026-02-24 16:04:14,72,66,6,2025-03-02 00:00:00,2026-10-28 00:00:00,6461.92,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0000243,Rhode Island,Standard,Organic Search,Mobile App,2025-03-05 08:25:04,63,53,10,2025-01-12 00:00:00,2026-09-22 00:00:00,4050.41,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000247,South Dakota,Standard,Social,Mobile App,2026-05-22 18:13:32,74,63,11,2025-01-04 00:00:00,2026-10-31 00:00:00,5967.21,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000254,Ohio,Standard,Paid Search,Desktop,2025-08-09 16:15:05,59,51,8,2025-01-16 00:00:00,2026-10-24 00:00:00,4685.2,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000258,District of Columbia,Standard,Direct,Tablet,2025-03-11 04:14:16,64,63,1,2025-01-05 00:00:00,2026-10-21 00:00:00,5352.99,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000260,Illinois,Plus,Organic Search,Desktop,2026-01-29 03:13:16,58,52,6,2025-02-19 00:00:00,2026-10-09 00:00:00,6350.17,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000261,Mississippi,Plus,Affiliate,Mobile App,2026-06-15 20:10:00,60,52,8,2025-02-11 00:00:00,2026-10-24 00:00:00,4411.9,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000262,Wisconsin,Standard,Social,Mobile Web,2025-04-25 03:02:26,56,48,8,2025-02-17 00:00:00,2026-10-28 00:00:00,4587.18,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000263,Colorado,Plus,Direct,Mobile App,2025-07-20 16:41:03,54,47,7,2025-01-04 00:00:00,2026-10-17 00:00:00,4345.83,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000267,South Carolina,Standard,Organic Search,Mobile App,2025-10-27 01:38:40,49,42,6,2025-01-01 00:00:00,2026-10-11 00:00:00,2947.3,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000269,Delaware,Standard,Email,Mobile App,2026-02-14 17:31:40,46,41,4,2025-01-08 00:00:00,2026-10-27 00:00:00,3488.02,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000281,Tennessee,Standard,Paid Search,Mobile Web,2025-07-04 13:00:12,55,50,5,2025-01-08 00:00:00,2026-10-23 00:00:00,3986.54,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000289,Kansas,Standard,Social,Desktop,2025-12-29 18:16:49,50,47,3,2025-02-05 00:00:00,2026-10-22 00:00:00,3925.41,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000290,Utah,Standard,Email,Desktop,2025-11-13 18:20:44,51,44,7,2025-01-12 00:00:00,2026-10-26 00:00:00,4176.33,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000292,Alaska,Standard,Direct,Mobile App,2025-06-28 14:33:40,59,54,5,2025-01-03 00:00:00,2026-10-18 00:00:00,4232.8,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000294,New York,Standard,Organic Search,Mobile App,2025-08-10 19:40:18,58,51,7,2025-01-04 00:00:00,2026-10-30 00:00:00,5081.84,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000299,Oklahoma,Plus,Organic Search,Mobile App,2025-01-15 11:00:12,65,57,8,2025-01-04 00:00:00,2026-10-31 00:00:00,6226.6,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000304,Virginia,Plus,Social,Mobile App,2025-12-30 03:37:54,53,47,6,2025-01-03 00:00:00,2026-10-07 00:00:00,4643.87,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000306,Maryland,Standard,Referral,Desktop,2025-07-22 03:47:28,42,36,5,2025-02-13 00:00:00,2026-10-10 00:00:00,2616.15,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0000322,Oklahoma,Standard,Organic Search,Tablet,2026-02-16 04:42:18,36,32,4,2025-01-01 00:00:00,2026-10-10 00:00:00,2497.86,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000324,Rhode Island,Standard,Organic Search,Desktop,2026-10-15 09:05:37,50,46,4,2025-01-13 00:00:00,2026-10-31 00:00:00,3433.92,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000327,Pennsylvania,Plus,Social,Desktop,2025-04-05 12:06:18,44,42,2,2025-01-05 00:00:00,2026-10-29 00:00:00,3283.19,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000333,Vermont,Standard,Referral,Mobile App,2025-11-04 18:18:17,45,43,2,2025-01-04 00:00:00,2026-10-30 00:00:00,3406.8,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000334,West Virginia,Standard,Organic Search,Mobile App,2026-06-25 17:17:08,56,47,7,2025-01-27 00:00:00,2026-10-28 00:00:00,3726.33,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000335,Texas,Standard,Direct,Mobile App,2026-10-07 09:19:47,51,44,7,2025-03-03 00:00:00,2026-10-28 00:00:00,5068.56,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0000344,Pennsylvania,Standard,Direct,Mobile App,2025-06-21 05:46:31,40,37,3,2025-01-12 00:00:00,2026-07-02 00:00:00,3566.28,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000355,Maine,Standard,Referral,Mobile App,2025-04-12 09:07:31,45,40,4,2025-01-15 00:00:00,2026-10-03 00:00:00,4195.67,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000361,South Carolina,Premium,Social,Mobile App,2025-05-30 11:11:54,42,38,4,2025-01-04 00:00:00,2026-09-06 00:00:00,2924.43,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000362,Rhode Island,Standard,Direct,Desktop,2026-08-21 17:10:45,55,48,7,2025-02-16 00:00:00,2026-10-11 00:00:00,4205.81,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000366,New Hampshire,Standard,Social,Mobile App,2025-07-31 08:33:24,39,36,3,2025-01-23 00:00:00,2026-10-30 00:00:00,3226.7,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000382,Washington,Standard,Email,Mobile Web,2025-01-22 08:21:49,35,33,2,2025-01-05 00:00:00,2026-10-11 00:00:00,2596.81,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000385,South Dakota,Standard,Direct,Mobile Web,2026-07-11 00:20:42,38,35,3,2025-01-22 00:00:00,2026-09-23 00:00:00,3638.28,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000389,Oklahoma,Standard,Organic Search,Desktop,2025-04-30 22:19:55,25,24,1,2025-02-25 00:00:00,2026-10-19 00:00:00,2932.89,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000390,New Hampshire,Standard,Affiliate,Mobile App,2025-09-03 15:54:27,41,31,10,2025-01-02 00:00:00,2026-10-12 00:00:00,2169.77,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000393,Alabama,Premium,Organic Search,Tablet,2026-08-09 01:58:05,38,30,8,2025-01-03 00:00:00,2026-09-29 00:00:00,3250.15,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000394,New Mexico,Standard,Organic Search,Mobile Web,2025-01-30 23:03:55,44,40,4,2025-01-28 00:00:00,2026-10-27 00:00:00,3355.44,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000404,Texas,Standard,Affiliate,Mobile App,2025-10-18 03:28:07,33,27,6,2025-02-05 00:00:00,2026-07-20 00:00:00,2852.44,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000416,Louisiana,Standard,Paid Search,Desktop,2025-07-18 09:10:09,43,39,3,2025-01-18 00:00:00,2026-10-27 00:00:00,3700.43,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000419,Oregon,Plus,Paid Search,Mobile Web,2026-04-10 11:04:39,31,29,2,2025-01-18 00:00:00,2026-10-28 00:00:00,2468.16,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000425,Maine,Standard,Paid Search,Mobile App,2026-06-22 23:01:24,33,30,3,2025-01-11 00:00:00,2026-10-28 00:00:00,2945.9,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000433,District of Columbia,Standard,Paid Search,Desktop,2025-03-24 18:59:27,31,29,1,2025-02-04 00:00:00,2026-09-01 00:00:00,3011.48,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0000440,Ohio,Plus,Organic Search,Desktop,2025-03-30 10:52:17,31,28,3,2025-01-01 00:00:00,2026-09-21 00:00:00,2160.21,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000449,Kentucky,Plus,Social,Desktop,2026-09-11 16:43:26,22,18,4,2025-02-09 00:00:00,2026-09-04 00:00:00,1353.07,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000458,Alaska,Standard,Paid Search,Desktop,2026-04-29 21:40:05,34,34,0,2025-01-01 00:00:00,2026-09-14 00:00:00,3480.67,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000465,Oregon,Standard,Referral,Desktop,2026-02-03 18:03:33,33,30,3,2025-02-14 00:00:00,2026-09-23 00:00:00,3448.07,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000475,Delaware,Plus,Social,Mobile App,2025-01-12 22:23:14,30,26,3,2025-02-23 00:00:00,2026-10-26 00:00:00,3761.35,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000483,North Carolina,Standard,Affiliate,Mobile App,2025-06-05 15:16:47,32,27,5,2025-01-30 00:00:00,2026-10-19 00:00:00,3690.55,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000486,Ohio,Premium,Affiliate,Desktop,2026-05-27 21:12:10,35,30,5,2025-01-01 00:00:00,2026-10-28 00:00:00,2891.89,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000487,Massachusetts,Standard,Organic Search,Mobile Web,2026-02-10 10:11:24,18,15,3,2025-03-04 00:00:00,2026-09-25 00:00:00,1381.56,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0000494,California,Standard,Referral,Mobile App,2025-03-21 12:58:00,31,28,3,2025-01-16 00:00:00,2026-10-30 00:00:00,1973.61,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000501,Pennsylvania,Standard,Paid Search,Mobile Web,2026-08-04 08:25:46,35,35,0,2025-01-27 00:00:00,2026-10-28 00:00:00,2672.78,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000514,Arkansas,Plus,Organic Search,Desktop,2026-08-13 19:29:25,35,33,2,2025-01-09 00:00:00,2026-10-31 00:00:00,3894.78,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000524,Nebraska,Plus,Social,Mobile App,2026-09-10 17:29:53,20,16,4,2025-01-25 00:00:00,2026-10-18 00:00:00,1114.94,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000535,Pennsylvania,Standard,Affiliate,Mobile App,2025-03-19 06:18:30,30,29,1,2025-02-03 00:00:00,2026-10-16 00:00:00,2325.04,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0000538,Iowa,Standard,Email,Mobile App,2026-04-20 08:17:05,20,19,1,2025-01-29 00:00:00,2026-10-26 00:00:00,1510.21,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000540,Wyoming,Standard,Paid Search,Mobile App,2025-05-11 08:03:33,21,21,0,2025-02-11 00:00:00,2026-10-15 00:00:00,2343.07,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000551,South Carolina,Standard,Paid Search,Desktop,2025-08-01 17:39:54,28,25,3,2025-02-14 00:00:00,2026-10-25 00:00:00,1789.62,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000556,Alaska,Plus,Social,Mobile App,2026-06-15 06:48:30,25,23,2,2025-03-01 00:00:00,2026-09-12 00:00:00,1904.31,True,True,True,2025-03-01 00:00:00,Not judged,Three or more orders,High value
+C0000565,Delaware,Standard,Direct,Mobile App,2025-06-16 20:10:00,16,14,2,2025-02-07 00:00:00,2026-09-07 00:00:00,782.34,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0000566,Connecticut,Standard,Direct,Desktop,2026-03-06 21:02:37,36,31,5,2025-01-01 00:00:00,2026-10-27 00:00:00,2807.39,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000569,Washington,Standard,Email,Mobile Web,2025-10-06 11:30:34,26,24,2,2025-02-28 00:00:00,2026-10-24 00:00:00,2561.39,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000572,West Virginia,Standard,Paid Search,Desktop,2025-01-05 17:36:38,24,19,5,2025-01-02 00:00:00,2026-10-31 00:00:00,1968.86,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000574,Kentucky,Standard,Paid Search,Mobile Web,2026-09-12 08:55:26,21,19,2,2025-01-02 00:00:00,2026-10-18 00:00:00,2257.26,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000612,Mississippi,Standard,Direct,Desktop,2026-04-05 01:04:22,24,22,2,2025-01-01 00:00:00,2026-08-24 00:00:00,1880.64,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000613,Kansas,Standard,Organic Search,Mobile Web,2026-03-04 20:49:40,27,24,2,2025-01-20 00:00:00,2026-10-16 00:00:00,1766.84,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000649,Arkansas,Standard,Affiliate,Mobile App,2025-05-16 09:02:09,18,15,3,2025-03-08 00:00:00,2026-09-24 00:00:00,1248.7,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0000652,Connecticut,Standard,Referral,Mobile App,2025-12-23 09:23:19,18,17,1,2025-03-09 00:00:00,2026-05-01 00:00:00,1735.8,True,True,True,2025-03-01 00:00:00,Not judged,Three or more orders,High value
+C0000653,Connecticut,Standard,Paid Search,Mobile Web,2026-05-28 15:26:53,20,17,3,2025-01-21 00:00:00,2026-09-15 00:00:00,2414.48,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000656,Indiana,Standard,Organic Search,Mobile App,2025-07-12 18:37:35,13,13,0,2025-03-16 00:00:00,2026-10-18 00:00:00,1261.29,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0000659,Kentucky,Standard,Organic Search,Mobile App,2025-01-24 12:19:22,15,14,0,2025-03-31 00:00:00,2026-10-24 00:00:00,935.39,True,True,True,2025-03-01 00:00:00,On time,Three or more orders,High value
+C0000669,North Dakota,Plus,Social,Desktop,2026-03-02 15:08:05,27,25,1,2025-01-11 00:00:00,2026-07-29 00:00:00,2446.89,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000674,Louisiana,Standard,Referral,Mobile App,2025-02-26 12:37:23,15,14,1,2025-02-18 00:00:00,2026-10-22 00:00:00,1483.25,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0000678,District of Columbia,Standard,Referral,Mobile App,2025-04-02 22:13:18,22,17,5,2025-02-09 00:00:00,2026-08-23 00:00:00,1436.89,True,True,True,2025-02-01 00:00:00,Not judged,Three or more orders,High value
+C0000683,Virginia,Standard,Paid Search,Mobile App,2025-09-30 02:14:59,17,15,2,2025-04-04 00:00:00,2026-10-02 00:00:00,1018.5,True,True,True,2025-04-01 00:00:00,Late,Three or more orders,High value
+C0000690,North Carolina,Premium,Direct,Desktop,2026-09-25 21:24:37,16,15,1,2025-01-29 00:00:00,2026-09-01 00:00:00,1246.2,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000696,Oregon,Plus,Affiliate,Mobile App,2025-03-05 14:06:35,17,16,1,2025-02-26 00:00:00,2026-10-05 00:00:00,1164.44,True,True,True,2025-02-01 00:00:00,Not judged,Three or more orders,High value
+C0000715,South Carolina,Standard,Paid Search,Mobile Web,2025-06-07 16:32:13,17,14,3,2025-01-25 00:00:00,2026-10-28 00:00:00,1016.97,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000717,Wyoming,Plus,Social,Mobile App,2025-04-04 01:57:31,14,13,1,2025-05-05 00:00:00,2026-07-21 00:00:00,534.57,True,True,True,2025-05-01 00:00:00,Late,Three or more orders,High value
+C0000729,District of Columbia,Standard,Referral,Mobile Web,2026-09-09 13:35:10,15,13,2,2025-02-15 00:00:00,2026-08-11 00:00:00,1105.49,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0000736,Illinois,Standard,Paid Search,Mobile App,2026-08-25 00:10:23,20,18,2,2025-01-10 00:00:00,2026-09-10 00:00:00,1763.53,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000744,Alaska,Standard,Email,Mobile App,2025-07-30 08:38:53,20,19,1,2025-01-25 00:00:00,2026-10-18 00:00:00,1463.24,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0000745,Arizona,Standard,Direct,Mobile App,2025-07-29 09:48:07,22,22,0,2025-01-12 00:00:00,2026-10-21 00:00:00,2514.19,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000770,Florida,Standard,Social,Mobile App,2026-04-26 04:21:30,21,17,3,2025-03-26 00:00:00,2026-10-18 00:00:00,1781.04,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0000783,Georgia,Standard,Organic Search,Mobile App,2025-01-22 15:52:16,21,19,2,2025-02-07 00:00:00,2026-09-24 00:00:00,2195.85,True,True,True,2025-02-01 00:00:00,Not judged,Three or more orders,High value
+C0000805,Arizona,Standard,Social,Tablet,2025-09-19 12:42:55,26,24,2,2025-01-10 00:00:00,2026-10-23 00:00:00,2431.13,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000806,Oregon,Standard,Email,Desktop,2026-10-30 00:23:18,22,20,2,2025-02-28 00:00:00,2026-07-21 00:00:00,1391.36,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0000852,Alabama,Standard,Email,Mobile App,2026-07-23 06:06:30,24,22,2,2025-01-03 00:00:00,2026-10-05 00:00:00,1346.37,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000866,New Jersey,Plus,Social,Mobile App,2025-01-27 20:40:09,15,12,3,2025-03-22 00:00:00,2026-09-24 00:00:00,781.44,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0000879,North Dakota,Standard,Organic Search,Desktop,2025-10-28 05:37:26,13,12,1,2025-01-12 00:00:00,2026-09-07 00:00:00,595.79,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000880,Nebraska,Standard,Referral,Desktop,2025-04-14 20:05:59,12,10,2,2025-05-19 00:00:00,2026-09-22 00:00:00,933.48,True,True,True,2025-05-01 00:00:00,Late,Three or more orders,High value
+C0000888,Wyoming,Standard,Social,Desktop,2026-04-20 22:13:47,22,20,2,2025-01-22 00:00:00,2026-09-22 00:00:00,2113.56,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000889,Connecticut,Standard,Organic Search,Mobile App,2025-12-16 14:06:47,12,11,1,2025-01-08 00:00:00,2026-09-08 00:00:00,674.77,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0000923,Rhode Island,Standard,Organic Search,Mobile App,2025-12-29 02:28:11,17,17,0,2025-01-14 00:00:00,2026-08-29 00:00:00,1820.23,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000924,Ohio,Plus,Paid Search,Desktop,2025-07-21 14:21:26,17,16,1,2025-01-06 00:00:00,2026-10-02 00:00:00,2144.91,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000929,West Virginia,Plus,Organic Search,Mobile App,2025-06-22 06:18:06,18,16,2,2025-04-10 00:00:00,2026-10-09 00:00:00,1479.32,True,True,True,2025-04-01 00:00:00,Late,Three or more orders,High value
+C0000942,North Dakota,Plus,Social,Desktop,2025-03-21 18:09:23,19,17,2,2025-01-22 00:00:00,2026-10-29 00:00:00,1254.17,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0000945,Illinois,Standard,Referral,Mobile Web,2026-09-27 02:41:55,19,18,1,2025-03-23 00:00:00,2026-10-17 00:00:00,1411.94,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0000977,Idaho,Standard,Paid Search,Mobile App,2026-01-30 12:27:13,13,11,2,2025-04-12 00:00:00,2026-09-18 00:00:00,830.5,True,True,True,2025-04-01 00:00:00,Late,Three or more orders,High value
+C0000987,Massachusetts,Standard,Social,Mobile Web,2025-08-18 06:25:22,16,16,0,2025-03-04 00:00:00,2026-07-29 00:00:00,1488.05,True,True,True,2025-03-01 00:00:00,Not judged,Three or more orders,High value
+C0001035,Colorado,Plus,Organic Search,Desktop,2025-10-20 03:13:20,17,16,1,2025-01-11 00:00:00,2026-10-19 00:00:00,1826.11,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0001037,Oregon,Standard,Email,Mobile App,2026-04-18 10:10:56,13,10,3,2025-03-04 00:00:00,2026-10-29 00:00:00,627.52,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0001038,Hawaii,Standard,Social,Mobile Web,2026-07-28 00:00:00,9,5,4,2025-01-21 00:00:00,2026-10-17 00:00:00,277.67,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0001048,Rhode Island,Standard,Referral,Mobile App,2025-09-02 03:08:42,14,13,1,2025-01-04 00:00:00,2026-10-29 00:00:00,1778.64,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0001116,North Carolina,Standard,Organic Search,Mobile App,2025-11-27 00:15:49,15,13,2,2025-02-14 00:00:00,2026-08-03 00:00:00,1146.05,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0001132,Ohio,Plus,Paid Search,Desktop,2025-02-08 20:59:23,6,5,1,2025-03-09 00:00:00,2026-01-30 00:00:00,432.72,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0001135,Wisconsin,Plus,Direct,Mobile App,2026-05-13 12:19:19,17,14,3,2025-01-12 00:00:00,2026-10-06 00:00:00,1133.45,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0001138,Illinois,Standard,Direct,Mobile App,2025-08-15 10:15:26,14,12,2,2025-03-09 00:00:00,2026-10-08 00:00:00,1084.25,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0001145,Nebraska,Standard,Organic Search,Mobile App,2026-04-07 01:06:27,14,11,3,2025-02-11 00:00:00,2026-09-20 00:00:00,1098.56,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0001188,Montana,Standard,Direct,Tablet,2025-07-05 23:55:22,11,9,2,2025-02-13 00:00:00,2026-05-13 00:00:00,710.73,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0001237,Mississippi,Plus,Affiliate,Mobile App,2025-12-06 23:19:56,8,6,2,2025-03-01 00:00:00,2026-02-10 00:00:00,493.92,True,True,True,2025-03-01 00:00:00,On time,Three or more orders,High value
+C0001269,Arkansas,Standard,Paid Search,Desktop,2026-09-16 05:12:02,12,10,2,2025-03-31 00:00:00,2026-09-03 00:00:00,732.17,True,True,True,2025-03-01 00:00:00,On time,Three or more orders,High value
+C0001273,North Carolina,Plus,Social,Desktop,2026-03-16 13:13:07,12,10,2,2025-01-03 00:00:00,2026-10-17 00:00:00,1331.17,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0001285,New York,Standard,Social,Mobile App,2025-03-10 04:06:30,4,4,0,2025-04-06 00:00:00,2025-06-14 00:00:00,424.04,True,True,True,2025-04-01 00:00:00,On time,Three or more orders,High value
+C0001293,Alaska,Standard,Organic Search,Mobile App,2025-06-25 22:21:50,12,11,1,2025-05-09 00:00:00,2026-08-11 00:00:00,1109.08,True,True,True,2025-05-01 00:00:00,Late,Three or more orders,High value
+C0001332,Wyoming,Standard,Email,Desktop,2026-03-03 23:35:40,8,8,0,2025-09-27 00:00:00,2026-08-28 00:00:00,788.83,True,True,True,2025-09-01 00:00:00,On time,Three or more orders,High value
+C0001336,Georgia,Standard,Organic Search,Desktop,2025-12-24 08:36:31,7,7,0,2025-01-02 00:00:00,2026-07-23 00:00:00,277.38,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0001348,North Dakota,Standard,Organic Search,Mobile App,2025-11-28 16:35:21,11,11,0,2025-02-24 00:00:00,2026-10-11 00:00:00,836.99,True,True,True,2025-02-01 00:00:00,Not judged,Three or more orders,High value
+C0001360,Nebraska,Standard,Social,Mobile App,2026-01-07 04:01:16,11,9,2,2025-02-23 00:00:00,2026-10-15 00:00:00,899.77,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0001361,Missouri,Plus,Organic Search,Mobile App,2025-01-12 19:41:23,10,9,1,2025-03-04 00:00:00,2026-07-15 00:00:00,588.96,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0001368,Alaska,Plus,Organic Search,Mobile App,2025-10-28 20:32:35,13,13,0,2025-01-19 00:00:00,2026-08-15 00:00:00,509.22,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0001371,Alaska,Standard,Organic Search,Desktop,2026-10-04 17:03:50,8,7,1,2025-03-26 00:00:00,2026-06-06 00:00:00,633.16,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0001378,Arkansas,Standard,Organic Search,Mobile App,2025-08-20 22:44:09,7,6,1,2025-01-14 00:00:00,2026-09-17 00:00:00,190.09,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0001379,South Dakota,Standard,Direct,Desktop,2026-08-24 02:10:50,12,9,3,2025-01-15 00:00:00,2026-10-31 00:00:00,823.21,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0001416,Utah,Standard,Affiliate,Mobile App,2026-09-28 12:08:54,13,13,0,2025-01-02 00:00:00,2026-09-30 00:00:00,1433.15,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0001421,Illinois,Standard,Paid Search,Mobile App,2026-06-29 23:50:05,12,10,2,2025-01-26 00:00:00,2026-10-21 00:00:00,762.75,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0001458,Wisconsin,Plus,Paid Search,Mobile App,2025-02-01 18:52:45,8,8,0,2025-01-10 00:00:00,2026-10-08 00:00:00,367.07,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0001474,Indiana,Standard,Affiliate,Desktop,2025-06-04 05:42:58,12,12,0,2025-02-18 00:00:00,2026-07-25 00:00:00,1783.29,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0001496,Utah,Premium,Organic Search,Mobile Web,2025-12-21 09:25:53,6,5,1,2025-03-01 00:00:00,2026-08-10 00:00:00,612.75,True,True,True,2025-03-01 00:00:00,On time,Three or more orders,High value
+C0001546,Alabama,Plus,Organic Search,Desktop,2025-07-07 18:23:12,7,7,0,2025-05-01 00:00:00,2026-07-16 00:00:00,732.29,True,True,True,2025-05-01 00:00:00,On time,Three or more orders,High value
+C0001566,Washington,Standard,Social,Mobile Web,2025-02-23 03:34:44,12,9,3,2025-07-08 00:00:00,2026-08-24 00:00:00,888.0,True,True,True,2025-07-01 00:00:00,Not judged,Three or more orders,High value
+C0001584,Utah,Premium,Paid Search,Mobile Web,2026-07-31 14:20:06,6,4,1,2025-09-23 00:00:00,2026-06-28 00:00:00,309.28,True,True,True,2025-09-01 00:00:00,Late,Three or more orders,High value
+C0001609,Rhode Island,Plus,Paid Search,Mobile Web,2026-04-09 16:20:24,9,7,2,2025-06-21 00:00:00,2026-08-05 00:00:00,339.23,True,True,True,2025-06-01 00:00:00,Late,Three or more orders,High value
+C0001621,Minnesota,Standard,Direct,Desktop,2026-10-27 08:57:57,13,13,0,2025-02-02 00:00:00,2026-10-19 00:00:00,600.45,True,True,True,2025-02-01 00:00:00,Not judged,Three or more orders,High value
+C0001670,North Carolina,,Social,Desktop,2026-04-26 02:00:31,12,12,0,2025-02-10 00:00:00,2026-08-27 00:00:00,903.73,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0001698,Hawaii,Standard,Direct,Mobile App,2026-04-02 05:47:50,8,6,2,2025-03-12 00:00:00,2026-07-11 00:00:00,316.96,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0001770,Delaware,Premium,Paid Search,Mobile App,2025-03-29 17:04:52,4,4,0,2025-03-18 00:00:00,2026-10-14 00:00:00,200.48,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0001781,District of Columbia,Standard,Direct,Mobile App,2025-05-13 14:15:16,10,8,2,2025-02-25 00:00:00,2026-09-18 00:00:00,681.02,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0001826,Florida,Plus,Email,Mobile App,2026-01-29 18:39:06,5,4,0,2025-02-21 00:00:00,2025-12-31 00:00:00,353.59,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0001843,Georgia,Standard,Paid Search,Mobile App,2025-04-21 14:14:18,13,12,1,2025-01-20 00:00:00,2026-10-21 00:00:00,939.0,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0001848,Ohio,Standard,Referral,Desktop,2025-03-13 08:39:14,8,7,1,2025-03-27 00:00:00,2026-09-24 00:00:00,398.41,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0001919,Michigan,Plus,Direct,Desktop,2025-03-30 03:27:20,8,7,1,2025-03-01 00:00:00,2026-01-27 00:00:00,668.32,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0001928,Illinois,Standard,Social,Desktop,2025-04-09 03:38:16,7,7,0,2025-09-18 00:00:00,2026-10-04 00:00:00,770.56,True,True,True,2025-09-01 00:00:00,Late,Three or more orders,High value
+C0001946,South Carolina,Standard,Direct,Mobile Web,2025-02-18 00:06:05,9,8,1,2025-06-25 00:00:00,2026-08-09 00:00:00,427.52,True,True,True,2025-06-01 00:00:00,Not judged,Three or more orders,High value
+C0001979,Arkansas,Standard,Social,Mobile App,2026-06-15 22:36:34,8,7,1,2025-04-23 00:00:00,2026-06-16 00:00:00,641.48,True,True,True,2025-04-01 00:00:00,Late,Three or more orders,High value
+C0002021,Delaware,Premium,Referral,Mobile App,2026-09-28 14:10:51,7,6,1,2025-05-05 00:00:00,2026-07-09 00:00:00,358.34,True,True,True,2025-05-01 00:00:00,Late,Three or more orders,High value
+C0002028,South Carolina,Standard,Organic Search,Desktop,2026-10-22 18:09:45,7,7,0,2025-03-16 00:00:00,2026-04-11 00:00:00,299.66,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0002096,Florida,Standard,Organic Search,Mobile Web,2025-04-26 04:16:21,5,2,2,2025-06-27 00:00:00,2026-09-18 00:00:00,353.06,True,True,True,2025-06-01 00:00:00,Late,Two orders,High value
+C0002097,Idaho,Standard,Paid Search,Desktop,2025-03-28 13:02:57,10,8,2,2025-04-08 00:00:00,2026-08-19 00:00:00,650.88,True,True,True,2025-04-01 00:00:00,Late,Three or more orders,High value
+C0002189,Mississippi,Standard,Direct,Mobile App,2026-06-30 22:35:43,3,3,0,2025-10-14 00:00:00,2026-09-23 00:00:00,421.98,True,True,True,2025-10-01 00:00:00,Late,Three or more orders,High value
+C0002280,Wisconsin,Standard,Referral,Desktop,2026-08-30 04:21:52,6,6,0,2025-01-10 00:00:00,2026-06-21 00:00:00,915.71,True,True,True,2025-01-01 00:00:00,Not judged,Three or more orders,High value
+C0002296,Wisconsin,Plus,Referral,Mobile Web,2026-01-17 05:44:22,6,6,0,2025-04-24 00:00:00,2026-09-06 00:00:00,391.05,True,True,True,2025-04-01 00:00:00,On time,Three or more orders,High value
+C0002417,South Carolina,Standard,Email,Mobile App,2026-07-08 00:04:26,6,6,0,2025-03-10 00:00:00,2026-07-20 00:00:00,639.39,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0002467,West Virginia,Standard,Email,Mobile App,2025-05-19 11:21:13,8,8,0,2025-08-08 00:00:00,2026-10-26 00:00:00,990.36,True,True,True,2025-08-01 00:00:00,Late,Three or more orders,High value
+C0002575,Oregon,Standard,Email,Mobile App,2025-07-14 19:46:06,1,1,0,2026-09-06 00:00:00,2026-09-06 00:00:00,66.38,True,False,False,2026-09-01 00:00:00,Late,One order,Mid value
+C0002621,Missouri,Standard,Affiliate,Mobile App,2026-02-17 12:18:00,6,4,2,2025-08-22 00:00:00,2026-10-01 00:00:00,260.54,True,True,True,2025-08-01 00:00:00,Late,Three or more orders,High value
+C0002625,New Hampshire,Standard,Organic Search,Mobile Web,2026-09-04 02:00:38,6,6,0,2025-04-02 00:00:00,2026-09-18 00:00:00,242.57,True,True,True,2025-04-01 00:00:00,Late,Three or more orders,High value
+C0002778,New York,Premium,Social,Desktop,2025-07-09 00:00:00,5,5,0,2025-07-27 00:00:00,2026-09-10 00:00:00,843.13,True,True,True,2025-07-01 00:00:00,Late,Three or more orders,High value
+C0002802,Washington,Standard,Affiliate,Mobile App,2025-12-10 13:22:27,3,3,0,2025-01-11 00:00:00,2026-04-16 00:00:00,255.83,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0002916,Louisiana,Plus,Social,Desktop,2025-10-10 23:57:06,4,4,0,2025-08-11 00:00:00,2026-10-18 00:00:00,562.54,True,True,True,2025-08-01 00:00:00,Late,Three or more orders,High value
+C0002947,Oregon,Standard,Direct,Desktop,2026-10-28 12:44:52,6,3,3,2025-02-28 00:00:00,2026-05-18 00:00:00,154.13,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,Mid value
+C0003094,New Hampshire,Standard,Social,Mobile App,2025-10-21 13:43:16,5,5,0,2025-03-28 00:00:00,2026-04-07 00:00:00,327.32,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0003103,Ohio,Standard,Referral,Desktop,2025-02-09 11:56:00,2,1,1,2026-01-19 00:00:00,2026-01-19 00:00:00,26.78,True,False,True,2026-01-01 00:00:00,On time,One order,Low value
+C0003285,South Carolina,Plus,Organic Search,Desktop,2026-06-17 13:32:47,3,3,0,2025-04-14 00:00:00,2026-05-12 00:00:00,229.56,True,True,True,2025-04-01 00:00:00,Late,Three or more orders,High value
+C0003309,Maryland,Standard,Direct,Mobile App,2025-02-26 21:36:12,2,2,0,2026-01-09 00:00:00,2026-01-24 00:00:00,63.02,True,True,True,2026-01-01 00:00:00,On time,Two orders,Mid value
+C0003428,Iowa,Premium,Organic Search,Mobile App,2026-07-09 23:59:01,7,6,1,2025-02-06 00:00:00,2026-04-17 00:00:00,175.23,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,Mid value
+C0003583,Montana,Standard,Paid Search,Desktop,2025-06-16 09:14:22,8,6,2,2025-01-22 00:00:00,2026-07-14 00:00:00,533.96,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,High value
+C0003636,Michigan,Standard,Social,Mobile App,2026-10-31 02:50:20,3,3,0,2025-10-06 00:00:00,2026-07-16 00:00:00,487.34,True,True,True,2025-10-01 00:00:00,Late,Three or more orders,High value
+C0003649,Kansas,Standard,Direct,Mobile App,2025-11-10 07:21:16,3,3,0,2025-10-17 00:00:00,2025-12-10 00:00:00,144.78,True,True,True,2025-10-01 00:00:00,On time,Three or more orders,Mid value
+C0003697,Vermont,Standard,Organic Search,Mobile App,2026-07-23 11:16:04,5,5,0,2025-07-06 00:00:00,2026-07-09 00:00:00,1013.75,True,True,True,2025-07-01 00:00:00,Late,Three or more orders,High value
+C0003744,Delaware,Standard,Social,Mobile Web,2026-03-03 02:02:27,5,5,0,2025-03-21 00:00:00,2026-10-26 00:00:00,1252.86,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,High value
+C0003746,Colorado,Plus,Referral,Mobile Web,2025-02-23 21:52:02,3,3,0,2025-05-26 00:00:00,2025-08-20 00:00:00,169.72,True,True,True,2025-05-01 00:00:00,On time,Three or more orders,Mid value
+C0003766,Alaska,Standard,Referral,Tablet,2026-10-22 05:30:38,4,3,1,2025-01-19 00:00:00,2026-08-10 00:00:00,197.69,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0003799,Connecticut,Standard,Organic Search,Mobile Web,2025-10-25 11:54:39,4,3,1,2025-04-07 00:00:00,2026-07-21 00:00:00,199.12,True,True,True,2025-04-01 00:00:00,On time,Three or more orders,High value
+C0003809,Georgia,Standard,Direct,Tablet,2025-01-08 08:53:00,6,6,0,2025-06-14 00:00:00,2026-10-07 00:00:00,457.01,True,True,True,2025-06-01 00:00:00,Not judged,Three or more orders,High value
+C0003810,Washington,Standard,Referral,Mobile Web,2026-01-02 17:14:24,3,3,0,2025-01-16 00:00:00,2026-03-03 00:00:00,243.92,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0003827,Mississippi,Standard,Email,Mobile Web,2026-09-30 15:45:01,2,2,0,2025-03-25 00:00:00,2026-03-26 00:00:00,47.91,True,True,True,2025-03-01 00:00:00,Late,Two orders,Low value
+C0003880,Delaware,Standard,Email,Mobile App,2025-10-19 16:11:05,3,3,0,2025-01-12 00:00:00,2026-05-20 00:00:00,151.11,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,Mid value
+C0003889,West Virginia,Standard,Organic Search,Mobile Web,2026-09-29 20:10:07,2,2,0,2025-12-15 00:00:00,2026-06-09 00:00:00,253.6,True,True,True,2025-12-01 00:00:00,Late,Two orders,High value
+C0003932,Alabama,Standard,Email,Desktop,2025-03-29 06:12:15,4,4,0,2025-08-29 00:00:00,2026-10-23 00:00:00,550.19,True,True,True,2025-08-01 00:00:00,Late,Three or more orders,High value
+C0003977,Nebraska,Standard,Organic Search,Desktop,2025-11-14 23:30:25,2,2,0,2025-09-18 00:00:00,2025-12-08 00:00:00,67.78,True,True,True,2025-09-01 00:00:00,Not judged,Two orders,Mid value
+C0003979,New Mexico,Standard,Affiliate,Mobile App,2026-05-20 00:00:00,3,3,0,2025-02-26 00:00:00,2026-07-13 00:00:00,415.19,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0004030,Louisiana,Plus,Affiliate,Mobile App,2026-05-24 06:04:02,5,5,0,2025-01-15 00:00:00,2026-01-23 00:00:00,381.83,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0004060,New Mexico,Plus,Referral,Mobile Web,2026-07-12 22:28:48,4,4,0,2026-04-24 00:00:00,2026-10-07 00:00:00,216.74,True,True,True,2026-04-01 00:00:00,Late,Three or more orders,High value
+C0004197,Alaska,Plus,Affiliate,Desktop,2026-02-10 18:28:45,4,4,0,2025-04-01 00:00:00,2026-08-29 00:00:00,560.72,True,True,True,2025-04-01 00:00:00,Late,Three or more orders,High value
+C0004311,Alabama,Plus,Referral,Mobile App,2025-06-27 10:16:02,4,3,1,2025-03-05 00:00:00,2026-07-06 00:00:00,139.06,True,True,True,2025-03-01 00:00:00,Late,Three or more orders,Mid value
+C0004398,New Mexico,Standard,Paid Search,Tablet,2025-03-22 16:30:00,4,4,0,2025-12-19 00:00:00,2026-08-24 00:00:00,559.82,True,True,True,2025-12-01 00:00:00,On time,Three or more orders,High value
+C0004441,Indiana,Standard,Email,Desktop,2026-04-17 19:51:13,5,3,2,2025-05-11 00:00:00,2026-04-02 00:00:00,85.79,True,True,True,2025-05-01 00:00:00,Late,Three or more orders,Mid value
+C0004464,Nevada,Standard,Referral,Desktop,2026-09-20 23:47:38,4,4,0,2025-05-19 00:00:00,2026-09-26 00:00:00,211.11,True,True,True,2025-05-01 00:00:00,Late,Three or more orders,High value
+C0004500,Wyoming,Standard,Paid Search,Mobile App,2026-09-01 15:42:35,3,1,2,2025-10-07 00:00:00,2025-10-07 00:00:00,300.04,True,False,True,2025-10-01 00:00:00,Late,One order,High value
+C0004506,Vermont,Plus,Referral,Desktop,2025-10-15 01:36:41,3,3,0,2025-08-13 00:00:00,2026-10-25 00:00:00,252.17,True,True,True,2025-08-01 00:00:00,Late,Three or more orders,High value
+C0004559,Virginia,Standard,Social,Mobile App,2026-04-21 21:06:10,2,2,0,2026-06-02 00:00:00,2026-08-09 00:00:00,413.84,True,True,True,2026-06-01 00:00:00,Late,Two orders,High value
+C0004565,New York,Standard,Paid Search,Mobile Web,2025-05-10 20:10:18,1,1,0,2025-07-06 00:00:00,2025-07-06 00:00:00,30.86,True,False,True,2025-07-01 00:00:00,On time,One order,Low value
+C0004576,Ohio,Standard,Direct,Mobile App,2025-01-27 10:35:28,4,3,1,2025-06-10 00:00:00,2026-02-06 00:00:00,194.12,True,True,True,2025-06-01 00:00:00,Late,Three or more orders,High value
+C0004622,Oklahoma,Plus,Social,Desktop,2025-11-29 00:24:43,2,2,0,2025-12-26 00:00:00,2025-12-27 00:00:00,83.5,True,True,True,2025-12-01 00:00:00,Not judged,Two orders,Mid value
+C0004641,Michigan,Plus,Email,Mobile App,2025-03-31 01:40:03,2,2,0,2025-02-19 00:00:00,2026-04-18 00:00:00,296.14,True,True,True,2025-02-01 00:00:00,Late,Two orders,High value
+C0004659,Georgia,Standard,Paid Search,Mobile App,2026-07-11 21:58:52,2,1,1,2026-05-25 00:00:00,2026-05-25 00:00:00,25.5,True,False,True,2026-05-01 00:00:00,Late,One order,Low value
+C0004718,Idaho,Premium,Referral,Desktop,2026-07-08 13:51:13,2,2,0,2026-03-13 00:00:00,2026-08-17 00:00:00,278.86,True,True,True,2026-03-01 00:00:00,Late,Two orders,High value
+C0004915,Hawaii,Standard,Organic Search,,2026-02-02 00:32:02,4,4,0,2025-05-15 00:00:00,2026-10-30 00:00:00,137.76,True,True,True,2025-05-01 00:00:00,Late,Three or more orders,Mid value
+C0004940,Nevada,Plus,Affiliate,Mobile App,2025-09-13 08:34:43,3,3,0,2025-02-23 00:00:00,2026-01-29 00:00:00,155.78,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,Mid value
+C0004997,Washington,Plus,Referral,Mobile Web,2025-12-23 04:27:37,3,3,0,2026-09-06 00:00:00,2026-09-17 00:00:00,133.61,True,True,False,2026-09-01 00:00:00,On time,Three or more orders,Mid value
+C0005093,Utah,Standard,Email,Mobile App,2025-06-09 00:00:00,4,3,1,2025-06-18 00:00:00,2026-10-17 00:00:00,255.78,True,True,True,2025-06-01 00:00:00,On time,Three or more orders,High value
+C0005183,Iowa,Standard,Direct,Desktop,2025-12-16 11:17:08,4,4,0,2025-01-11 00:00:00,2026-08-23 00:00:00,169.56,True,True,True,2025-01-01 00:00:00,On time,Three or more orders,Mid value
+C0005189,Mississippi,Premium,Paid Search,Desktop,2025-03-10 03:05:22,5,2,3,2025-12-06 00:00:00,2026-08-26 00:00:00,59.05,True,True,True,2025-12-01 00:00:00,Late,Two orders,Low value
+C0005261,Illinois,Plus,Affiliate,Mobile App,2026-07-07 16:49:10,2,2,0,2025-07-17 00:00:00,2026-04-27 00:00:00,558.37,True,True,True,2025-07-01 00:00:00,Late,Two orders,High value
+C0005355,Colorado,Standard,Social,Desktop,2025-04-25 06:08:29,2,1,1,2026-04-30 00:00:00,2026-04-30 00:00:00,39.08,True,False,True,2026-04-01 00:00:00,Late,One order,Low value
+C0005402,Massachusetts,Standard,Organic Search,Mobile App,2025-06-15 09:57:05,5,5,0,2025-02-05 00:00:00,2026-04-01 00:00:00,681.38,True,True,True,2025-02-01 00:00:00,On time,Three or more orders,High value
+C0005429,Alabama,Standard,Paid Search,Mobile App,2026-05-11 14:31:45,2,2,0,2025-08-08 00:00:00,2026-06-05 00:00:00,271.97,True,True,True,2025-08-01 00:00:00,Late,Two orders,High value
+C0005456,Texas,Standard,Paid Search,Mobile App,2025-03-04 09:48:02,3,3,0,2025-02-11 00:00:00,2026-05-28 00:00:00,106.73,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,Mid value
+C0005793,Maine,Standard,Direct,Mobile App,2026-01-15 20:46:46,3,2,1,2025-03-09 00:00:00,2025-06-23 00:00:00,153.89,True,True,True,2025-03-01 00:00:00,Not judged,Two orders,Mid value
+C0005874,California,Standard,Organic Search,Mobile Web,2025-04-13 17:50:46,1,0,1,,,,False,,,,,No completed order,
+C0005933,Maine,Standard,Organic Search,Mobile App,2025-04-27 16:01:54,2,2,0,2026-06-12 00:00:00,2026-10-13 00:00:00,446.92,True,True,True,2026-06-01 00:00:00,On time,Two orders,High value
+C0006176,Washington,Standard,Social,Desktop,2025-02-06 06:09:52,3,3,0,2025-06-29 00:00:00,2026-04-04 00:00:00,334.82,True,True,True,2025-06-01 00:00:00,Not judged,Three or more orders,High value
+C0006221,Vermont,Standard,Social,Mobile Web,2025-05-08 09:22:32,2,2,0,2025-11-15 00:00:00,2026-09-24 00:00:00,44.54,True,True,True,2025-11-01 00:00:00,Late,Two orders,Low value
+C0006297,Kansas,Plus,Social,Mobile Web,2025-04-06 09:07:28,3,3,0,2025-03-06 00:00:00,2025-09-22 00:00:00,546.71,True,True,True,2025-03-01 00:00:00,On time,Three or more orders,High value
+C0006331,Alabama,Standard,Email,Mobile Web,2025-12-06 08:09:07,3,3,0,2025-06-30 00:00:00,2026-03-31 00:00:00,60.32,True,True,True,2025-06-01 00:00:00,Late,Three or more orders,Low value
+C0006656,Oregon,Plus,Paid Search,Desktop,2025-03-11 05:57:39,2,2,0,2025-09-18 00:00:00,2026-02-25 00:00:00,149.31,True,True,True,2025-09-01 00:00:00,Late,Two orders,Mid value
+C0006769,Oregon,Standard,Referral,Mobile App,2025-02-16 01:05:34,1,1,0,2026-01-07 00:00:00,2026-01-07 00:00:00,132.21,True,False,True,2026-01-01 00:00:00,Not judged,One order,Mid value
+C0007138,Illinois,Standard,Social,Mobile App,2025-11-20 22:31:55,2,2,0,2025-06-21 00:00:00,2026-02-19 00:00:00,27.52,True,True,True,2025-06-01 00:00:00,Late,Two orders,Low value
+C0007162,Kansas,Standard,Email,Mobile Web,2025-10-21 05:36:23,3,3,0,2025-06-05 00:00:00,2026-09-16 00:00:00,88.26,True,True,True,2025-06-01 00:00:00,Late,Three or more orders,Mid value
+C0007246,Nebraska,Plus,Paid Search,Desktop,2025-01-21 05:03:03,3,3,0,2025-10-23 00:00:00,2026-05-18 00:00:00,169.42,True,True,True,2025-10-01 00:00:00,Late,Three or more orders,Mid value
+C0007387,South Carolina,Standard,Organic Search,Desktop,2026-10-26 19:31:16,2,2,0,2025-02-07 00:00:00,2026-10-07 00:00:00,289.52,True,True,True,2025-02-01 00:00:00,Late,Two orders,High value
+C0007432,New Mexico,Standard,Social,Desktop,2026-05-04 06:54:40,2,1,1,2025-04-08 00:00:00,2025-04-08 00:00:00,143.06,True,False,True,2025-04-01 00:00:00,Late,One order,Mid value
+C0007434,Montana,Standard,Paid Search,Desktop,2025-05-28 06:13:10,4,3,1,2025-09-09 00:00:00,2026-07-15 00:00:00,155.97,True,True,True,2025-09-01 00:00:00,Late,Three or more orders,Mid value
+C0007649,District of Columbia,Standard,Affiliate,Mobile App,2026-02-11 20:07:04,2,2,0,2025-08-03 00:00:00,2026-03-10 00:00:00,131.87,True,True,True,2025-08-01 00:00:00,Late,Two orders,Mid value
+C0007761,Maine,Standard,Organic Search,Mobile App,2025-05-09 15:47:39,2,2,0,2026-07-22 00:00:00,2026-09-23 00:00:00,213.18,True,True,True,2026-07-01 00:00:00,On time,Two orders,High value
+C0007925,District of Columbia,Standard,Referral,Desktop,2025-02-05 03:07:18,1,1,0,2025-08-25 00:00:00,2025-08-25 00:00:00,147.62,True,False,True,2025-08-01 00:00:00,Not judged,One order,Mid value
+C0007935,Iowa,Standard,Referral,Desktop,2025-03-31 18:02:41,3,3,0,2025-01-21 00:00:00,2026-09-06 00:00:00,288.86,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0008088,Oklahoma,Standard,Social,Mobile Web,2025-03-21 11:05:07,1,1,0,2026-01-31 00:00:00,2026-01-31 00:00:00,97.82,True,False,True,2026-01-01 00:00:00,On time,One order,Mid value
+C0008266,Nebraska,Standard,Social,Mobile App,2026-04-26 03:05:34,1,1,0,2026-05-01 00:00:00,2026-05-01 00:00:00,53.37,True,False,True,2026-05-01 00:00:00,Late,One order,Low value
+C0008615,Hawaii,Standard,Referral,Mobile App,2025-06-04 05:16:47,3,3,0,2025-04-03 00:00:00,2026-05-31 00:00:00,88.15,True,True,True,2025-04-01 00:00:00,Late,Three or more orders,Mid value
+C0008623,Mississippi,Plus,Organic Search,Mobile App,2026-08-09 16:43:45,1,1,0,2026-03-25 00:00:00,2026-03-25 00:00:00,242.62,True,False,True,2026-03-01 00:00:00,On time,One order,High value
+C0008845,Wisconsin,Standard,Affiliate,Desktop,2026-01-11 16:39:58,2,2,0,2025-04-16 00:00:00,2025-08-26 00:00:00,80.28,True,True,True,2025-04-01 00:00:00,Late,Two orders,Mid value
+C0008959,Wisconsin,Standard,Organic Search,Mobile App,2026-03-27 07:50:37,1,0,1,,,,False,,,,,No completed order,
+C0009000,Missouri,Standard,Email,Mobile App,2025-10-04 19:58:11,4,3,1,2026-02-11 00:00:00,2026-07-25 00:00:00,120.69,True,True,True,2026-02-01 00:00:00,On time,Three or more orders,Mid value
+C0009138,Massachusetts,Standard,Social,Mobile App,2026-08-07 04:06:37,2,2,0,2026-07-31 00:00:00,2026-08-07 00:00:00,43.49,True,True,True,2026-07-01 00:00:00,On time,Two orders,Low value
+C0009210,Ohio,Plus,Direct,Mobile Web,2026-08-05 23:56:19,1,1,0,2026-01-20 00:00:00,2026-01-20 00:00:00,28.66,True,False,True,2026-01-01 00:00:00,Late,One order,Low value
+C0009247,Maine,Standard,Organic Search,Desktop,2026-10-28 12:33:49,1,0,1,,,,False,,,,,No completed order,
+C0009600,New Jersey,Plus,Organic Search,Mobile Web,2025-11-13 14:06:18,3,3,0,2025-01-20 00:00:00,2026-09-29 00:00:00,276.23,True,True,True,2025-01-01 00:00:00,Late,Three or more orders,High value
+C0010507,New Hampshire,Standard,Direct,Mobile App,2026-09-14 12:25:00,1,1,0,2026-03-17 00:00:00,2026-03-17 00:00:00,49.39,True,False,True,2026-03-01 00:00:00,On time,One order,Low value
+C0010677,Maryland,Plus,Referral,Mobile App,2026-07-22 10:15:19,1,1,0,2025-02-02 00:00:00,2025-02-02 00:00:00,16.82,True,False,True,2025-02-01 00:00:00,Late,One order,Low value
+C0010818,Minnesota,Standard,Direct,Mobile Web,2026-03-17 05:22:00,2,2,0,2025-05-25 00:00:00,2026-09-30 00:00:00,360.86,True,True,True,2025-05-01 00:00:00,Late,Two orders,High value
+C0010876,Kansas,Standard,Organic Search,Desktop,2025-03-16 01:19:01,2,2,0,2025-10-17 00:00:00,2026-10-28 00:00:00,92.58,True,True,True,2025-10-01 00:00:00,On time,Two orders,Mid value
+C0010916,North Carolina,Standard,Organic Search,Mobile Web,2025-01-01 05:02:53,2,2,0,2026-01-05 00:00:00,2026-05-06 00:00:00,117.57,True,True,True,2026-01-01 00:00:00,Late,Two orders,Mid value
+C0011271,Maine,Plus,Direct,Mobile Web,2026-06-08 18:33:33,1,1,0,2026-04-26 00:00:00,2026-04-26 00:00:00,10.61,True,False,True,2026-04-01 00:00:00,Late,One order,Low value
+C0011359,Georgia,Standard,Affiliate,Desktop,2026-03-21 23:05:32,3,3,0,2025-08-05 00:00:00,2026-05-08 00:00:00,80.45,True,True,True,2025-08-01 00:00:00,Late,Three or more orders,Mid value
+C0011650,Colorado,Standard,Affiliate,Desktop,2026-10-28 13:29:40,2,2,0,2026-02-18 00:00:00,2026-05-31 00:00:00,45.36,True,True,True,2026-02-01 00:00:00,Late,Two orders,Low value
+C0012185,South Carolina,Standard,Social,Mobile Web,2025-01-01 06:41:38,2,2,0,2025-02-06 00:00:00,2026-09-24 00:00:00,204.9,True,True,True,2025-02-01 00:00:00,Late,Two orders,High value
+C0012239,Maryland,Standard,Social,Mobile App,2026-06-02 08:06:17,2,2,0,2025-01-10 00:00:00,2025-04-18 00:00:00,243.87,True,True,True,2025-01-01 00:00:00,On time,Two orders,High value
+C0012322,Illinois,Standard,Organic Search,Mobile App,2026-04-19 11:46:14,1,1,0,2026-01-23 00:00:00,2026-01-23 00:00:00,145.8,True,False,True,2026-01-01 00:00:00,Late,One order,Mid value
+C0012346,Tennessee,Standard,Organic Search,Mobile Web,2025-02-04 13:40:25,3,2,1,2025-05-21 00:00:00,2026-04-15 00:00:00,79.1,True,True,True,2025-05-01 00:00:00,On time,Two orders,Mid value
+C0012989,Idaho,Standard,Organic Search,Desktop,2026-08-28 08:08:20,1,1,0,2025-04-25 00:00:00,2025-04-25 00:00:00,68.21,True,False,True,2025-04-01 00:00:00,Late,One order,Mid value
+C0013120,Maryland,Standard,Social,Mobile App,2026-08-01 21:57:09,1,0,1,,,,False,,,,,No completed order,
+C0013484,Washington,Standard,Email,Mobile Web,2026-01-26 00:27:55,3,2,1,2025-04-19 00:00:00,2026-07-04 00:00:00,59.61,True,True,True,2025-04-01 00:00:00,Late,Two orders,Low value
+C0013722,Rhode Island,Standard,Paid Search,Mobile App,2026-02-21 08:22:13,3,3,0,2025-04-15 00:00:00,2026-03-05 00:00:00,93.02,True,True,True,2025-04-01 00:00:00,Not judged,Three or more orders,Mid value
+C0014416,Wyoming,Plus,Social,Mobile Web,2026-09-30 16:33:56,2,2,0,2025-05-16 00:00:00,2025-12-26 00:00:00,223.87,True,True,True,2025-05-01 00:00:00,Late,Two orders,High value
+C0014477,Connecticut,Standard,Organic Search,Mobile App,2026-07-30 08:32:30,2,0,2,,,,False,,,,,No completed order,
+C0015235,Hawaii,Standard,Paid Search,Mobile App,2025-12-20 09:16:40,1,1,0,2025-10-23 00:00:00,2025-10-23 00:00:00,50.92,True,False,True,2025-10-01 00:00:00,Late,One order,Low value
+C0015279,North Dakota,Standard,Organic Search,Mobile App,2025-02-05 02:13:38,1,0,1,,,,False,,,,,No completed order,
+C0015444,Rhode Island,Standard,Referral,Mobile App,2025-01-19 17:21:07,2,2,0,2025-03-08 00:00:00,2025-09-21 00:00:00,70.15,True,True,True,2025-03-01 00:00:00,Late,Two orders,Mid value
+C0015896,New Mexico,Standard,Email,Mobile App,2026-02-08 08:13:24,1,0,1,,,,False,,,,,No completed order,
+C0016120,Connecticut,Standard,Organic Search,Mobile Web,2025-02-21 19:34:42,2,2,0,2025-06-05 00:00:00,2026-04-11 00:00:00,44.74,True,True,True,2025-06-01 00:00:00,Late,Two orders,Low value
+C0016267,Kentucky,Standard,Organic Search,Desktop,2026-04-07 14:46:49,2,2,0,2025-06-24 00:00:00,2026-08-28 00:00:00,197.36,True,True,True,2025-06-01 00:00:00,Late,Two orders,High value
+C0017155,Illinois,Standard,Organic Search,Desktop,2026-03-01 01:02:43,3,3,0,2025-03-12 00:00:00,2026-09-09 00:00:00,134.57,True,True,True,2025-03-01 00:00:00,On time,Three or more orders,Mid value
+C0017310,Colorado,Standard,Affiliate,Mobile App,2026-03-26 11:45:50,1,1,0,2025-01-07 00:00:00,2025-01-07 00:00:00,188.93,True,False,True,2025-01-01 00:00:00,Late,One order,High value
+C0018321,Wyoming,Standard,Paid Search,Mobile Web,2025-04-19 17:31:17,1,1,0,2026-04-19 00:00:00,2026-04-19 00:00:00,278.43,True,False,True,2026-04-01 00:00:00,Late,One order,High value
+C0019408,Minnesota,Plus,Direct,Mobile App,2026-03-21 18:02:27,1,1,0,2025-10-07 00:00:00,2025-10-07 00:00:00,8.68,True,False,True,2025-10-01 00:00:00,Late,One order,Low value
+C0019815,Rhode Island,Standard,Email,Mobile App,2026-10-12 01:55:57,1,1,0,2025-08-28 00:00:00,2025-08-28 00:00:00,85.19,True,False,True,2025-08-01 00:00:00,Not judged,One order,Mid value
+C0019863,North Carolina,Standard,Paid Search,Mobile App,2026-03-20 05:46:21,2,2,0,2025-05-30 00:00:00,2026-02-23 00:00:00,91.96,True,True,True,2025-05-01 00:00:00,Not judged,Two orders,Mid value
+C0019955,Florida,Standard,Direct,Mobile App,2026-04-02 17:15:29,1,1,0,2026-02-07 00:00:00,2026-02-07 00:00:00,27.44,True,False,True,2026-02-01 00:00:00,Late,One order,Low value
+C0020348,New York,Standard,Social,Desktop,2025-12-13 16:58:29,1,0,1,,,,False,,,,,No completed order,
+C0020777,Massachusetts,Plus,Direct,Mobile Web,2026-02-23 21:17:51,1,1,0,2025-10-09 00:00:00,2025-10-09 00:00:00,213.45,True,False,True,2025-10-01 00:00:00,Late,One order,High value
+C0020820,Tennessee,Standard,Social,Mobile App,2025-03-13 02:01:57,1,1,0,2025-07-17 00:00:00,2025-07-17 00:00:00,52.13,True,False,True,2025-07-01 00:00:00,On time,One order,Low value
+C0022004,New Mexico,Standard,Organic Search,Mobile App,2026-06-01 03:05:28,1,1,0,2026-09-14 00:00:00,2026-09-14 00:00:00,132.57,True,False,False,2026-09-01 00:00:00,Late,One order,Mid value
+C0023039,Hawaii,Premium,Social,Mobile App,2025-09-27 00:21:13,3,2,1,2025-06-14 00:00:00,2025-12-28 00:00:00,221.98,True,True,True,2025-06-01 00:00:00,Not judged,Two orders,High value
+C0023212,Minnesota,Standard,Organic Search,Desktop,2026-05-17 10:39:16,1,1,0,2026-10-09 00:00:00,2026-10-09 00:00:00,122.06,True,False,False,2026-10-01 00:00:00,On time,One order,Mid value
+C0023279,New Mexico,Standard,Paid Search,Desktop,2026-07-19 17:54:26,1,1,0,2026-05-12 00:00:00,2026-05-12 00:00:00,28.26,True,False,True,2026-05-01 00:00:00,On time,One order,Low value
+C0023337,Mississippi,Plus,Paid Search,Mobile Web,2025-08-24 01:22:33,1,1,0,2025-03-07 00:00:00,2025-03-07 00:00:00,17.52,True,False,True,2025-03-01 00:00:00,On time,One order,Low value
+C0023992,Louisiana,Standard,,Desktop,2026-02-28 13:48:06,1,1,0,2025-07-07 00:00:00,2025-07-07 00:00:00,62.71,True,False,True,2025-07-01 00:00:00,Late,One order,Mid value
+C0025153,Delaware,Standard,Paid Search,Mobile Web,2026-07-09 05:50:13,1,1,0,2026-03-24 00:00:00,2026-03-24 00:00:00,176.45,True,False,True,2026-03-01 00:00:00,On time,One order,Mid value
+C0025194,Iowa,Standard,Organic Search,Mobile App,2026-10-31 13:51:31,2,2,0,2026-08-13 00:00:00,2026-10-24 00:00:00,98.3,True,True,False,2026-08-01 00:00:00,Late,Two orders,Mid value
+C0028666,Colorado,Standard,Paid Search,Mobile Web,2025-10-09 23:04:57,2,2,0,2025-11-06 00:00:00,2026-01-13 00:00:00,152.93,True,True,True,2025-11-01 00:00:00,Not judged,Two orders,Mid value
+C0030088,Vermont,Standard,Affiliate,Mobile App,2026-03-12 23:43:32,1,1,0,2026-01-31 00:00:00,2026-01-31 00:00:00,45.51,True,False,True,2026-01-01 00:00:00,Not judged,One order,Low value
+C0031310,New York,Standard,Organic Search,Mobile Web,2026-02-15 08:14:27,1,1,0,2026-04-24 00:00:00,2026-04-24 00:00:00,78.94,True,False,True,2026-04-01 00:00:00,Late,One order,Mid value
+C0031397,Michigan,Standard,Paid Search,Desktop,2025-09-16 02:36:23,1,1,0,2025-03-12 00:00:00,2025-03-12 00:00:00,102.59,True,False,True,2025-03-01 00:00:00,Late,One order,Mid value
+C0034524,Maryland,Standard,Paid Search,Mobile App,2025-07-09 22:46:40,1,1,0,2026-08-18 00:00:00,2026-08-18 00:00:00,185.66,True,False,False,2026-08-01 00:00:00,Not judged,One order,High value
+C0034962,Maryland,Standard,Social,Tablet,2025-04-18 07:09:40,1,1,0,2026-08-09 00:00:00,2026-08-09 00:00:00,294.75,True,False,False,2026-08-01 00:00:00,Late,One order,High value
+C0036583,Montana,Standard,Organic Search,Desktop,2025-12-17 04:29:58,1,1,0,2026-08-01 00:00:00,2026-08-01 00:00:00,8.53,True,False,True,2026-08-01 00:00:00,Late,One order,Low value
+C0036842,Maine,Plus,Social,Mobile App,2025-08-08 16:49:22,1,1,0,2025-11-30 00:00:00,2025-11-30 00:00:00,106.05,True,False,True,2025-11-01 00:00:00,On time,One order,Mid value
+C0037465,Arizona,Standard,Social,Mobile App,2025-01-09 23:23:19,1,1,0,2026-09-01 00:00:00,2026-09-01 00:00:00,19.88,True,False,False,2026-09-01 00:00:00,On time,One order,Low value
+C0038073,Kansas,Plus,Direct,Mobile Web,2026-01-03 00:01:47,1,0,1,,,,False,,,,,No completed order,
+C0038087,New Jersey,Standard,Referral,Desktop,2026-07-15 16:42:45,1,1,0,2025-01-05 00:00:00,2025-01-05 00:00:00,41.72,True,False,True,2025-01-01 00:00:00,Late,One order,Low value
+C0038707,New Jersey,Standard,Paid Search,Mobile Web,2025-06-28 06:33:58,3,3,0,2025-02-05 00:00:00,2026-03-05 00:00:00,192.39,True,True,True,2025-02-01 00:00:00,Late,Three or more orders,High value
+C0039352,Illinois,Standard,Social,Mobile Web,2025-06-23 06:27:57,1,1,0,2025-07-31 00:00:00,2025-07-31 00:00:00,667.18,True,False,True,2025-07-01 00:00:00,Late,One order,High value
+C0039454,Alaska,Standard,Direct,Mobile App,2026-02-22 03:27:43,1,1,0,2025-06-25 00:00:00,2025-06-25 00:00:00,237.29,True,False,True,2025-06-01 00:00:00,Late,One order,High value
+C0041421,Arizona,Standard,Email,Desktop,2025-02-23 22:56:20,2,2,0,2025-04-06 00:00:00,2026-02-08 00:00:00,26.29,True,True,True,2025-04-01 00:00:00,Not judged,Two orders,Low value
+C0042933,Montana,Standard,Organic Search,Mobile Web,2025-03-29 09:49:51,1,1,0,2025-08-19 00:00:00,2025-08-19 00:00:00,6.73,True,False,True,2025-08-01 00:00:00,Late,One order,Low value
+C0044777,Nevada,Standard,Paid Search,Desktop,2025-09-22 22:47:57,1,1,0,2026-04-24 00:00:00,2026-04-24 00:00:00,506.16,True,False,True,2026-04-01 00:00:00,Late,One order,High value
+C0045675,North Carolina,Plus,Referral,Mobile App,2025-12-27 03:34:45,2,2,0,2026-06-29 00:00:00,2026-08-07 00:00:00,254.34,True,True,True,2026-06-01 00:00:00,Late,Two orders,High value
+C0046454,Alabama,Standard,Paid Search,Tablet,2026-01-27 11:01:24,1,1,0,2025-10-14 00:00:00,2025-10-14 00:00:00,24.77,True,False,True,2025-10-01 00:00:00,Not judged,One order,Low value
+C0047609,Hawaii,Plus,Organic Search,Mobile App,2025-03-01 18:14:30,1,1,0,2026-09-18 00:00:00,2026-09-18 00:00:00,62.31,True,False,False,2026-09-01 00:00:00,Late,One order,Mid value
+C0048203,Connecticut,Plus,Email,Desktop,2026-06-05 06:07:48,1,1,0,2026-10-02 00:00:00,2026-10-02 00:00:00,26.06,True,False,False,2026-10-01 00:00:00,Not judged,One order,Low value
+C0054204,Maine,Standard,Affiliate,Mobile App,2026-01-20 20:23:05,1,1,0,2025-08-12 00:00:00,2025-08-12 00:00:00,76.35,True,False,True,2025-08-01 00:00:00,Late,One order,Mid value
+C0055006,Iowa,Standard,Organic Search,Mobile App,2026-01-01 02:32:17,1,1,0,2026-07-05 00:00:00,2026-07-05 00:00:00,154.44,True,False,True,2026-07-01 00:00:00,Late,One order,Mid value
+C0055068,Kentucky,Standard,Email,Mobile App,2026-03-18 13:31:11,1,1,0,2025-09-03 00:00:00,2025-09-03 00:00:00,429.85,True,False,True,2025-09-01 00:00:00,Late,One order,High value
+C0056071,Nebraska,Standard,Social,Mobile Web,2025-04-26 12:46:38,1,1,0,2025-03-22 00:00:00,2025-03-22 00:00:00,130.89,True,False,True,2025-03-01 00:00:00,Late,One order,Mid value
+C0057122,Virginia,Standard,Email,Desktop,2025-02-22 05:44:09,1,1,0,2025-07-27 00:00:00,2025-07-27 00:00:00,66.5,True,False,True,2025-07-01 00:00:00,Late,One order,Mid value
+C0057853,Oklahoma,Standard,Paid Search,Mobile App,2025-06-05 14:43:06,1,1,0,2025-11-24 00:00:00,2025-11-24 00:00:00,42.49,True,False,True,2025-11-01 00:00:00,Late,One order,Low value
+C0058195,Minnesota,,Organic Search,Mobile Web,2026-05-13 10:03:49,1,1,0,2026-05-14 00:00:00,2026-05-14 00:00:00,83.79,True,False,True,2026-05-01 00:00:00,On time,One order,Mid value
+C0058522,Illinois,Plus,Social,Mobile App,2025-10-20 19:29:44,1,1,0,2026-03-13 00:00:00,2026-03-13 00:00:00,100.68,True,False,True,2026-03-01 00:00:00,Not judged,One order,Mid value
+C0058844,Indiana,Premium,Organic Search,Mobile Web,2025-12-10 08:17:40,1,1,0,2025-08-20 00:00:00,2025-08-20 00:00:00,56.6,True,False,True,2025-08-01 00:00:00,On time,One order,Low value
+C0059815,Wisconsin,Plus,Referral,Mobile App,2025-06-06 09:49:28,1,1,0,2026-03-20 00:00:00,2026-03-20 00:00:00,186.31,True,False,True,2026-03-01 00:00:00,On time,One order,High value
