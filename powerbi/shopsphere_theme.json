@@ -1,0 +1,42 @@
+{
+  "name": "ShopSphere",
+  "dataColors": ["#2457C5", "#7FA11E", "#D9534F", "#8A97B5", "#1B2A4E", "#9DB6E8", "#B7CF6B", "#F0A29F"],
+  "background": "#FFFFFF",
+  "foreground": "#1B2A4E",
+  "tableAccent": "#2457C5",
+  "good": "#7FA11E",
+  "bad": "#D9534F",
+  "neutral": "#8A97B5",
+  "maximum": "#2457C5",
+  "center": "#E7ECF7",
+  "minimum": "#D9534F",
+  "textClasses": {
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#1B2A4E" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1B2A4E" },
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#FFFFFF" },
+    "header":  { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#1B2A4E" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{
+          "show": true,
+          "fontColor": { "solid": { "color": "#FFFFFF" } },
+          "background": { "solid": { "color": "#2457C5" } },
+          "fontFamily": "Segoe UI Semibold",
+          "fontSize": 12
+        }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#C9D6F2" } }, "radius": 6 }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#1B2A4E" } }, "fontFamily": "Segoe UI", "fontSize": 10 }],
+        "valueAxis": [{ "labelColor": { "solid": { "color": "#1B2A4E" } }, "fontFamily": "Segoe UI", "fontSize": 10 }],
+        "gridlines": [{ "color": { "solid": { "color": "#E1E7F5" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#EAF0FB" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
