@@ -147,4 +147,4 @@ These are statements about the data that have **not** been verified. Tick each o
 - [ ] CSAT is missing for a share of tickets, and the missing tickets differ from the rest.
 - [x] Not every registered customer has placed an order: 39,951 of 60,120 have no order.
 
-"late delivery hurts the customer experience" as: "Not supported for returns, ratings, repeat buying and CSAT. Support tickets show a small upward drift (11.3 to 11.9 per 100 orders). See Stage 7."
+"late delivery hurts the customer experience" as: "Not supported for returns, ratings, repeat buying and CSAT. Support tickets show a small upward drift (11.3 to 11.9 per 100 orders). See Stage 7." :- Not supported for returns, ratings, repeat buying and CSAT; support tickets show a small upward drift (11.3 to 11.9 per 100 orders). See Stage 7.
