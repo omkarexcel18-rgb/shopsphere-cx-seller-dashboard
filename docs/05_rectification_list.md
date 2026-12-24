@@ -56,6 +56,6 @@ Titles that quote a number describe the full data set. Charts and cards follow t
 This is stated in the README.
 
 ## Still to do
-- [ ] Rename sample variables with the s_ prefix in 04_exploration.ipynb and rerun the sample check
+-[x]  Rename sample variables with the s_ prefix in 04_exploration.ipynb and rerun the sample check
 - [ ] README: Key findings, What the data does not show, Limitations
 - [ ] Brief: tick Section 6, status Final
