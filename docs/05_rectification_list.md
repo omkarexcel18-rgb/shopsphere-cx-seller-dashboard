@@ -1,39 +1,61 @@
-# Rectification list (to do after all first drafts)
+# Dashboard rectification log
+
+Status: first drafts of all five pages were built, then fixed in one session.
+Every number was checked against Python.
 
 ## Global
-- One grid on every page; titles 12 Bold, subtitles 10, both on one line
-- Page navigation buttons; check every slicer on every panel; one palette check
+- [x] One 1280 x 720 grid on every page (20 px margins, content from X 228 to 1260, Y 80 to 700)
+- [x] Titles size 12 Bold, subtitles size 10, one line
+- [x] KPI label colour changed to navy so labels can be read
+- [x] Every slicer checked on every panel
+- [x] Palette check
+- [ ] Page navigation buttons: skipped by choice (page tabs are used)
 
 ## Overview
-- Remove the duplicate "on-time by speed" chart
-- Line chart Y axis minimum 0; fix scrollbar and slicer heights
-- Label the repeat-rate KPI (customer IDs are lopsided)
-- Test the dollar value of failed orders (Cancelled vs Payment Failed); add a panel only if the gap is clear
+- [x] Duplicate "on-time by speed" chart removed
+- [x] Fulfilment model slicer replaced with Sale event (the old slicer moved only Net Revenue)
+- [x] Revenue chart widened to full width
+- [ ] Revenue axis from 0: kept as is by choice
+- [ ] Failed-order dollar value test: not done, optional
 
 ## Delivery
-- Judged Shipments card display units None
-- Shorten packing and what-if titles and subtitles
-- Carrier chart: all 6 carriers visible, no scrollbar
-- What-if x-axis labels; slicer header size 12
+- [x] All six carriers visible, no scrollbar
+- [x] Packing, what-if and carrier subtitles shortened
+- [x] Carrier percentages moved inside the bars
+- [x] What-if axis range extended so the last label fits
+- [ ] Judged Shipments card shows 139K (header says 138,656): kept by choice
+- [ ] Map legend: decided against
 
 ## Sellers
-- Panel A: speed order, 60 to 100% axis, label positions, shorter title
-- Panel C: show the Top 40 bar, remove the dashed line
-- Panel D: column chart
-- Panel B: x-axis title; Sellers card display units None; slicer width
+- [x] Late share chart: speeds in order, axis 60 to 100%, six labels visible
+- [x] Revenue tiers chart: all three tiers visible
+- [x] Category chart: clutter removed, numbers taken out of the title
+- [x] Fulfilment slicer no longer changes the lateness chart
+- [x] Handling chart checked: the bars barely move under a filter because the data is flat (1.08 to 1.10 days)
 
 ## Customer Experience
-- Panels A and C: hide X axis and legend, fix colours; slicer: Fulfilment model to Sale event
-- Donut centres and 0-decimal labels; header separator; card decimals
-- Align panels to the Delivery grid
-- Check Arrived late: Power BI 1,138 vs Python 1,157
+- [x] Issue-type and return-reason charts show every bar
+- [x] Fulfilment model slicer replaced with Sale event
+- [x] Donut labels at 0 decimals; header and card decimals fixed
+- [x] Arrived late: Power BI showed 1,138, data says 1,157. Cause: two filters carried over when the chart was copied. Removed.
 
 ## Actions and Notes
-- Line 2 regular weight, size 10 in every card; fix the Card 5 sentence
-- Re-read every number against the insight register
+- [x] Card heights and text trimmed, no scrollbars
+- [x] Card 5 wording corrected; Card 6 lists all six preventable reasons
 
-## Docs and code
-- Rename sample variables with the s_ prefix in 04_exploration.ipynb and re-run the sample check (24 of 24)
-- Add origin_state to the export cell if we ever chart it
-- README: Key findings, What the data does not show, Limitations
-- Brief: tick Section 6, set status to Final
+## Bugs found during the session
+| Bug | Cause | Fix |
+|---|---|---|
+| Slicer moved only one card | Field came from the sellers table, which filters order lines only | Use a field from the orders table |
+| Chart blank after copying | Old fields left in the copy | Clear every well and the Filters pane |
+| Return chart 1.6% low | Filters copied from other charts | Removed |
+| Rating card 4.1 vs 4.12 | Decimals set wrongly | Set to 2 |
+
+## Decision on headline numbers
+Titles that quote a number describe the full data set. Charts and cards follow the slicers.
+This is stated in the README.
+
+## Still to do
+- [ ] Rename sample variables with the s_ prefix in 04_exploration.ipynb and rerun the sample check
+- [ ] README: Key findings, What the data does not show, Limitations
+- [ ] Brief: tick Section 6, status Final
