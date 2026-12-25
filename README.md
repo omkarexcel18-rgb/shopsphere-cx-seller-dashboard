@@ -66,7 +66,7 @@ Titles that quote a number describe the full data set. Charts and cards follow t
 | Most returns are preventable | 66.5% of returns (7,977 of 12,000) cite damage, defects, wrong, missing or not-as-described items, or late arrival | Seller quality and packaging |
 | The backlog is stale | 3,028 tickets open or escalated, 87.7% older than 90 days. $136,194 of the $157,953 in pending refunds (86.2%) has waited over 90 days | Clear the queue and set an escalation rule |
 
-Ages are measured from the newest record in each table. The full list, with evidence and status, is in [`docs/06_dashboard_insights.md`](docs/06_dashboard_insights.md).
+Ages are measured from the newest record in each table. The full list, with evidence and status, is in [`docs/04_dashboard_insights.md`](docs/04_dashboard_insights.md).
 
 ## What I tested and did not find
 
@@ -95,7 +95,7 @@ I treat a flat result as an answer, not a failure.
 4. **Feature engineering:** lateness, handling and transit days, ticket and return age, net revenue.
 5. **Explore:** tested ideas and kept only the gaps big enough to see.
 6. **Model and measure:** a Power BI star schema (10 relationships) and eight KPI measures, each re-computed in Python. Net Revenue matches to the cent ($13,817,022.82).
-7. **Dashboard:** five first drafts, then one rectification session. The log is in [`docs/07_rectification_list.md`](docs/07_rectification_list.md).
+7. **Dashboard:** five first drafts, then one rectification session. The log is in [`docs/05_rectification_list.md`](docs/05_rectification_list.md).
 
 A few decisions that shape the numbers:
 
@@ -140,9 +140,9 @@ shopsphere-cx-seller-dashboard/
 ```
 
 - [`docs/01_project_brief.md`](docs/01_project_brief.md): the question and the plan
-- [`docs/05_data_dictionary.md`](docs/05_data_dictionary.md): every column explained
-- [`docs/06_dashboard_insights.md`](docs/06_dashboard_insights.md): every insight, its evidence and its status
-- [`docs/07_rectification_list.md`](docs/07_rectification_list.md): the dashboard quality checks and the bugs I found
+- [`docs/03_data_dictionary.md`](docs/03_data_dictionary.md): every column explained
+- [`docs/04_dashboard_insights.md`](docs/04_dashboard_insights.md): every insight, its evidence and its status
+- [`docs/05_rectification_list.md`](docs/05_rectification_list.md): the dashboard quality checks and the bugs I found
 
 ## Run it
 
