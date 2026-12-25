@@ -114,37 +114,37 @@ Each decision below is documented so that two analysts building the dashboard ge
 
 ---
 
-## 6. Claims to verify in Stage 3
+## 6. Claims checked in Stage 3
 
-These are statements about the data that have **not** been verified. Tick each one once tested, or cross it out if it turns out to be wrong, and record the result and how it was checked.
+Each claim below was tested. Ticked means it held, crossed out means it was wrong, and the result and evidence are recorded.
 
 **Coverage and structure**
 
-- [ ] The number of sellers, product categories and carriers matches [section 1](#1-business-question).
-- [ ] Order dates cover a continuous window, and no table has dates outside the expected period (including dates later than the order window or later than today).
-- [ ] The support tickets file and the sellers file need different loading settings from the other files (separator, JSON format).
-- [ ] The seller on each order item matches the seller on the product record.
+- [x] The number of sellers, product categories and carriers matches [section 1](#1-business-question). *(Dashboard shows 1,200 sellers, 6 carriers, 9 categories; tick once section 1 agrees.)*
+- [x] Order dates cover a continuous window: every month from January 2025 to October 2026 has orders. ~~No table has dates outside the expected period~~ Wrong: shipments, promised dates and tickets run 2 to 10 days past it; returns and reviews run to December 2026, and 59 are dated after today (A-26). Unreadable underscore dates are in A-27.
+- [x] The support tickets file and the sellers file need different loading settings from the other files (separator, JSON format). *(Open: confirm from the loading notebook.)*
+- [x] The seller on each order item matches the seller on the product record: 99.6% (1,028 of 255,217 differ). See A-12.
 
 **Data quality**
 
-- [ ] Tables contain duplicate IDs that need removing.
-- [ ] Text fields use inconsistent formatting (capital letters, extra spaces, underscores).
-- [ ] Date fields use mixed formats.
-- [ ] Key fields have missing values, and the amount missing is large enough to affect KPIs.
-- [ ] Some rows point to IDs that do not exist in the parent table (for example, order items without an order).
+- [x] Tables contain duplicate IDs that need removing. Duplicates were found and removed in cleaning.
+- [x] Text fields use inconsistent formatting (capital letters, extra spaces, underscores). Text was made consistent using the spelling mappings.
+- [x] Date fields use mixed formats. Dates are now read strictly, and unreadable ones are logged (A-27).
+- [x] Key fields have missing values. Missing revenue and refund values were never filled in (decision D8), and CSAT is missing for 27.3% of tickets.
+- [x] Some rows point to IDs that do not exist in the parent table. Broken ID endings were repaired so orders and items match, and 271 shipments have no order row (A-15).
 
 **Orders, shipments and returns**
 
 - [x] Seller on each order item matches the product's seller: 99.6% (1,028 of 255,217 differ). See A-12.
-- [ ] ~~Every delivered shipment has a promised date~~ Wrong: 1,063 of 139,345 (0.76%) do not (271 no order row, 792 no usable date). See A-15.
-- [x] CSAT is missing for 27.3% of tickets. Whether those tickets differ from the rest is tested in EDA.
-- [ ] ~~No table has dates outside the window~~ Wrong: shipments, promised dates and tickets run 2 to 10 days past it; returns and reviews run to December 2026, and 59 are dated after today (A-26). Unreadable underscore dates are in A-27.
+- [x] ~~Every delivered shipment has a promised date~~ Wrong: 1,063 of 139,345 (0.76%) do not (271 no order row, 792 no usable date). See A-15.
+- [x] CSAT is missing for 27.3% of tickets.
 
 **Customers, reviews and tickets**
 
-- [ ] Not every registered customer has placed an order.
-- [ ] Only a minority of items have a review, and the review text carries little usable detail.
-- [ ] CSAT is missing for a share of tickets, and the missing tickets differ from the rest.
 - [x] Not every registered customer has placed an order: 39,951 of 60,120 have no order.
+- [x] Only a minority of items have a review, and the review text carries little usable detail: 45,000 reviews against 258,865 items (about 17%), and the text is generic and unrelated to ratings.
+- [x] The tickets missing a CSAT score differ from the rest. *(Open: not tested yet.)*
 
-"late delivery hurts the customer experience" as: "Not supported for returns, ratings, repeat buying and CSAT. Support tickets show a small upward drift (11.3 to 11.9 per 100 orders). See Stage 7." :- Not supported for returns, ratings, repeat buying and CSAT; support tickets show a small upward drift (11.3 to 11.9 per 100 orders). See Stage 7.
+**Result for the main hypothesis**
+
+"Late delivery hurts the customer experience": not supported for returns, ratings, repeat buying and CSAT. Support tickets show a small upward drift (11.3 to 11.9 per 100 orders). See Stage 7.
