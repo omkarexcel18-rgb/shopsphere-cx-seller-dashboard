@@ -55,7 +55,11 @@ Every number was checked against Python.
 Titles that quote a number describe the full data set. Charts and cards follow the slicers.
 This is stated in the README.
 
+## Completed
+- [x] Rename sample variables with the `s_` prefix in `05_exploration.ipynb` and rerun the sample check (24 of 24 checks pass; the sample files are unchanged)
+- [x] README written and published: key findings, what was tested and not found, and what the data cannot tell us
+
 ## Still to do
--[x]  Rename sample variables with the s_ prefix in 04_exploration.ipynb and rerun the sample check
-- [ ] README: Key findings, What the data does not show, Limitations
-- [ ] Brief: tick Section 6, status Final
+- [x] Final verification checklist (links, privacy checks, notebook re-run, dashboard checks, fresh-clone test)
+- [x] Confirm the email domain in the README contact line
+- [x] Add the repo description and topics in the GitHub About box

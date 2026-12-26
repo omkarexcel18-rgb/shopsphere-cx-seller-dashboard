@@ -136,6 +136,7 @@ shopsphere-cx-seller-dashboard/
 ├── docs/           brief, data dictionary, insight register, rectification log, images
 ├── notebooks/      the analysis, in numbered order
 ├── powerbi/        the dashboard file, theme and logo
+├── requirements.txt   Python packages used
 └── README.md
 ```
 
